@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-03T07:14:08.546287+00:00",
+ "run_at": "2026-12-04T14:49:50.300825+00:00",
  "user_agent": "LeeFootAIBotAudit/0.1 (+https://leefoot.com; robots.txt transparency audit; contact: lee@leefoot.com)",
  "collector": "github-actions",
  "bots": {
@@ -23,7 +23,7 @@
    "domain": "amazon.co.uk",
    "fetched": "https://www.amazon.co.uk/robots.txt",
    "error": null,
-   "edge": "server",
+   "edge": "cloudfront",
    "cloudflare_managed": false,
    "bots": {
     "GPTBot": {
@@ -1077,7 +1077,7 @@
    "domain": "vinted.co.uk",
    "fetched": "https://www.vinted.co.uk/robots.txt",
    "error": null,
-   "edge": "fastly",
+   "edge": "cloudflare",
    "cloudflare_managed": false,
    "bots": {
     "GPTBot": {
@@ -1237,80 +1237,206 @@
   },
   {
    "domain": "swarovski.com",
-   "fetched": "https://www.swarovski.com/robots.txt",
+   "fetched": "https://swarovski.com/robots.txt",
    "error": null,
    "edge": "akamai",
    "cloudflare_managed": false,
    "bots": {
     "GPTBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "gptbot",
+     "explicit": true,
+     "paths": [
+      "/*/login/*",
+      "/*/my-account*",
+      "/*/cart/*",
+      "/*/cart",
+      "/*/search/*",
+      "/*/giftcard/check*",
+      "/sst/"
+     ]
     },
     "CCBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "ccbot",
+     "explicit": true,
+     "paths": [
+      "/*/login/*",
+      "/*/my-account*",
+      "/*/cart/*",
+      "/*/cart",
+      "/*/search/*",
+      "/*/giftcard/check*",
+      "/sst/"
+     ]
     },
     "ClaudeBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "claudebot",
+     "explicit": true,
+     "paths": [
+      "/*/login/*",
+      "/*/my-account*",
+      "/*/cart/*",
+      "/*/cart",
+      "/*/search/*",
+      "/*/giftcard/check*",
+      "/sst/"
+     ]
     },
     "anthropic-ai": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/*/login/*",
+      "/*/my-account*",
+      "/*/cart/*",
+      "/*/cart",
+      "/*/search/*",
+      "/*/giftcard/check*",
+      "/sst/"
+     ]
     },
     "Google-Extended": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "google-extended",
+     "explicit": true,
+     "paths": [
+      "/*/login/*",
+      "/*/my-account*",
+      "/*/cart/*",
+      "/*/cart",
+      "/*/search/*",
+      "/*/giftcard/check*",
+      "/sst/"
+     ]
     },
     "Applebot-Extended": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/*/login/*",
+      "/*/my-account*",
+      "/*/cart/*",
+      "/*/cart",
+      "/*/search/*",
+      "/*/giftcard/check*",
+      "/sst/"
+     ]
     },
     "Meta-ExternalAgent": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/*/login/*",
+      "/*/my-account*",
+      "/*/cart/*",
+      "/*/cart",
+      "/*/search/*",
+      "/*/giftcard/check*",
+      "/sst/"
+     ]
     },
     "Bytespider": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/*/login/*",
+      "/*/my-account*",
+      "/*/cart/*",
+      "/*/cart",
+      "/*/search/*",
+      "/*/giftcard/check*",
+      "/sst/"
+     ]
     },
     "OAI-SearchBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "oai-searchbot",
+     "explicit": true,
+     "paths": [
+      "/*/login/*",
+      "/*/my-account*",
+      "/*/cart/*",
+      "/*/cart",
+      "/*/search/*",
+      "/*/giftcard/check*",
+      "/sst/"
+     ]
     },
     "Claude-SearchBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "claude-searchbot",
+     "explicit": true,
+     "paths": [
+      "/*/login/*",
+      "/*/my-account*",
+      "/*/cart/*",
+      "/*/cart",
+      "/*/search/*",
+      "/*/giftcard/check*",
+      "/sst/"
+     ]
     },
     "PerplexityBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "perplexitybot",
+     "explicit": true,
+     "paths": [
+      "/*/login/*",
+      "/*/my-account*",
+      "/*/cart/*",
+      "/*/cart",
+      "/*/search/*",
+      "/*/giftcard/check*",
+      "/sst/"
+     ]
     },
     "ChatGPT-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "chatgpt-user",
+     "explicit": true,
+     "paths": [
+      "/*/login/*",
+      "/*/my-account*",
+      "/*/cart/*",
+      "/*/cart",
+      "/*/search/*",
+      "/*/giftcard/check*",
+      "/sst/"
+     ]
     },
     "Claude-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/*/login/*",
+      "/*/my-account*",
+      "/*/cart/*",
+      "/*/cart",
+      "/*/search/*",
+      "/*/giftcard/check*",
+      "/sst/"
+     ]
     },
     "Perplexity-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "perplexity-user",
+     "explicit": true,
+     "paths": [
+      "/*/login/*",
+      "/*/my-account*",
+      "/*/cart/*",
+      "/*/cart",
+      "/*/search/*",
+      "/*/giftcard/check*",
+      "/sst/"
+     ]
     }
    },
    "region": "UK",
@@ -3330,248 +3456,80 @@
   },
   {
    "domain": "rituals.com",
-   "fetched": "https://www.rituals.com/robots.txt",
+   "fetched": "https://rituals.com/robots.txt",
    "error": null,
-   "edge": "unknown",
+   "edge": "fastly",
    "cloudflare_managed": false,
    "bots": {
     "GPTBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/en-at/",
-      "/en-be/",
-      "/en-bg/",
-      "/en-ch/",
-      "/en-cy/",
-      "/en-de/",
-      "/en-dk/",
-      "/en-ee/",
-      "/en-es/",
-      "/en-fi/"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "CCBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/en-at/",
-      "/en-be/",
-      "/en-bg/",
-      "/en-ch/",
-      "/en-cy/",
-      "/en-de/",
-      "/en-dk/",
-      "/en-ee/",
-      "/en-es/",
-      "/en-fi/"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "ClaudeBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/en-at/",
-      "/en-be/",
-      "/en-bg/",
-      "/en-ch/",
-      "/en-cy/",
-      "/en-de/",
-      "/en-dk/",
-      "/en-ee/",
-      "/en-es/",
-      "/en-fi/"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "anthropic-ai": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/en-at/",
-      "/en-be/",
-      "/en-bg/",
-      "/en-ch/",
-      "/en-cy/",
-      "/en-de/",
-      "/en-dk/",
-      "/en-ee/",
-      "/en-es/",
-      "/en-fi/"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "Google-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/en-at/",
-      "/en-be/",
-      "/en-bg/",
-      "/en-ch/",
-      "/en-cy/",
-      "/en-de/",
-      "/en-dk/",
-      "/en-ee/",
-      "/en-es/",
-      "/en-fi/"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "Applebot-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/en-at/",
-      "/en-be/",
-      "/en-bg/",
-      "/en-ch/",
-      "/en-cy/",
-      "/en-de/",
-      "/en-dk/",
-      "/en-ee/",
-      "/en-es/",
-      "/en-fi/"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "Meta-ExternalAgent": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/en-at/",
-      "/en-be/",
-      "/en-bg/",
-      "/en-ch/",
-      "/en-cy/",
-      "/en-de/",
-      "/en-dk/",
-      "/en-ee/",
-      "/en-es/",
-      "/en-fi/"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "Bytespider": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/en-at/",
-      "/en-be/",
-      "/en-bg/",
-      "/en-ch/",
-      "/en-cy/",
-      "/en-de/",
-      "/en-dk/",
-      "/en-ee/",
-      "/en-es/",
-      "/en-fi/"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "OAI-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/en-at/",
-      "/en-be/",
-      "/en-bg/",
-      "/en-ch/",
-      "/en-cy/",
-      "/en-de/",
-      "/en-dk/",
-      "/en-ee/",
-      "/en-es/",
-      "/en-fi/"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "Claude-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/en-at/",
-      "/en-be/",
-      "/en-bg/",
-      "/en-ch/",
-      "/en-cy/",
-      "/en-de/",
-      "/en-dk/",
-      "/en-ee/",
-      "/en-es/",
-      "/en-fi/"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "PerplexityBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/en-at/",
-      "/en-be/",
-      "/en-bg/",
-      "/en-ch/",
-      "/en-cy/",
-      "/en-de/",
-      "/en-dk/",
-      "/en-ee/",
-      "/en-es/",
-      "/en-fi/"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "ChatGPT-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/en-at/",
-      "/en-be/",
-      "/en-bg/",
-      "/en-ch/",
-      "/en-cy/",
-      "/en-de/",
-      "/en-dk/",
-      "/en-ee/",
-      "/en-es/",
-      "/en-fi/"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "Claude-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/en-at/",
-      "/en-be/",
-      "/en-bg/",
-      "/en-ch/",
-      "/en-cy/",
-      "/en-de/",
-      "/en-dk/",
-      "/en-ee/",
-      "/en-es/",
-      "/en-fi/"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "Perplexity-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/en-at/",
-      "/en-be/",
-      "/en-bg/",
-      "/en-ch/",
-      "/en-cy/",
-      "/en-de/",
-      "/en-dk/",
-      "/en-ee/",
-      "/en-es/",
-      "/en-fi/"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     }
    },
    "region": "UK",
@@ -53247,7 +53205,7 @@
    "domain": "bedbathandbeyond.com",
    "fetched": "https://www.bedbathandbeyond.com/robots.txt",
    "error": null,
-   "edge": "ats/9.2.12",
+   "edge": "ats/9.2.11",
    "cloudflare_managed": false,
    "bots": {
     "GPTBot": {
@@ -69484,250 +69442,11 @@
   },
   {
    "domain": "cartier.com",
-   "fetched": "https://www.cartier.com/robots.txt",
-   "error": null,
+   "fetched": null,
+   "error": "The read operation timed out",
    "edge": "unknown",
    "cloudflare_managed": false,
-   "bots": {
-    "GPTBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/inc/",
-      "/mis/",
-      "/mod/",
-      "/pro/",
-      "/scr/",
-      "/the/",
-      "/admin/",
-      "/comment/reply/",
-      "/filter/tips/",
-      "/node/add/"
-     ]
-    },
-    "CCBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/inc/",
-      "/mis/",
-      "/mod/",
-      "/pro/",
-      "/scr/",
-      "/the/",
-      "/admin/",
-      "/comment/reply/",
-      "/filter/tips/",
-      "/node/add/"
-     ]
-    },
-    "ClaudeBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/inc/",
-      "/mis/",
-      "/mod/",
-      "/pro/",
-      "/scr/",
-      "/the/",
-      "/admin/",
-      "/comment/reply/",
-      "/filter/tips/",
-      "/node/add/"
-     ]
-    },
-    "anthropic-ai": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/inc/",
-      "/mis/",
-      "/mod/",
-      "/pro/",
-      "/scr/",
-      "/the/",
-      "/admin/",
-      "/comment/reply/",
-      "/filter/tips/",
-      "/node/add/"
-     ]
-    },
-    "Google-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/inc/",
-      "/mis/",
-      "/mod/",
-      "/pro/",
-      "/scr/",
-      "/the/",
-      "/admin/",
-      "/comment/reply/",
-      "/filter/tips/",
-      "/node/add/"
-     ]
-    },
-    "Applebot-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/inc/",
-      "/mis/",
-      "/mod/",
-      "/pro/",
-      "/scr/",
-      "/the/",
-      "/admin/",
-      "/comment/reply/",
-      "/filter/tips/",
-      "/node/add/"
-     ]
-    },
-    "Meta-ExternalAgent": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/inc/",
-      "/mis/",
-      "/mod/",
-      "/pro/",
-      "/scr/",
-      "/the/",
-      "/admin/",
-      "/comment/reply/",
-      "/filter/tips/",
-      "/node/add/"
-     ]
-    },
-    "Bytespider": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/inc/",
-      "/mis/",
-      "/mod/",
-      "/pro/",
-      "/scr/",
-      "/the/",
-      "/admin/",
-      "/comment/reply/",
-      "/filter/tips/",
-      "/node/add/"
-     ]
-    },
-    "OAI-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/inc/",
-      "/mis/",
-      "/mod/",
-      "/pro/",
-      "/scr/",
-      "/the/",
-      "/admin/",
-      "/comment/reply/",
-      "/filter/tips/",
-      "/node/add/"
-     ]
-    },
-    "Claude-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/inc/",
-      "/mis/",
-      "/mod/",
-      "/pro/",
-      "/scr/",
-      "/the/",
-      "/admin/",
-      "/comment/reply/",
-      "/filter/tips/",
-      "/node/add/"
-     ]
-    },
-    "PerplexityBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/inc/",
-      "/mis/",
-      "/mod/",
-      "/pro/",
-      "/scr/",
-      "/the/",
-      "/admin/",
-      "/comment/reply/",
-      "/filter/tips/",
-      "/node/add/"
-     ]
-    },
-    "ChatGPT-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/inc/",
-      "/mis/",
-      "/mod/",
-      "/pro/",
-      "/scr/",
-      "/the/",
-      "/admin/",
-      "/comment/reply/",
-      "/filter/tips/",
-      "/node/add/"
-     ]
-    },
-    "Claude-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/inc/",
-      "/mis/",
-      "/mod/",
-      "/pro/",
-      "/scr/",
-      "/the/",
-      "/admin/",
-      "/comment/reply/",
-      "/filter/tips/",
-      "/node/add/"
-     ]
-    },
-    "Perplexity-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/inc/",
-      "/mis/",
-      "/mod/",
-      "/pro/",
-      "/scr/",
-      "/the/",
-      "/admin/",
-      "/comment/reply/",
-      "/filter/tips/",
-      "/node/add/"
-     ]
-    }
-   },
+   "bots": {},
    "region": "US",
    "name": "Cartier",
    "dr": 82.0
