@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-10T22:39:07.372133+00:00",
+ "run_at": "2026-12-11T23:26:53.356597+00:00",
  "user_agent": "LeeFootAIBotAudit/0.1 (+https://leefoot.com; robots.txt transparency audit; contact: lee@leefoot.com)",
  "collector": "github-actions",
  "bots": {
@@ -1077,7 +1077,7 @@
    "domain": "vinted.co.uk",
    "fetched": "https://www.vinted.co.uk/robots.txt",
    "error": null,
-   "edge": "fastly",
+   "edge": "cloudflare",
    "cloudflare_managed": false,
    "bots": {
     "GPTBot": {
@@ -2002,11 +2002,82 @@
   },
   {
    "domain": "newlook.com",
-   "fetched": null,
-   "error": "The read operation timed out",
-   "edge": "unknown",
+   "fetched": "https://www.newlook.com/robots.txt",
+   "error": null,
+   "edge": "akamai",
    "cloudflare_managed": false,
-   "bots": {},
+   "bots": {
+    "GPTBot": {
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
+    },
+    "CCBot": {
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
+    },
+    "ClaudeBot": {
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
+    },
+    "anthropic-ai": {
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
+    },
+    "Google-Extended": {
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
+    },
+    "Applebot-Extended": {
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
+    },
+    "Meta-ExternalAgent": {
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
+    },
+    "Bytespider": {
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
+    },
+    "OAI-SearchBot": {
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
+    },
+    "Claude-SearchBot": {
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
+    },
+    "PerplexityBot": {
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
+    },
+    "ChatGPT-User": {
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
+    },
+    "Claude-User": {
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
+    },
+    "Perplexity-User": {
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
+    }
+   },
    "region": "UK",
    "name": "New Look",
    "dr": 72.0
@@ -2095,250 +2166,11 @@
   },
   {
    "domain": "boots.com",
-   "fetched": "https://www.boots.com/robots.txt",
-   "error": null,
-   "edge": "fastly",
+   "fetched": null,
+   "error": "HTTP 403",
+   "edge": "unknown",
    "cloudflare_managed": false,
-   "bots": {
-    "GPTBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/sessionid/*",
-      "*/CMSContent/*",
-      "*/CMSCategory/*",
-      "/webapp/wcs/stores/servlet/*",
-      "/search/*",
-      "/*PrescriptionListingView*",
-      "/*ProductListingViewRedesign*",
-      "/*?bvstate",
-      "/content/",
-      "/*CategoryDisplay*"
-     ]
-    },
-    "CCBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/sessionid/*",
-      "*/CMSContent/*",
-      "*/CMSCategory/*",
-      "/webapp/wcs/stores/servlet/*",
-      "/search/*",
-      "/*PrescriptionListingView*",
-      "/*ProductListingViewRedesign*",
-      "/*?bvstate",
-      "/content/",
-      "/*CategoryDisplay*"
-     ]
-    },
-    "ClaudeBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/sessionid/*",
-      "*/CMSContent/*",
-      "*/CMSCategory/*",
-      "/webapp/wcs/stores/servlet/*",
-      "/search/*",
-      "/*PrescriptionListingView*",
-      "/*ProductListingViewRedesign*",
-      "/*?bvstate",
-      "/content/",
-      "/*CategoryDisplay*"
-     ]
-    },
-    "anthropic-ai": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/sessionid/*",
-      "*/CMSContent/*",
-      "*/CMSCategory/*",
-      "/webapp/wcs/stores/servlet/*",
-      "/search/*",
-      "/*PrescriptionListingView*",
-      "/*ProductListingViewRedesign*",
-      "/*?bvstate",
-      "/content/",
-      "/*CategoryDisplay*"
-     ]
-    },
-    "Google-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/sessionid/*",
-      "*/CMSContent/*",
-      "*/CMSCategory/*",
-      "/webapp/wcs/stores/servlet/*",
-      "/search/*",
-      "/*PrescriptionListingView*",
-      "/*ProductListingViewRedesign*",
-      "/*?bvstate",
-      "/content/",
-      "/*CategoryDisplay*"
-     ]
-    },
-    "Applebot-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/sessionid/*",
-      "*/CMSContent/*",
-      "*/CMSCategory/*",
-      "/webapp/wcs/stores/servlet/*",
-      "/search/*",
-      "/*PrescriptionListingView*",
-      "/*ProductListingViewRedesign*",
-      "/*?bvstate",
-      "/content/",
-      "/*CategoryDisplay*"
-     ]
-    },
-    "Meta-ExternalAgent": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/sessionid/*",
-      "*/CMSContent/*",
-      "*/CMSCategory/*",
-      "/webapp/wcs/stores/servlet/*",
-      "/search/*",
-      "/*PrescriptionListingView*",
-      "/*ProductListingViewRedesign*",
-      "/*?bvstate",
-      "/content/",
-      "/*CategoryDisplay*"
-     ]
-    },
-    "Bytespider": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/sessionid/*",
-      "*/CMSContent/*",
-      "*/CMSCategory/*",
-      "/webapp/wcs/stores/servlet/*",
-      "/search/*",
-      "/*PrescriptionListingView*",
-      "/*ProductListingViewRedesign*",
-      "/*?bvstate",
-      "/content/",
-      "/*CategoryDisplay*"
-     ]
-    },
-    "OAI-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/sessionid/*",
-      "*/CMSContent/*",
-      "*/CMSCategory/*",
-      "/webapp/wcs/stores/servlet/*",
-      "/search/*",
-      "/*PrescriptionListingView*",
-      "/*ProductListingViewRedesign*",
-      "/*?bvstate",
-      "/content/",
-      "/*CategoryDisplay*"
-     ]
-    },
-    "Claude-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/sessionid/*",
-      "*/CMSContent/*",
-      "*/CMSCategory/*",
-      "/webapp/wcs/stores/servlet/*",
-      "/search/*",
-      "/*PrescriptionListingView*",
-      "/*ProductListingViewRedesign*",
-      "/*?bvstate",
-      "/content/",
-      "/*CategoryDisplay*"
-     ]
-    },
-    "PerplexityBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/sessionid/*",
-      "*/CMSContent/*",
-      "*/CMSCategory/*",
-      "/webapp/wcs/stores/servlet/*",
-      "/search/*",
-      "/*PrescriptionListingView*",
-      "/*ProductListingViewRedesign*",
-      "/*?bvstate",
-      "/content/",
-      "/*CategoryDisplay*"
-     ]
-    },
-    "ChatGPT-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/sessionid/*",
-      "*/CMSContent/*",
-      "*/CMSCategory/*",
-      "/webapp/wcs/stores/servlet/*",
-      "/search/*",
-      "/*PrescriptionListingView*",
-      "/*ProductListingViewRedesign*",
-      "/*?bvstate",
-      "/content/",
-      "/*CategoryDisplay*"
-     ]
-    },
-    "Claude-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/sessionid/*",
-      "*/CMSContent/*",
-      "*/CMSCategory/*",
-      "/webapp/wcs/stores/servlet/*",
-      "/search/*",
-      "/*PrescriptionListingView*",
-      "/*ProductListingViewRedesign*",
-      "/*?bvstate",
-      "/content/",
-      "/*CategoryDisplay*"
-     ]
-    },
-    "Perplexity-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/sessionid/*",
-      "*/CMSContent/*",
-      "*/CMSCategory/*",
-      "/webapp/wcs/stores/servlet/*",
-      "/search/*",
-      "/*PrescriptionListingView*",
-      "/*ProductListingViewRedesign*",
-      "/*?bvstate",
-      "/content/",
-      "/*CategoryDisplay*"
-     ]
-    }
-   },
+   "bots": {},
    "region": "UK",
    "name": "Boots",
    "dr": 82.0
@@ -16088,78 +15920,182 @@
    "domain": "office.co.uk",
    "fetched": "https://www.office.co.uk/robots.txt",
    "error": null,
-   "edge": "akamai",
+   "edge": "*",
    "cloudflare_managed": false,
    "bots": {
     "GPTBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/view/secured/content/login",
+      "/view/resources/getUserInfo",
+      "/view/search*",
+      "/view/getDeliveryDayMessage",
+      "*|*",
+      "/*&*&*&*"
+     ]
     },
     "CCBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/view/secured/content/login",
+      "/view/resources/getUserInfo",
+      "/view/search*",
+      "/view/getDeliveryDayMessage",
+      "*|*",
+      "/*&*&*&*"
+     ]
     },
     "ClaudeBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/view/secured/content/login",
+      "/view/resources/getUserInfo",
+      "/view/search*",
+      "/view/getDeliveryDayMessage",
+      "*|*",
+      "/*&*&*&*"
+     ]
     },
     "anthropic-ai": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/view/secured/content/login",
+      "/view/resources/getUserInfo",
+      "/view/search*",
+      "/view/getDeliveryDayMessage",
+      "*|*",
+      "/*&*&*&*"
+     ]
     },
     "Google-Extended": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/view/secured/content/login",
+      "/view/resources/getUserInfo",
+      "/view/search*",
+      "/view/getDeliveryDayMessage",
+      "*|*",
+      "/*&*&*&*"
+     ]
     },
     "Applebot-Extended": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/view/secured/content/login",
+      "/view/resources/getUserInfo",
+      "/view/search*",
+      "/view/getDeliveryDayMessage",
+      "*|*",
+      "/*&*&*&*"
+     ]
     },
     "Meta-ExternalAgent": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "blocked",
+     "via": "meta-externalagent",
+     "explicit": true
     },
     "Bytespider": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/view/secured/content/login",
+      "/view/resources/getUserInfo",
+      "/view/search*",
+      "/view/getDeliveryDayMessage",
+      "*|*",
+      "/*&*&*&*"
+     ]
     },
     "OAI-SearchBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/view/secured/content/login",
+      "/view/resources/getUserInfo",
+      "/view/search*",
+      "/view/getDeliveryDayMessage",
+      "*|*",
+      "/*&*&*&*"
+     ]
     },
     "Claude-SearchBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/view/secured/content/login",
+      "/view/resources/getUserInfo",
+      "/view/search*",
+      "/view/getDeliveryDayMessage",
+      "*|*",
+      "/*&*&*&*"
+     ]
     },
     "PerplexityBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/view/secured/content/login",
+      "/view/resources/getUserInfo",
+      "/view/search*",
+      "/view/getDeliveryDayMessage",
+      "*|*",
+      "/*&*&*&*"
+     ]
     },
     "ChatGPT-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/view/secured/content/login",
+      "/view/resources/getUserInfo",
+      "/view/search*",
+      "/view/getDeliveryDayMessage",
+      "*|*",
+      "/*&*&*&*"
+     ]
     },
     "Claude-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/view/secured/content/login",
+      "/view/resources/getUserInfo",
+      "/view/search*",
+      "/view/getDeliveryDayMessage",
+      "*|*",
+      "/*&*&*&*"
+     ]
     },
     "Perplexity-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/view/secured/content/login",
+      "/view/resources/getUserInfo",
+      "/view/search*",
+      "/view/getDeliveryDayMessage",
+      "*|*",
+      "/*&*&*&*"
+     ]
     }
    },
    "region": "UK",
@@ -20795,238 +20731,11 @@
   },
   {
    "domain": "gsfcarparts.com",
-   "fetched": "https://www.gsfcarparts.com/robots.txt",
-   "error": null,
-   "edge": "cloudflare",
+   "fetched": null,
+   "error": "HTTP 403",
+   "edge": "unknown",
    "cloudflare_managed": false,
-   "bots": {
-    "GPTBot": {
-     "verdict": "blocked",
-     "via": "gptbot",
-     "explicit": true
-    },
-    "CCBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/checkout",
-      "/customer",
-      "/results?*",
-      "/*?SID=",
-      "*?reference_number=*",
-      "*?___SID=*",
-      "*?oil_viscosity_sae=*",
-      "*?quality=*",
-      "*?sort_by=*"
-     ]
-    },
-    "ClaudeBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/checkout",
-      "/customer",
-      "/results?*",
-      "/*?SID=",
-      "*?reference_number=*",
-      "*?___SID=*",
-      "*?oil_viscosity_sae=*",
-      "*?quality=*",
-      "*?sort_by=*"
-     ]
-    },
-    "anthropic-ai": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/checkout",
-      "/customer",
-      "/results?*",
-      "/*?SID=",
-      "*?reference_number=*",
-      "*?___SID=*",
-      "*?oil_viscosity_sae=*",
-      "*?quality=*",
-      "*?sort_by=*"
-     ]
-    },
-    "Google-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/checkout",
-      "/customer",
-      "/results?*",
-      "/*?SID=",
-      "*?reference_number=*",
-      "*?___SID=*",
-      "*?oil_viscosity_sae=*",
-      "*?quality=*",
-      "*?sort_by=*"
-     ]
-    },
-    "Applebot-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/checkout",
-      "/customer",
-      "/results?*",
-      "/*?SID=",
-      "*?reference_number=*",
-      "*?___SID=*",
-      "*?oil_viscosity_sae=*",
-      "*?quality=*",
-      "*?sort_by=*"
-     ]
-    },
-    "Meta-ExternalAgent": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/checkout",
-      "/customer",
-      "/results?*",
-      "/*?SID=",
-      "*?reference_number=*",
-      "*?___SID=*",
-      "*?oil_viscosity_sae=*",
-      "*?quality=*",
-      "*?sort_by=*"
-     ]
-    },
-    "Bytespider": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/checkout",
-      "/customer",
-      "/results?*",
-      "/*?SID=",
-      "*?reference_number=*",
-      "*?___SID=*",
-      "*?oil_viscosity_sae=*",
-      "*?quality=*",
-      "*?sort_by=*"
-     ]
-    },
-    "OAI-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/checkout",
-      "/customer",
-      "/results?*",
-      "/*?SID=",
-      "*?reference_number=*",
-      "*?___SID=*",
-      "*?oil_viscosity_sae=*",
-      "*?quality=*",
-      "*?sort_by=*"
-     ]
-    },
-    "Claude-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/checkout",
-      "/customer",
-      "/results?*",
-      "/*?SID=",
-      "*?reference_number=*",
-      "*?___SID=*",
-      "*?oil_viscosity_sae=*",
-      "*?quality=*",
-      "*?sort_by=*"
-     ]
-    },
-    "PerplexityBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/checkout",
-      "/customer",
-      "/results?*",
-      "/*?SID=",
-      "*?reference_number=*",
-      "*?___SID=*",
-      "*?oil_viscosity_sae=*",
-      "*?quality=*",
-      "*?sort_by=*"
-     ]
-    },
-    "ChatGPT-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/checkout",
-      "/customer",
-      "/results?*",
-      "/*?SID=",
-      "*?reference_number=*",
-      "*?___SID=*",
-      "*?oil_viscosity_sae=*",
-      "*?quality=*",
-      "*?sort_by=*"
-     ]
-    },
-    "Claude-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/checkout",
-      "/customer",
-      "/results?*",
-      "/*?SID=",
-      "*?reference_number=*",
-      "*?___SID=*",
-      "*?oil_viscosity_sae=*",
-      "*?quality=*",
-      "*?sort_by=*"
-     ]
-    },
-    "Perplexity-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/checkout",
-      "/customer",
-      "/results?*",
-      "/*?SID=",
-      "*?reference_number=*",
-      "*?___SID=*",
-      "*?oil_viscosity_sae=*",
-      "*?quality=*",
-      "*?sort_by=*"
-     ]
-    }
-   },
+   "bots": {},
    "region": "UK",
    "name": "GSF Car Parts",
    "dr": 52.0
@@ -25120,11 +24829,238 @@
   },
   {
    "domain": "seasaltcornwall.com",
-   "fetched": null,
-   "error": "HTTP 429",
+   "fetched": "https://www.seasaltcornwall.com/robots.txt",
+   "error": null,
    "edge": "unknown",
    "cloudflare_managed": false,
-   "bots": {},
+   "bots": {
+    "GPTBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/ie/customer/",
+      "/ie/customer/account/",
+      "/ie/customer/account/login/",
+      "/ie/customer/account/logout/",
+      "/ie/customer/account/create/",
+      "/ie/customer/account/forgotpassword/",
+      "/ie/customer/account/confirmation/",
+      "/ie/customer/account/edit/",
+      "/ie/customer/address/",
+      "/ie/customer/section/"
+     ]
+    },
+    "CCBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/ie/customer/",
+      "/ie/customer/account/",
+      "/ie/customer/account/login/",
+      "/ie/customer/account/logout/",
+      "/ie/customer/account/create/",
+      "/ie/customer/account/forgotpassword/",
+      "/ie/customer/account/confirmation/",
+      "/ie/customer/account/edit/",
+      "/ie/customer/address/",
+      "/ie/customer/section/"
+     ]
+    },
+    "ClaudeBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/ie/customer/",
+      "/ie/customer/account/",
+      "/ie/customer/account/login/",
+      "/ie/customer/account/logout/",
+      "/ie/customer/account/create/",
+      "/ie/customer/account/forgotpassword/",
+      "/ie/customer/account/confirmation/",
+      "/ie/customer/account/edit/",
+      "/ie/customer/address/",
+      "/ie/customer/section/"
+     ]
+    },
+    "anthropic-ai": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/ie/customer/",
+      "/ie/customer/account/",
+      "/ie/customer/account/login/",
+      "/ie/customer/account/logout/",
+      "/ie/customer/account/create/",
+      "/ie/customer/account/forgotpassword/",
+      "/ie/customer/account/confirmation/",
+      "/ie/customer/account/edit/",
+      "/ie/customer/address/",
+      "/ie/customer/section/"
+     ]
+    },
+    "Google-Extended": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/ie/customer/",
+      "/ie/customer/account/",
+      "/ie/customer/account/login/",
+      "/ie/customer/account/logout/",
+      "/ie/customer/account/create/",
+      "/ie/customer/account/forgotpassword/",
+      "/ie/customer/account/confirmation/",
+      "/ie/customer/account/edit/",
+      "/ie/customer/address/",
+      "/ie/customer/section/"
+     ]
+    },
+    "Applebot-Extended": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/ie/customer/",
+      "/ie/customer/account/",
+      "/ie/customer/account/login/",
+      "/ie/customer/account/logout/",
+      "/ie/customer/account/create/",
+      "/ie/customer/account/forgotpassword/",
+      "/ie/customer/account/confirmation/",
+      "/ie/customer/account/edit/",
+      "/ie/customer/address/",
+      "/ie/customer/section/"
+     ]
+    },
+    "Meta-ExternalAgent": {
+     "verdict": "partial",
+     "via": "meta-externalagent",
+     "explicit": true,
+     "paths": [
+      "/ie/customer/",
+      "/ie/customer/account/",
+      "/ie/customer/account/login/",
+      "/ie/customer/account/logout/",
+      "/ie/customer/account/create/",
+      "/ie/customer/account/forgotpassword/",
+      "/ie/customer/account/confirmation/",
+      "/ie/customer/account/edit/",
+      "/ie/customer/address/",
+      "/ie/customer/section/"
+     ]
+    },
+    "Bytespider": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/ie/customer/",
+      "/ie/customer/account/",
+      "/ie/customer/account/login/",
+      "/ie/customer/account/logout/",
+      "/ie/customer/account/create/",
+      "/ie/customer/account/forgotpassword/",
+      "/ie/customer/account/confirmation/",
+      "/ie/customer/account/edit/",
+      "/ie/customer/address/",
+      "/ie/customer/section/"
+     ]
+    },
+    "OAI-SearchBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/ie/customer/",
+      "/ie/customer/account/",
+      "/ie/customer/account/login/",
+      "/ie/customer/account/logout/",
+      "/ie/customer/account/create/",
+      "/ie/customer/account/forgotpassword/",
+      "/ie/customer/account/confirmation/",
+      "/ie/customer/account/edit/",
+      "/ie/customer/address/",
+      "/ie/customer/section/"
+     ]
+    },
+    "Claude-SearchBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/ie/customer/",
+      "/ie/customer/account/",
+      "/ie/customer/account/login/",
+      "/ie/customer/account/logout/",
+      "/ie/customer/account/create/",
+      "/ie/customer/account/forgotpassword/",
+      "/ie/customer/account/confirmation/",
+      "/ie/customer/account/edit/",
+      "/ie/customer/address/",
+      "/ie/customer/section/"
+     ]
+    },
+    "PerplexityBot": {
+     "verdict": "blocked",
+     "via": "perplexitybot",
+     "explicit": true
+    },
+    "ChatGPT-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/ie/customer/",
+      "/ie/customer/account/",
+      "/ie/customer/account/login/",
+      "/ie/customer/account/logout/",
+      "/ie/customer/account/create/",
+      "/ie/customer/account/forgotpassword/",
+      "/ie/customer/account/confirmation/",
+      "/ie/customer/account/edit/",
+      "/ie/customer/address/",
+      "/ie/customer/section/"
+     ]
+    },
+    "Claude-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/ie/customer/",
+      "/ie/customer/account/",
+      "/ie/customer/account/login/",
+      "/ie/customer/account/logout/",
+      "/ie/customer/account/create/",
+      "/ie/customer/account/forgotpassword/",
+      "/ie/customer/account/confirmation/",
+      "/ie/customer/account/edit/",
+      "/ie/customer/address/",
+      "/ie/customer/section/"
+     ]
+    },
+    "Perplexity-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/ie/customer/",
+      "/ie/customer/account/",
+      "/ie/customer/account/login/",
+      "/ie/customer/account/logout/",
+      "/ie/customer/account/create/",
+      "/ie/customer/account/forgotpassword/",
+      "/ie/customer/account/confirmation/",
+      "/ie/customer/account/edit/",
+      "/ie/customer/address/",
+      "/ie/customer/section/"
+     ]
+    }
+   },
    "region": "UK",
    "name": "Seasalt Cornwall",
    "dr": 66.0
@@ -26380,80 +26316,220 @@
   },
   {
    "domain": "vapeclub.co.uk",
-   "fetched": "https://vapeclub.co.uk/robots.txt",
+   "fetched": "https://www.vapeclub.co.uk/robots.txt",
    "error": null,
-   "edge": "awselb/2.0",
+   "edge": "vc",
    "cloudflare_managed": false,
    "bots": {
     "GPTBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/_ajax/",
+      "/cart/",
+      "/*?*ipagenumber=*",
+      "/*?*customer-rating=*",
+      "/*?*dst=*",
+      "/*?*customer-reviews*",
+      "/*?*write-review*",
+      "/*?*f=*"
+     ]
     },
     "CCBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/_ajax/",
+      "/cart/",
+      "/*?*ipagenumber=*",
+      "/*?*customer-rating=*",
+      "/*?*dst=*",
+      "/*?*customer-reviews*",
+      "/*?*write-review*",
+      "/*?*f=*"
+     ]
     },
     "ClaudeBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/_ajax/",
+      "/cart/",
+      "/*?*ipagenumber=*",
+      "/*?*customer-rating=*",
+      "/*?*dst=*",
+      "/*?*customer-reviews*",
+      "/*?*write-review*",
+      "/*?*f=*"
+     ]
     },
     "anthropic-ai": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/_ajax/",
+      "/cart/",
+      "/*?*ipagenumber=*",
+      "/*?*customer-rating=*",
+      "/*?*dst=*",
+      "/*?*customer-reviews*",
+      "/*?*write-review*",
+      "/*?*f=*"
+     ]
     },
     "Google-Extended": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/_ajax/",
+      "/cart/",
+      "/*?*ipagenumber=*",
+      "/*?*customer-rating=*",
+      "/*?*dst=*",
+      "/*?*customer-reviews*",
+      "/*?*write-review*",
+      "/*?*f=*"
+     ]
     },
     "Applebot-Extended": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/_ajax/",
+      "/cart/",
+      "/*?*ipagenumber=*",
+      "/*?*customer-rating=*",
+      "/*?*dst=*",
+      "/*?*customer-reviews*",
+      "/*?*write-review*",
+      "/*?*f=*"
+     ]
     },
     "Meta-ExternalAgent": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/_ajax/",
+      "/cart/",
+      "/*?*ipagenumber=*",
+      "/*?*customer-rating=*",
+      "/*?*dst=*",
+      "/*?*customer-reviews*",
+      "/*?*write-review*",
+      "/*?*f=*"
+     ]
     },
     "Bytespider": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/_ajax/",
+      "/cart/",
+      "/*?*ipagenumber=*",
+      "/*?*customer-rating=*",
+      "/*?*dst=*",
+      "/*?*customer-reviews*",
+      "/*?*write-review*",
+      "/*?*f=*"
+     ]
     },
     "OAI-SearchBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/_ajax/",
+      "/cart/",
+      "/*?*ipagenumber=*",
+      "/*?*customer-rating=*",
+      "/*?*dst=*",
+      "/*?*customer-reviews*",
+      "/*?*write-review*",
+      "/*?*f=*"
+     ]
     },
     "Claude-SearchBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/_ajax/",
+      "/cart/",
+      "/*?*ipagenumber=*",
+      "/*?*customer-rating=*",
+      "/*?*dst=*",
+      "/*?*customer-reviews*",
+      "/*?*write-review*",
+      "/*?*f=*"
+     ]
     },
     "PerplexityBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/_ajax/",
+      "/cart/",
+      "/*?*ipagenumber=*",
+      "/*?*customer-rating=*",
+      "/*?*dst=*",
+      "/*?*customer-reviews*",
+      "/*?*write-review*",
+      "/*?*f=*"
+     ]
     },
     "ChatGPT-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/_ajax/",
+      "/cart/",
+      "/*?*ipagenumber=*",
+      "/*?*customer-rating=*",
+      "/*?*dst=*",
+      "/*?*customer-reviews*",
+      "/*?*write-review*",
+      "/*?*f=*"
+     ]
     },
     "Claude-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/_ajax/",
+      "/cart/",
+      "/*?*ipagenumber=*",
+      "/*?*customer-rating=*",
+      "/*?*dst=*",
+      "/*?*customer-reviews*",
+      "/*?*write-review*",
+      "/*?*f=*"
+     ]
     },
     "Perplexity-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/_ajax/",
+      "/cart/",
+      "/*?*ipagenumber=*",
+      "/*?*customer-rating=*",
+      "/*?*dst=*",
+      "/*?*customer-reviews*",
+      "/*?*write-review*",
+      "/*?*f=*"
+     ]
     }
    },
    "region": "UK",
@@ -36246,7 +36322,7 @@
    "domain": "amazon.com",
    "fetched": "https://www.amazon.com/robots.txt",
    "error": null,
-   "edge": "server",
+   "edge": "cloudfront",
    "cloudflare_managed": false,
    "bots": {
     "GPTBot": {
@@ -42356,9 +42432,21 @@
    "cloudflare_managed": false,
    "bots": {
     "GPTBot": {
-     "verdict": "blocked",
-     "via": "*",
-     "explicit": false
+     "verdict": "partial",
+     "via": "gptbot",
+     "explicit": true,
+     "paths": [
+      "/store",
+      "/accounts/unlock",
+      "/api/",
+      "/ex/",
+      "/orders/",
+      "/redeem_coupon_token",
+      "/widgets/*",
+      "/client-side-redirect/*",
+      "/track/*",
+      "/affiliate-program*"
+     ]
     },
     "CCBot": {
      "verdict": "blocked",
@@ -42366,9 +42454,21 @@
      "explicit": false
     },
     "ClaudeBot": {
-     "verdict": "blocked",
-     "via": "*",
-     "explicit": false
+     "verdict": "partial",
+     "via": "claudebot",
+     "explicit": true,
+     "paths": [
+      "/store",
+      "/accounts/unlock",
+      "/api/",
+      "/ex/",
+      "/orders/",
+      "/redeem_coupon_token",
+      "/widgets/*",
+      "/client-side-redirect/*",
+      "/track/*",
+      "/affiliate-program*"
+     ]
     },
     "anthropic-ai": {
      "verdict": "blocked",
@@ -42376,9 +42476,21 @@
      "explicit": false
     },
     "Google-Extended": {
-     "verdict": "blocked",
-     "via": "*",
-     "explicit": false
+     "verdict": "partial",
+     "via": "google-extended",
+     "explicit": true,
+     "paths": [
+      "/store",
+      "/accounts/unlock",
+      "/api/",
+      "/ex/",
+      "/orders/",
+      "/redeem_coupon_token",
+      "/widgets/*",
+      "/client-side-redirect/*",
+      "/track/*",
+      "/affiliate-program*"
+     ]
     },
     "Applebot-Extended": {
      "verdict": "partial",
@@ -60470,7 +60582,8 @@
       "/mfa",
       "/search?*",
       "/feature-down",
-      "/healthz/available"
+      "/healthz/available",
+      "/shop-online/checkout"
      ]
     },
     "CCBot": {
@@ -60485,7 +60598,8 @@
       "/mfa",
       "/search?*",
       "/feature-down",
-      "/healthz/available"
+      "/healthz/available",
+      "/shop-online/checkout"
      ]
     },
     "ClaudeBot": {
@@ -60500,7 +60614,8 @@
       "/mfa",
       "/search?*",
       "/feature-down",
-      "/healthz/available"
+      "/healthz/available",
+      "/shop-online/checkout"
      ]
     },
     "anthropic-ai": {
@@ -60515,7 +60630,8 @@
       "/mfa",
       "/search?*",
       "/feature-down",
-      "/healthz/available"
+      "/healthz/available",
+      "/shop-online/checkout"
      ]
     },
     "Google-Extended": {
@@ -60530,7 +60646,8 @@
       "/mfa",
       "/search?*",
       "/feature-down",
-      "/healthz/available"
+      "/healthz/available",
+      "/shop-online/checkout"
      ]
     },
     "Applebot-Extended": {
@@ -60545,7 +60662,8 @@
       "/mfa",
       "/search?*",
       "/feature-down",
-      "/healthz/available"
+      "/healthz/available",
+      "/shop-online/checkout"
      ]
     },
     "Meta-ExternalAgent": {
@@ -60560,7 +60678,8 @@
       "/mfa",
       "/search?*",
       "/feature-down",
-      "/healthz/available"
+      "/healthz/available",
+      "/shop-online/checkout"
      ]
     },
     "Bytespider": {
@@ -60575,7 +60694,8 @@
       "/mfa",
       "/search?*",
       "/feature-down",
-      "/healthz/available"
+      "/healthz/available",
+      "/shop-online/checkout"
      ]
     },
     "OAI-SearchBot": {
@@ -60590,7 +60710,8 @@
       "/mfa",
       "/search?*",
       "/feature-down",
-      "/healthz/available"
+      "/healthz/available",
+      "/shop-online/checkout"
      ]
     },
     "Claude-SearchBot": {
@@ -60605,7 +60726,8 @@
       "/mfa",
       "/search?*",
       "/feature-down",
-      "/healthz/available"
+      "/healthz/available",
+      "/shop-online/checkout"
      ]
     },
     "PerplexityBot": {
@@ -60620,7 +60742,8 @@
       "/mfa",
       "/search?*",
       "/feature-down",
-      "/healthz/available"
+      "/healthz/available",
+      "/shop-online/checkout"
      ]
     },
     "ChatGPT-User": {
@@ -60635,7 +60758,8 @@
       "/mfa",
       "/search?*",
       "/feature-down",
-      "/healthz/available"
+      "/healthz/available",
+      "/shop-online/checkout"
      ]
     },
     "Claude-User": {
@@ -60650,7 +60774,8 @@
       "/mfa",
       "/search?*",
       "/feature-down",
-      "/healthz/available"
+      "/healthz/available",
+      "/shop-online/checkout"
      ]
     },
     "Perplexity-User": {
@@ -60665,7 +60790,8 @@
       "/mfa",
       "/search?*",
       "/feature-down",
-      "/healthz/available"
+      "/healthz/available",
+      "/shop-online/checkout"
      ]
     }
    },
@@ -63232,11 +63358,130 @@
   },
   {
    "domain": "rockauto.com",
-   "fetched": null,
-   "error": "<urlopen error timed out>",
-   "edge": "unknown",
+   "fetched": "https://www.rockauto.com/robots.txt",
+   "error": null,
+   "edge": "nginx",
    "cloudflare_managed": false,
-   "bots": {},
+   "bots": {
+    "GPTBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/info/",
+      "/cgi-bin/"
+     ]
+    },
+    "CCBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/info/",
+      "/cgi-bin/"
+     ]
+    },
+    "ClaudeBot": {
+     "verdict": "blocked",
+     "via": "claudebot",
+     "explicit": true
+    },
+    "anthropic-ai": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/info/",
+      "/cgi-bin/"
+     ]
+    },
+    "Google-Extended": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/info/",
+      "/cgi-bin/"
+     ]
+    },
+    "Applebot-Extended": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/info/",
+      "/cgi-bin/"
+     ]
+    },
+    "Meta-ExternalAgent": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/info/",
+      "/cgi-bin/"
+     ]
+    },
+    "Bytespider": {
+     "verdict": "blocked",
+     "via": "bytespider",
+     "explicit": true
+    },
+    "OAI-SearchBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/info/",
+      "/cgi-bin/"
+     ]
+    },
+    "Claude-SearchBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/info/",
+      "/cgi-bin/"
+     ]
+    },
+    "PerplexityBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/info/",
+      "/cgi-bin/"
+     ]
+    },
+    "ChatGPT-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/info/",
+      "/cgi-bin/"
+     ]
+    },
+    "Claude-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/info/",
+      "/cgi-bin/"
+     ]
+    },
+    "Perplexity-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/info/",
+      "/cgi-bin/"
+     ]
+    }
+   },
    "region": "US",
    "name": "RockAuto",
    "dr": 73.0
