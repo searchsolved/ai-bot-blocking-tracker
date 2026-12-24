@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-23T13:49:33.453787+00:00",
+ "run_at": "2026-12-24T13:54:09.339853+00:00",
  "user_agent": "LeeFootAIBotAudit/0.1 (+https://leefoot.com; robots.txt transparency audit; contact: lee@leefoot.com)",
  "collector": "github-actions",
  "bots": {
@@ -1590,11 +1590,148 @@
   },
   {
    "domain": "express.co.uk",
-   "fetched": null,
-   "error": "HTTP 403",
-   "edge": "unknown",
+   "fetched": "https://express.co.uk/robots.txt",
+   "error": null,
+   "edge": "cloudfront",
    "cloudflare_managed": false,
-   "bots": {},
+   "bots": {
+    "GPTBot": {
+     "verdict": "blocked",
+     "via": "gptbot",
+     "explicit": true
+    },
+    "CCBot": {
+     "verdict": "blocked",
+     "via": "ccbot",
+     "explicit": true
+    },
+    "ClaudeBot": {
+     "verdict": "blocked",
+     "via": "claudebot",
+     "explicit": true
+    },
+    "anthropic-ai": {
+     "verdict": "blocked",
+     "via": "anthropic-ai",
+     "explicit": true
+    },
+    "Google-Extended": {
+     "verdict": "allowed",
+     "via": "google-extended",
+     "explicit": true
+    },
+    "Applebot-Extended": {
+     "verdict": "blocked",
+     "via": "applebot-extended",
+     "explicit": true
+    },
+    "Meta-ExternalAgent": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/myexpress/",
+      "/printer/",
+      "/users/",
+      "/sponsored/",
+      "/trackings/",
+      "/34722903/",
+      "/search?*",
+      "/videos/get_video_by_uid/",
+      "/videos/viewmeta/"
+     ]
+    },
+    "Bytespider": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/myexpress/",
+      "/printer/",
+      "/users/",
+      "/sponsored/",
+      "/trackings/",
+      "/34722903/",
+      "/search?*",
+      "/videos/get_video_by_uid/",
+      "/videos/viewmeta/"
+     ]
+    },
+    "OAI-SearchBot": {
+     "verdict": "blocked",
+     "via": "oai-searchbot",
+     "explicit": true
+    },
+    "Claude-SearchBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/myexpress/",
+      "/printer/",
+      "/users/",
+      "/sponsored/",
+      "/trackings/",
+      "/34722903/",
+      "/search?*",
+      "/videos/get_video_by_uid/",
+      "/videos/viewmeta/"
+     ]
+    },
+    "PerplexityBot": {
+     "verdict": "blocked",
+     "via": "perplexitybot",
+     "explicit": true
+    },
+    "ChatGPT-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/myexpress/",
+      "/printer/",
+      "/users/",
+      "/sponsored/",
+      "/trackings/",
+      "/34722903/",
+      "/search?*",
+      "/videos/get_video_by_uid/",
+      "/videos/viewmeta/"
+     ]
+    },
+    "Claude-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/myexpress/",
+      "/printer/",
+      "/users/",
+      "/sponsored/",
+      "/trackings/",
+      "/34722903/",
+      "/search?*",
+      "/videos/get_video_by_uid/",
+      "/videos/viewmeta/"
+     ]
+    },
+    "Perplexity-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/myexpress/",
+      "/printer/",
+      "/users/",
+      "/sponsored/",
+      "/trackings/",
+      "/34722903/",
+      "/search?*",
+      "/videos/get_video_by_uid/",
+      "/videos/viewmeta/"
+     ]
+    }
+   },
    "region": "UK",
    "name": "Daily Express",
    "dr": 88.0
@@ -7684,7 +7821,7 @@
    "domain": "kentonline.co.uk",
    "fetched": "https://www.kentonline.co.uk/robots.txt",
    "error": null,
-   "edge": "km galileo @ mdc-webiis02",
+   "edge": "km galileo @ mdc-webiis03",
    "cloudflare_managed": false,
    "bots": {
     "GPTBot": {
@@ -15004,11 +15141,89 @@
   },
   {
    "domain": "insidermedia.com",
-   "fetched": null,
-   "error": "HTTP 403",
-   "edge": "unknown",
+   "fetched": "https://www.insidermedia.com/robots.txt",
+   "error": null,
+   "edge": "cloudflare",
    "cloudflare_managed": false,
-   "bots": {},
+   "bots": {
+    "GPTBot": {
+     "verdict": "blocked",
+     "via": "gptbot",
+     "explicit": true
+    },
+    "CCBot": {
+     "verdict": "blocked",
+     "via": "ccbot",
+     "explicit": true
+    },
+    "ClaudeBot": {
+     "verdict": "blocked",
+     "via": "claudebot",
+     "explicit": true
+    },
+    "anthropic-ai": {
+     "verdict": "blocked",
+     "via": "*",
+     "explicit": false
+    },
+    "Google-Extended": {
+     "verdict": "blocked",
+     "via": "google-extended",
+     "explicit": true
+    },
+    "Applebot-Extended": {
+     "verdict": "blocked",
+     "via": "applebot-extended",
+     "explicit": true
+    },
+    "Meta-ExternalAgent": {
+     "verdict": "partial",
+     "via": "meta-externalagent",
+     "explicit": true,
+     "paths": [
+      "/*ACT=",
+      "/account",
+      "/feeds",
+      "/search",
+      "/news/*/tag/"
+     ]
+    },
+    "Bytespider": {
+     "verdict": "blocked",
+     "via": "bytespider",
+     "explicit": true
+    },
+    "OAI-SearchBot": {
+     "verdict": "blocked",
+     "via": "*",
+     "explicit": false
+    },
+    "Claude-SearchBot": {
+     "verdict": "blocked",
+     "via": "*",
+     "explicit": false
+    },
+    "PerplexityBot": {
+     "verdict": "blocked",
+     "via": "*",
+     "explicit": false
+    },
+    "ChatGPT-User": {
+     "verdict": "blocked",
+     "via": "*",
+     "explicit": false
+    },
+    "Claude-User": {
+     "verdict": "blocked",
+     "via": "*",
+     "explicit": false
+    },
+    "Perplexity-User": {
+     "verdict": "blocked",
+     "via": "*",
+     "explicit": false
+    }
+   },
    "region": "UK",
    "name": "Insider Media",
    "dr": 77.0
@@ -16831,7 +17046,7 @@
    "domain": "bylinetimes.com",
    "fetched": "https://bylinetimes.com/robots.txt",
    "error": null,
-   "edge": "wpx cloud/stl01",
+   "edge": "wpx cloud/la02",
    "cloudflare_managed": false,
    "bots": {
     "GPTBot": {
@@ -16953,250 +17168,11 @@
   },
   {
    "domain": "thestage.co.uk",
-   "fetched": "https://www.thestage.co.uk/robots.txt",
-   "error": null,
-   "edge": "apache",
+   "fetched": null,
+   "error": "HTTP 429",
+   "edge": "unknown",
    "cloudflare_managed": false,
-   "bots": {
-    "GPTBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/AcuCustom/Sitename/Fonts/",
-      "/AfcTool/fontawesome/webfonts/",
-      "/AfcTemp/DesignCentre/",
-      "/*?utm_source=*",
-      "/*?fbclid=*",
-      "/*?Preview=",
-      "/*?preview=",
-      "/dynamic-forms",
-      "/online-forms",
-      "/afotrack"
-     ]
-    },
-    "CCBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/AcuCustom/Sitename/Fonts/",
-      "/AfcTool/fontawesome/webfonts/",
-      "/AfcTemp/DesignCentre/",
-      "/*?utm_source=*",
-      "/*?fbclid=*",
-      "/*?Preview=",
-      "/*?preview=",
-      "/dynamic-forms",
-      "/online-forms",
-      "/afotrack"
-     ]
-    },
-    "ClaudeBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/AcuCustom/Sitename/Fonts/",
-      "/AfcTool/fontawesome/webfonts/",
-      "/AfcTemp/DesignCentre/",
-      "/*?utm_source=*",
-      "/*?fbclid=*",
-      "/*?Preview=",
-      "/*?preview=",
-      "/dynamic-forms",
-      "/online-forms",
-      "/afotrack"
-     ]
-    },
-    "anthropic-ai": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/AcuCustom/Sitename/Fonts/",
-      "/AfcTool/fontawesome/webfonts/",
-      "/AfcTemp/DesignCentre/",
-      "/*?utm_source=*",
-      "/*?fbclid=*",
-      "/*?Preview=",
-      "/*?preview=",
-      "/dynamic-forms",
-      "/online-forms",
-      "/afotrack"
-     ]
-    },
-    "Google-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/AcuCustom/Sitename/Fonts/",
-      "/AfcTool/fontawesome/webfonts/",
-      "/AfcTemp/DesignCentre/",
-      "/*?utm_source=*",
-      "/*?fbclid=*",
-      "/*?Preview=",
-      "/*?preview=",
-      "/dynamic-forms",
-      "/online-forms",
-      "/afotrack"
-     ]
-    },
-    "Applebot-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/AcuCustom/Sitename/Fonts/",
-      "/AfcTool/fontawesome/webfonts/",
-      "/AfcTemp/DesignCentre/",
-      "/*?utm_source=*",
-      "/*?fbclid=*",
-      "/*?Preview=",
-      "/*?preview=",
-      "/dynamic-forms",
-      "/online-forms",
-      "/afotrack"
-     ]
-    },
-    "Meta-ExternalAgent": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/AcuCustom/Sitename/Fonts/",
-      "/AfcTool/fontawesome/webfonts/",
-      "/AfcTemp/DesignCentre/",
-      "/*?utm_source=*",
-      "/*?fbclid=*",
-      "/*?Preview=",
-      "/*?preview=",
-      "/dynamic-forms",
-      "/online-forms",
-      "/afotrack"
-     ]
-    },
-    "Bytespider": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/AcuCustom/Sitename/Fonts/",
-      "/AfcTool/fontawesome/webfonts/",
-      "/AfcTemp/DesignCentre/",
-      "/*?utm_source=*",
-      "/*?fbclid=*",
-      "/*?Preview=",
-      "/*?preview=",
-      "/dynamic-forms",
-      "/online-forms",
-      "/afotrack"
-     ]
-    },
-    "OAI-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/AcuCustom/Sitename/Fonts/",
-      "/AfcTool/fontawesome/webfonts/",
-      "/AfcTemp/DesignCentre/",
-      "/*?utm_source=*",
-      "/*?fbclid=*",
-      "/*?Preview=",
-      "/*?preview=",
-      "/dynamic-forms",
-      "/online-forms",
-      "/afotrack"
-     ]
-    },
-    "Claude-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/AcuCustom/Sitename/Fonts/",
-      "/AfcTool/fontawesome/webfonts/",
-      "/AfcTemp/DesignCentre/",
-      "/*?utm_source=*",
-      "/*?fbclid=*",
-      "/*?Preview=",
-      "/*?preview=",
-      "/dynamic-forms",
-      "/online-forms",
-      "/afotrack"
-     ]
-    },
-    "PerplexityBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/AcuCustom/Sitename/Fonts/",
-      "/AfcTool/fontawesome/webfonts/",
-      "/AfcTemp/DesignCentre/",
-      "/*?utm_source=*",
-      "/*?fbclid=*",
-      "/*?Preview=",
-      "/*?preview=",
-      "/dynamic-forms",
-      "/online-forms",
-      "/afotrack"
-     ]
-    },
-    "ChatGPT-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/AcuCustom/Sitename/Fonts/",
-      "/AfcTool/fontawesome/webfonts/",
-      "/AfcTemp/DesignCentre/",
-      "/*?utm_source=*",
-      "/*?fbclid=*",
-      "/*?Preview=",
-      "/*?preview=",
-      "/dynamic-forms",
-      "/online-forms",
-      "/afotrack"
-     ]
-    },
-    "Claude-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/AcuCustom/Sitename/Fonts/",
-      "/AfcTool/fontawesome/webfonts/",
-      "/AfcTemp/DesignCentre/",
-      "/*?utm_source=*",
-      "/*?fbclid=*",
-      "/*?Preview=",
-      "/*?preview=",
-      "/dynamic-forms",
-      "/online-forms",
-      "/afotrack"
-     ]
-    },
-    "Perplexity-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/AcuCustom/Sitename/Fonts/",
-      "/AfcTool/fontawesome/webfonts/",
-      "/AfcTemp/DesignCentre/",
-      "/*?utm_source=*",
-      "/*?fbclid=*",
-      "/*?Preview=",
-      "/*?preview=",
-      "/dynamic-forms",
-      "/online-forms",
-      "/afotrack"
-     ]
-    }
-   },
+   "bots": {},
    "region": "UK",
    "name": "The Stage",
    "dr": 77.0
@@ -19299,73 +19275,73 @@
    "cloudflare_managed": false,
    "bots": {
     "GPTBot": {
-     "verdict": "allowed",
-     "via": "*",
+     "verdict": "no-rule",
+     "via": "none",
      "explicit": false
     },
     "CCBot": {
-     "verdict": "allowed",
-     "via": "*",
+     "verdict": "no-rule",
+     "via": "none",
      "explicit": false
     },
     "ClaudeBot": {
-     "verdict": "allowed",
-     "via": "*",
+     "verdict": "no-rule",
+     "via": "none",
      "explicit": false
     },
     "anthropic-ai": {
-     "verdict": "allowed",
-     "via": "*",
+     "verdict": "no-rule",
+     "via": "none",
      "explicit": false
     },
     "Google-Extended": {
-     "verdict": "allowed",
-     "via": "*",
+     "verdict": "no-rule",
+     "via": "none",
      "explicit": false
     },
     "Applebot-Extended": {
-     "verdict": "allowed",
-     "via": "*",
+     "verdict": "no-rule",
+     "via": "none",
      "explicit": false
     },
     "Meta-ExternalAgent": {
-     "verdict": "allowed",
-     "via": "*",
+     "verdict": "no-rule",
+     "via": "none",
      "explicit": false
     },
     "Bytespider": {
-     "verdict": "allowed",
-     "via": "*",
+     "verdict": "no-rule",
+     "via": "none",
      "explicit": false
     },
     "OAI-SearchBot": {
-     "verdict": "allowed",
-     "via": "*",
+     "verdict": "no-rule",
+     "via": "none",
      "explicit": false
     },
     "Claude-SearchBot": {
-     "verdict": "allowed",
-     "via": "*",
+     "verdict": "no-rule",
+     "via": "none",
      "explicit": false
     },
     "PerplexityBot": {
-     "verdict": "allowed",
-     "via": "*",
+     "verdict": "no-rule",
+     "via": "none",
      "explicit": false
     },
     "ChatGPT-User": {
-     "verdict": "allowed",
-     "via": "*",
+     "verdict": "no-rule",
+     "via": "none",
      "explicit": false
     },
     "Claude-User": {
-     "verdict": "allowed",
-     "via": "*",
+     "verdict": "no-rule",
+     "via": "none",
      "explicit": false
     },
     "Perplexity-User": {
-     "verdict": "allowed",
-     "via": "*",
+     "verdict": "no-rule",
+     "via": "none",
      "explicit": false
     }
    },
@@ -20781,110 +20757,11 @@
   },
   {
    "domain": "elaph.com",
-   "fetched": "https://elaph.com/robots.txt",
-   "error": null,
-   "edge": "cloudflare",
+   "fetched": null,
+   "error": "HTTP 403",
+   "edge": "unknown",
    "cloudflare_managed": false,
-   "bots": {
-    "GPTBot": {
-     "verdict": "blocked",
-     "via": "gptbot",
-     "explicit": true
-    },
-    "CCBot": {
-     "verdict": "blocked",
-     "via": "ccbot",
-     "explicit": true
-    },
-    "ClaudeBot": {
-     "verdict": "blocked",
-     "via": "claudebot",
-     "explicit": true
-    },
-    "anthropic-ai": {
-     "verdict": "blocked",
-     "via": "anthropic-ai",
-     "explicit": true
-    },
-    "Google-Extended": {
-     "verdict": "blocked",
-     "via": "google-extended",
-     "explicit": true
-    },
-    "Applebot-Extended": {
-     "verdict": "blocked",
-     "via": "applebot-extended",
-     "explicit": true
-    },
-    "Meta-ExternalAgent": {
-     "verdict": "blocked",
-     "via": "meta-externalagent",
-     "explicit": true
-    },
-    "Bytespider": {
-     "verdict": "blocked",
-     "via": "bytespider",
-     "explicit": true
-    },
-    "OAI-SearchBot": {
-     "verdict": "blocked",
-     "via": "oai-searchbot",
-     "explicit": true
-    },
-    "Claude-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/search",
-      "/*?entry=",
-      "/*?utm_",
-      "/*?ocid=",
-      "/*?source="
-     ]
-    },
-    "PerplexityBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/search",
-      "/*?entry=",
-      "/*?utm_",
-      "/*?ocid=",
-      "/*?source="
-     ]
-    },
-    "ChatGPT-User": {
-     "verdict": "blocked",
-     "via": "chatgpt-user",
-     "explicit": true
-    },
-    "Claude-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/search",
-      "/*?entry=",
-      "/*?utm_",
-      "/*?ocid=",
-      "/*?source="
-     ]
-    },
-    "Perplexity-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/search",
-      "/*?entry=",
-      "/*?utm_",
-      "/*?ocid=",
-      "/*?source="
-     ]
-    }
-   },
+   "bots": {},
    "region": "UK",
    "name": "Elaph",
    "dr": 66.0
@@ -24877,7 +24754,7 @@
    "domain": "foxnews.com",
    "fetched": "https://www.foxnews.com/robots.txt",
    "error": null,
-   "edge": "fastly",
+   "edge": "amazons3",
    "cloudflare_managed": false,
    "bots": {
     "GPTBot": {
@@ -26524,74 +26401,194 @@
    "cloudflare_managed": false,
    "bots": {
     "GPTBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "blocked",
+     "via": "gptbot",
+     "explicit": true
     },
     "CCBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "blocked",
+     "via": "ccbot",
+     "explicit": true
     },
     "ClaudeBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/wgbh/pages/frontline/digitalnation/%3F",
+      "/wgbh/pages/frontline/digitalnation/%3F*",
+      "/wgbh/frontline/*elqat*",
+      "/wgbh/pages/frontline/*elqat*",
+      "/wgbh/pages/frontline/bushswar*",
+      "/independentlens/getinvolved/cinema/",
+      "/cgi-bin/*",
+      "/cgi-registry/*",
+      "/survey/",
+      "/whatson/stations/"
+     ]
     },
     "anthropic-ai": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/wgbh/pages/frontline/digitalnation/%3F",
+      "/wgbh/pages/frontline/digitalnation/%3F*",
+      "/wgbh/frontline/*elqat*",
+      "/wgbh/pages/frontline/*elqat*",
+      "/wgbh/pages/frontline/bushswar*",
+      "/independentlens/getinvolved/cinema/",
+      "/cgi-bin/*",
+      "/cgi-registry/*",
+      "/survey/",
+      "/whatson/stations/"
+     ]
     },
     "Google-Extended": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/wgbh/pages/frontline/digitalnation/%3F",
+      "/wgbh/pages/frontline/digitalnation/%3F*",
+      "/wgbh/frontline/*elqat*",
+      "/wgbh/pages/frontline/*elqat*",
+      "/wgbh/pages/frontline/bushswar*",
+      "/independentlens/getinvolved/cinema/",
+      "/cgi-bin/*",
+      "/cgi-registry/*",
+      "/survey/",
+      "/whatson/stations/"
+     ]
     },
     "Applebot-Extended": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/wgbh/pages/frontline/digitalnation/%3F",
+      "/wgbh/pages/frontline/digitalnation/%3F*",
+      "/wgbh/frontline/*elqat*",
+      "/wgbh/pages/frontline/*elqat*",
+      "/wgbh/pages/frontline/bushswar*",
+      "/independentlens/getinvolved/cinema/",
+      "/cgi-bin/*",
+      "/cgi-registry/*",
+      "/survey/",
+      "/whatson/stations/"
+     ]
     },
     "Meta-ExternalAgent": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/wgbh/pages/frontline/digitalnation/%3F",
+      "/wgbh/pages/frontline/digitalnation/%3F*",
+      "/wgbh/frontline/*elqat*",
+      "/wgbh/pages/frontline/*elqat*",
+      "/wgbh/pages/frontline/bushswar*",
+      "/independentlens/getinvolved/cinema/",
+      "/cgi-bin/*",
+      "/cgi-registry/*",
+      "/survey/",
+      "/whatson/stations/"
+     ]
     },
     "Bytespider": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "blocked",
+     "via": "bytespider",
+     "explicit": true
     },
     "OAI-SearchBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/wgbh/pages/frontline/digitalnation/%3F",
+      "/wgbh/pages/frontline/digitalnation/%3F*",
+      "/wgbh/frontline/*elqat*",
+      "/wgbh/pages/frontline/*elqat*",
+      "/wgbh/pages/frontline/bushswar*",
+      "/independentlens/getinvolved/cinema/",
+      "/cgi-bin/*",
+      "/cgi-registry/*",
+      "/survey/",
+      "/whatson/stations/"
+     ]
     },
     "Claude-SearchBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/wgbh/pages/frontline/digitalnation/%3F",
+      "/wgbh/pages/frontline/digitalnation/%3F*",
+      "/wgbh/frontline/*elqat*",
+      "/wgbh/pages/frontline/*elqat*",
+      "/wgbh/pages/frontline/bushswar*",
+      "/independentlens/getinvolved/cinema/",
+      "/cgi-bin/*",
+      "/cgi-registry/*",
+      "/survey/",
+      "/whatson/stations/"
+     ]
     },
     "PerplexityBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "blocked",
+     "via": "perplexitybot",
+     "explicit": true
     },
     "ChatGPT-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/wgbh/pages/frontline/digitalnation/%3F",
+      "/wgbh/pages/frontline/digitalnation/%3F*",
+      "/wgbh/frontline/*elqat*",
+      "/wgbh/pages/frontline/*elqat*",
+      "/wgbh/pages/frontline/bushswar*",
+      "/independentlens/getinvolved/cinema/",
+      "/cgi-bin/*",
+      "/cgi-registry/*",
+      "/survey/",
+      "/whatson/stations/"
+     ]
     },
     "Claude-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/wgbh/pages/frontline/digitalnation/%3F",
+      "/wgbh/pages/frontline/digitalnation/%3F*",
+      "/wgbh/frontline/*elqat*",
+      "/wgbh/pages/frontline/*elqat*",
+      "/wgbh/pages/frontline/bushswar*",
+      "/independentlens/getinvolved/cinema/",
+      "/cgi-bin/*",
+      "/cgi-registry/*",
+      "/survey/",
+      "/whatson/stations/"
+     ]
     },
     "Perplexity-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/wgbh/pages/frontline/digitalnation/%3F",
+      "/wgbh/pages/frontline/digitalnation/%3F*",
+      "/wgbh/frontline/*elqat*",
+      "/wgbh/pages/frontline/*elqat*",
+      "/wgbh/pages/frontline/bushswar*",
+      "/independentlens/getinvolved/cinema/",
+      "/cgi-bin/*",
+      "/cgi-registry/*",
+      "/survey/",
+      "/whatson/stations/"
+     ]
     }
    },
    "region": "US",
@@ -29691,22 +29688,164 @@
   },
   {
    "domain": "pittsburgh.bizjournals.com",
-   "fetched": null,
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn",
-   "edge": "unknown",
+   "fetched": "https://www.bizjournals.com/robots.txt",
+   "error": null,
+   "edge": "cloudflare",
    "cloudflare_managed": false,
-   "bots": {},
+   "bots": {
+    "GPTBot": {
+     "verdict": "blocked",
+     "via": "gptbot",
+     "explicit": true
+    },
+    "CCBot": {
+     "verdict": "blocked",
+     "via": "ccbot",
+     "explicit": true
+    },
+    "ClaudeBot": {
+     "verdict": "blocked",
+     "via": "claudebot",
+     "explicit": true
+    },
+    "anthropic-ai": {
+     "verdict": "blocked",
+     "via": "anthropic-ai",
+     "explicit": true
+    },
+    "Google-Extended": {
+     "verdict": "blocked",
+     "via": "google-extended",
+     "explicit": true
+    },
+    "Applebot-Extended": {
+     "verdict": "blocked",
+     "via": "applebot-extended",
+     "explicit": true
+    },
+    "Meta-ExternalAgent": {
+     "verdict": "blocked",
+     "via": "meta-externalagent",
+     "explicit": true
+    },
+    "Bytespider": {
+     "verdict": "blocked",
+     "via": "bytespider",
+     "explicit": true
+    },
+    "OAI-SearchBot": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "Claude-SearchBot": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "PerplexityBot": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "ChatGPT-User": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "Claude-User": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "Perplexity-User": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    }
+   },
    "region": "US",
    "name": "Pittsburgh Business Times",
    "dr": 91.0
   },
   {
    "domain": "birmingham.bizjournals.com",
-   "fetched": null,
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn",
-   "edge": "unknown",
+   "fetched": "https://www.bizjournals.com/robots.txt",
+   "error": null,
+   "edge": "cloudflare",
    "cloudflare_managed": false,
-   "bots": {},
+   "bots": {
+    "GPTBot": {
+     "verdict": "blocked",
+     "via": "gptbot",
+     "explicit": true
+    },
+    "CCBot": {
+     "verdict": "blocked",
+     "via": "ccbot",
+     "explicit": true
+    },
+    "ClaudeBot": {
+     "verdict": "blocked",
+     "via": "claudebot",
+     "explicit": true
+    },
+    "anthropic-ai": {
+     "verdict": "blocked",
+     "via": "anthropic-ai",
+     "explicit": true
+    },
+    "Google-Extended": {
+     "verdict": "blocked",
+     "via": "google-extended",
+     "explicit": true
+    },
+    "Applebot-Extended": {
+     "verdict": "blocked",
+     "via": "applebot-extended",
+     "explicit": true
+    },
+    "Meta-ExternalAgent": {
+     "verdict": "blocked",
+     "via": "meta-externalagent",
+     "explicit": true
+    },
+    "Bytespider": {
+     "verdict": "blocked",
+     "via": "bytespider",
+     "explicit": true
+    },
+    "OAI-SearchBot": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "Claude-SearchBot": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "PerplexityBot": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "ChatGPT-User": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "Claude-User": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "Perplexity-User": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    }
+   },
    "region": "US",
    "name": "Birmingham Business Journal",
    "dr": 91.0
@@ -31851,80 +31990,92 @@
   },
   {
    "domain": "seattletimes.com",
-   "fetched": "https://seattletimes.com/robots.txt",
+   "fetched": "https://www.seattletimes.com/robots.txt",
    "error": null,
    "edge": "cloudfront",
    "cloudflare_managed": false,
    "bots": {
     "GPTBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "blocked",
+     "via": "gptbot",
+     "explicit": true
     },
     "CCBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "blocked",
+     "via": "ccbot",
+     "explicit": true
     },
     "ClaudeBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "blocked",
+     "via": "claudebot",
+     "explicit": true
     },
     "anthropic-ai": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "blocked",
+     "via": "anthropic-ai",
+     "explicit": true
     },
     "Google-Extended": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "blocked",
+     "via": "google-extended",
+     "explicit": true
     },
     "Applebot-Extended": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "blocked",
+     "via": "applebot-extended",
+     "explicit": true
     },
     "Meta-ExternalAgent": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "blocked",
+     "via": "meta-externalagent",
+     "explicit": true
     },
     "Bytespider": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "blocked",
+     "via": "bytespider",
+     "explicit": true
     },
     "OAI-SearchBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "blocked",
+     "via": "oai-searchbot",
+     "explicit": true
     },
     "Claude-SearchBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "blocked",
+     "via": "claude-searchbot",
+     "explicit": true
     },
     "PerplexityBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "blocked",
+     "via": "perplexitybot",
+     "explicit": true
     },
     "ChatGPT-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "blocked",
+     "via": "chatgpt-user",
+     "explicit": true
     },
     "Claude-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/cgi-bin",
+      "/st_above_fold_block/",
+      "/st_below_fold_block/",
+      "/81279359/",
+      "/DONOTMIGRATE/",
+      "/header.html",
+      "/footer.html",
+      "/life-top-stories/",
+      "/cap-ami-bentov/",
+      "/survey-confirmation/"
+     ]
     },
     "Perplexity-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "blocked",
+     "via": "perplexity-user",
+     "explicit": true
     }
    },
    "region": "US",
@@ -32687,11 +32838,238 @@
   },
   {
    "domain": "washingtontimes.com",
-   "fetched": null,
-   "error": "HTTP 403",
-   "edge": "unknown",
+   "fetched": "https://www.washingtontimes.com:443/robots.txt",
+   "error": null,
+   "edge": "cloudflare",
    "cloudflare_managed": false,
-   "bots": {},
+   "bots": {
+    "GPTBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/apps/",
+      "/search/",
+      "/wire-*",
+      "/budget/",
+      "/guns/",
+      "/taxes/",
+      "/users/",
+      "/accounts/",
+      "/upi-breaking/",
+      "/weather/"
+     ]
+    },
+    "CCBot": {
+     "verdict": "blocked",
+     "via": "ccbot",
+     "explicit": true
+    },
+    "ClaudeBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/apps/",
+      "/search/",
+      "/wire-*",
+      "/budget/",
+      "/guns/",
+      "/taxes/",
+      "/users/",
+      "/accounts/",
+      "/upi-breaking/",
+      "/weather/"
+     ]
+    },
+    "anthropic-ai": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/apps/",
+      "/search/",
+      "/wire-*",
+      "/budget/",
+      "/guns/",
+      "/taxes/",
+      "/users/",
+      "/accounts/",
+      "/upi-breaking/",
+      "/weather/"
+     ]
+    },
+    "Google-Extended": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/apps/",
+      "/search/",
+      "/wire-*",
+      "/budget/",
+      "/guns/",
+      "/taxes/",
+      "/users/",
+      "/accounts/",
+      "/upi-breaking/",
+      "/weather/"
+     ]
+    },
+    "Applebot-Extended": {
+     "verdict": "partial",
+     "via": "applebot",
+     "explicit": true,
+     "paths": [
+      "/atom/",
+      "/topics/",
+      "/media/",
+      "/news/2020/",
+      "/news/2021/",
+      "/news/2019/",
+      "/news/2018/",
+      "/news/2017/",
+      "/news/2016/",
+      "/news/2015/"
+     ]
+    },
+    "Meta-ExternalAgent": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/apps/",
+      "/search/",
+      "/wire-*",
+      "/budget/",
+      "/guns/",
+      "/taxes/",
+      "/users/",
+      "/accounts/",
+      "/upi-breaking/",
+      "/weather/"
+     ]
+    },
+    "Bytespider": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/apps/",
+      "/search/",
+      "/wire-*",
+      "/budget/",
+      "/guns/",
+      "/taxes/",
+      "/users/",
+      "/accounts/",
+      "/upi-breaking/",
+      "/weather/"
+     ]
+    },
+    "OAI-SearchBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/apps/",
+      "/search/",
+      "/wire-*",
+      "/budget/",
+      "/guns/",
+      "/taxes/",
+      "/users/",
+      "/accounts/",
+      "/upi-breaking/",
+      "/weather/"
+     ]
+    },
+    "Claude-SearchBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/apps/",
+      "/search/",
+      "/wire-*",
+      "/budget/",
+      "/guns/",
+      "/taxes/",
+      "/users/",
+      "/accounts/",
+      "/upi-breaking/",
+      "/weather/"
+     ]
+    },
+    "PerplexityBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/apps/",
+      "/search/",
+      "/wire-*",
+      "/budget/",
+      "/guns/",
+      "/taxes/",
+      "/users/",
+      "/accounts/",
+      "/upi-breaking/",
+      "/weather/"
+     ]
+    },
+    "ChatGPT-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/apps/",
+      "/search/",
+      "/wire-*",
+      "/budget/",
+      "/guns/",
+      "/taxes/",
+      "/users/",
+      "/accounts/",
+      "/upi-breaking/",
+      "/weather/"
+     ]
+    },
+    "Claude-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/apps/",
+      "/search/",
+      "/wire-*",
+      "/budget/",
+      "/guns/",
+      "/taxes/",
+      "/users/",
+      "/accounts/",
+      "/upi-breaking/",
+      "/weather/"
+     ]
+    },
+    "Perplexity-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/apps/",
+      "/search/",
+      "/wire-*",
+      "/budget/",
+      "/guns/",
+      "/taxes/",
+      "/users/",
+      "/accounts/",
+      "/upi-breaking/",
+      "/weather/"
+     ]
+    }
+   },
    "region": "US",
    "name": "Washington Times",
    "dr": 86.0
@@ -47622,11 +48000,152 @@
   },
   {
    "domain": "cjr.org",
-   "fetched": null,
-   "error": "HTTP 403",
-   "edge": "unknown",
+   "fetched": "https://www.cjr.org/robots.txt",
+   "error": null,
+   "edge": "cloudflare",
    "cloudflare_managed": false,
-   "bots": {},
+   "bots": {
+    "GPTBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/graduate",
+      "/the_kicker/nc_newspaper_ceo_takes_it_outs.php",
+      "/issues"
+     ]
+    },
+    "CCBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/graduate",
+      "/the_kicker/nc_newspaper_ceo_takes_it_outs.php",
+      "/issues"
+     ]
+    },
+    "ClaudeBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/graduate",
+      "/the_kicker/nc_newspaper_ceo_takes_it_outs.php",
+      "/issues"
+     ]
+    },
+    "anthropic-ai": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/graduate",
+      "/the_kicker/nc_newspaper_ceo_takes_it_outs.php",
+      "/issues"
+     ]
+    },
+    "Google-Extended": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/graduate",
+      "/the_kicker/nc_newspaper_ceo_takes_it_outs.php",
+      "/issues"
+     ]
+    },
+    "Applebot-Extended": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/graduate",
+      "/the_kicker/nc_newspaper_ceo_takes_it_outs.php",
+      "/issues"
+     ]
+    },
+    "Meta-ExternalAgent": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/graduate",
+      "/the_kicker/nc_newspaper_ceo_takes_it_outs.php",
+      "/issues"
+     ]
+    },
+    "Bytespider": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/graduate",
+      "/the_kicker/nc_newspaper_ceo_takes_it_outs.php",
+      "/issues"
+     ]
+    },
+    "OAI-SearchBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/graduate",
+      "/the_kicker/nc_newspaper_ceo_takes_it_outs.php",
+      "/issues"
+     ]
+    },
+    "Claude-SearchBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/graduate",
+      "/the_kicker/nc_newspaper_ceo_takes_it_outs.php",
+      "/issues"
+     ]
+    },
+    "PerplexityBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/graduate",
+      "/the_kicker/nc_newspaper_ceo_takes_it_outs.php",
+      "/issues"
+     ]
+    },
+    "ChatGPT-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/graduate",
+      "/the_kicker/nc_newspaper_ceo_takes_it_outs.php",
+      "/issues"
+     ]
+    },
+    "Claude-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/graduate",
+      "/the_kicker/nc_newspaper_ceo_takes_it_outs.php",
+      "/issues"
+     ]
+    },
+    "Perplexity-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/graduate",
+      "/the_kicker/nc_newspaper_ceo_takes_it_outs.php",
+      "/issues"
+     ]
+    }
+   },
    "region": "US",
    "name": "Columbia Journalism Review",
    "dr": 82.0
@@ -47715,11 +48234,194 @@
   },
   {
    "domain": "christianpost.com",
-   "fetched": null,
-   "error": "HTTP 403",
-   "edge": "unknown",
+   "fetched": "https://www.christianpost.com/robots.txt",
+   "error": null,
+   "edge": "cloudflare",
    "cloudflare_managed": false,
-   "bots": {},
+   "bots": {
+    "GPTBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/signup",
+      "/login",
+      "/customer/iforgot",
+      "/*.php$",
+      "/*?limit=all",
+      "/comment/publication"
+     ]
+    },
+    "CCBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/signup",
+      "/login",
+      "/customer/iforgot",
+      "/*.php$",
+      "/*?limit=all",
+      "/comment/publication"
+     ]
+    },
+    "ClaudeBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/signup",
+      "/login",
+      "/customer/iforgot",
+      "/*.php$",
+      "/*?limit=all",
+      "/comment/publication"
+     ]
+    },
+    "anthropic-ai": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/signup",
+      "/login",
+      "/customer/iforgot",
+      "/*.php$",
+      "/*?limit=all",
+      "/comment/publication"
+     ]
+    },
+    "Google-Extended": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/signup",
+      "/login",
+      "/customer/iforgot",
+      "/*.php$",
+      "/*?limit=all",
+      "/comment/publication"
+     ]
+    },
+    "Applebot-Extended": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/signup",
+      "/login",
+      "/customer/iforgot",
+      "/*.php$",
+      "/*?limit=all",
+      "/comment/publication"
+     ]
+    },
+    "Meta-ExternalAgent": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/signup",
+      "/login",
+      "/customer/iforgot",
+      "/*.php$",
+      "/*?limit=all",
+      "/comment/publication"
+     ]
+    },
+    "Bytespider": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/signup",
+      "/login",
+      "/customer/iforgot",
+      "/*.php$",
+      "/*?limit=all",
+      "/comment/publication"
+     ]
+    },
+    "OAI-SearchBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/signup",
+      "/login",
+      "/customer/iforgot",
+      "/*.php$",
+      "/*?limit=all",
+      "/comment/publication"
+     ]
+    },
+    "Claude-SearchBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/signup",
+      "/login",
+      "/customer/iforgot",
+      "/*.php$",
+      "/*?limit=all",
+      "/comment/publication"
+     ]
+    },
+    "PerplexityBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/signup",
+      "/login",
+      "/customer/iforgot",
+      "/*.php$",
+      "/*?limit=all",
+      "/comment/publication"
+     ]
+    },
+    "ChatGPT-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/signup",
+      "/login",
+      "/customer/iforgot",
+      "/*.php$",
+      "/*?limit=all",
+      "/comment/publication"
+     ]
+    },
+    "Claude-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/signup",
+      "/login",
+      "/customer/iforgot",
+      "/*.php$",
+      "/*?limit=all",
+      "/comment/publication"
+     ]
+    },
+    "Perplexity-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/signup",
+      "/login",
+      "/customer/iforgot",
+      "/*.php$",
+      "/*?limit=all",
+      "/comment/publication"
+     ]
+    }
+   },
    "region": "US",
    "name": "The Christian Post",
    "dr": 80.0
@@ -58673,7 +59375,7 @@
       "/subscribe/specoffer/",
       "/test/",
       "/users/",
-      "/tncms/media/"
+      "/tncms/counter/"
      ]
     },
     "PerplexityBot": {
@@ -58700,7 +59402,7 @@
       "/subscribe/specoffer/",
       "/test/",
       "/users/",
-      "/tncms/media/"
+      "/tncms/counter/"
      ]
     },
     "Perplexity-User": {
@@ -58717,7 +59419,7 @@
       "/subscribe/specoffer/",
       "/test/",
       "/users/",
-      "/tncms/media/"
+      "/tncms/counter/"
      ]
     }
    },
@@ -60092,8 +60794,8 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
-      "/tncms/dmp/"
+      "/tncms/gtm/",
+      "/tncms/csrf/"
      ]
     },
     "CCBot": {
@@ -60109,8 +60811,8 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
-      "/tncms/dmp/"
+      "/tncms/gtm/",
+      "/tncms/csrf/"
      ]
     },
     "ClaudeBot": {
@@ -60126,8 +60828,8 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
-      "/tncms/dmp/"
+      "/tncms/gtm/",
+      "/tncms/csrf/"
      ]
     },
     "anthropic-ai": {
@@ -60143,8 +60845,8 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
-      "/tncms/dmp/"
+      "/tncms/gtm/",
+      "/tncms/csrf/"
      ]
     },
     "Google-Extended": {
@@ -60160,8 +60862,8 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
-      "/tncms/dmp/"
+      "/tncms/gtm/",
+      "/tncms/csrf/"
      ]
     },
     "Applebot-Extended": {
@@ -60177,8 +60879,8 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
-      "/tncms/dmp/"
+      "/tncms/gtm/",
+      "/tncms/csrf/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -60194,8 +60896,8 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
-      "/tncms/dmp/"
+      "/tncms/gtm/",
+      "/tncms/csrf/"
      ]
     },
     "Bytespider": {
@@ -60211,8 +60913,8 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
-      "/tncms/dmp/"
+      "/tncms/gtm/",
+      "/tncms/csrf/"
      ]
     },
     "OAI-SearchBot": {
@@ -60228,8 +60930,8 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
-      "/tncms/dmp/"
+      "/tncms/gtm/",
+      "/tncms/csrf/"
      ]
     },
     "Claude-SearchBot": {
@@ -60245,8 +60947,8 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
-      "/tncms/dmp/"
+      "/tncms/gtm/",
+      "/tncms/csrf/"
      ]
     },
     "PerplexityBot": {
@@ -60262,8 +60964,8 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
-      "/tncms/dmp/"
+      "/tncms/gtm/",
+      "/tncms/csrf/"
      ]
     },
     "ChatGPT-User": {
@@ -60279,8 +60981,8 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
-      "/tncms/dmp/"
+      "/tncms/gtm/",
+      "/tncms/csrf/"
      ]
     },
     "Claude-User": {
@@ -60296,8 +60998,8 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
-      "/tncms/dmp/"
+      "/tncms/gtm/",
+      "/tncms/csrf/"
      ]
     },
     "Perplexity-User": {
@@ -60313,8 +61015,8 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
-      "/tncms/dmp/"
+      "/tncms/gtm/",
+      "/tncms/csrf/"
      ]
     }
    },
@@ -64897,13 +65599,13 @@
       "/tncms/tracking/",
       "/_services/",
       "/tncms/gtm/",
-      "/tncms/dmp/",
       "/tncms/messaging/",
+      "/tncms/track/",
+      "/tncms/admin/",
+      "/tncms/counter/",
+      "/tncms/search/",
       "/tncms/tax/",
-      "/tncms/openid2/",
-      "/tncms/weather/",
-      "/tncms/csrf/",
-      "/tncms/track/"
+      "/tncms/auth/"
      ]
     },
     "PerplexityBot": {
@@ -64924,13 +65626,13 @@
       "/tncms/tracking/",
       "/_services/",
       "/tncms/gtm/",
-      "/tncms/dmp/",
       "/tncms/messaging/",
+      "/tncms/track/",
+      "/tncms/admin/",
+      "/tncms/counter/",
+      "/tncms/search/",
       "/tncms/tax/",
-      "/tncms/openid2/",
-      "/tncms/weather/",
-      "/tncms/csrf/",
-      "/tncms/track/"
+      "/tncms/auth/"
      ]
     },
     "Perplexity-User": {
@@ -64941,13 +65643,13 @@
       "/tncms/tracking/",
       "/_services/",
       "/tncms/gtm/",
-      "/tncms/dmp/",
       "/tncms/messaging/",
+      "/tncms/track/",
+      "/tncms/admin/",
+      "/tncms/counter/",
+      "/tncms/search/",
       "/tncms/tax/",
-      "/tncms/openid2/",
-      "/tncms/weather/",
-      "/tncms/csrf/",
-      "/tncms/track/"
+      "/tncms/auth/"
      ]
     }
    },
@@ -67659,7 +68361,7 @@
       "/test/",
       "/test_aplus/",
       "/test_aplus/subscribe/",
-      "/tncms/auth/"
+      "/tncms/gtm/"
      ]
     },
     "CCBot": {
@@ -67676,7 +68378,7 @@
       "/test/",
       "/test_aplus/",
       "/test_aplus/subscribe/",
-      "/tncms/auth/"
+      "/tncms/gtm/"
      ]
     },
     "ClaudeBot": {
@@ -67693,7 +68395,7 @@
       "/test/",
       "/test_aplus/",
       "/test_aplus/subscribe/",
-      "/tncms/auth/"
+      "/tncms/gtm/"
      ]
     },
     "anthropic-ai": {
@@ -67710,7 +68412,7 @@
       "/test/",
       "/test_aplus/",
       "/test_aplus/subscribe/",
-      "/tncms/auth/"
+      "/tncms/gtm/"
      ]
     },
     "Google-Extended": {
@@ -67727,7 +68429,7 @@
       "/test/",
       "/test_aplus/",
       "/test_aplus/subscribe/",
-      "/tncms/auth/"
+      "/tncms/gtm/"
      ]
     },
     "Applebot-Extended": {
@@ -67744,7 +68446,7 @@
       "/test/",
       "/test_aplus/",
       "/test_aplus/subscribe/",
-      "/tncms/auth/"
+      "/tncms/gtm/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -67761,7 +68463,7 @@
       "/test/",
       "/test_aplus/",
       "/test_aplus/subscribe/",
-      "/tncms/auth/"
+      "/tncms/gtm/"
      ]
     },
     "Bytespider": {
@@ -67778,7 +68480,7 @@
       "/test/",
       "/test_aplus/",
       "/test_aplus/subscribe/",
-      "/tncms/auth/"
+      "/tncms/gtm/"
      ]
     },
     "OAI-SearchBot": {
@@ -67795,7 +68497,7 @@
       "/test/",
       "/test_aplus/",
       "/test_aplus/subscribe/",
-      "/tncms/auth/"
+      "/tncms/gtm/"
      ]
     },
     "Claude-SearchBot": {
@@ -67812,7 +68514,7 @@
       "/test/",
       "/test_aplus/",
       "/test_aplus/subscribe/",
-      "/tncms/auth/"
+      "/tncms/gtm/"
      ]
     },
     "PerplexityBot": {
@@ -67829,7 +68531,7 @@
       "/test/",
       "/test_aplus/",
       "/test_aplus/subscribe/",
-      "/tncms/auth/"
+      "/tncms/gtm/"
      ]
     },
     "ChatGPT-User": {
@@ -67846,7 +68548,7 @@
       "/test/",
       "/test_aplus/",
       "/test_aplus/subscribe/",
-      "/tncms/auth/"
+      "/tncms/gtm/"
      ]
     },
     "Claude-User": {
@@ -67863,7 +68565,7 @@
       "/test/",
       "/test_aplus/",
       "/test_aplus/subscribe/",
-      "/tncms/auth/"
+      "/tncms/gtm/"
      ]
     },
     "Perplexity-User": {
@@ -67880,7 +68582,7 @@
       "/test/",
       "/test_aplus/",
       "/test_aplus/subscribe/",
-      "/tncms/auth/"
+      "/tncms/gtm/"
      ]
     }
    },
@@ -70271,7 +70973,7 @@
       "/newsletter-templates/paid/editors-pick/",
       "/newsletter-templates/paid/short-list/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
+      "/tncms/search/",
       "/tncms/dmp/"
      ]
     },
@@ -70298,7 +71000,7 @@
       "/newsletter-templates/paid/editors-pick/",
       "/newsletter-templates/paid/short-list/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
+      "/tncms/search/",
       "/tncms/dmp/"
      ]
     },
@@ -70315,7 +71017,7 @@
       "/newsletter-templates/paid/editors-pick/",
       "/newsletter-templates/paid/short-list/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
+      "/tncms/search/",
       "/tncms/dmp/"
      ]
     }
@@ -71188,82 +71890,11 @@
   },
   {
    "domain": "floridapolitics.com",
-   "fetched": "https://floridapolitics.com/robots.txt",
-   "error": null,
-   "edge": "cloudflare",
+   "fetched": null,
+   "error": "HTTP 403",
+   "edge": "unknown",
    "cloudflare_managed": false,
-   "bots": {
-    "GPTBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "CCBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "ClaudeBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "anthropic-ai": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "Google-Extended": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "Applebot-Extended": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "Meta-ExternalAgent": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "Bytespider": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "OAI-SearchBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "Claude-SearchBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "PerplexityBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "ChatGPT-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "Claude-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "Perplexity-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    }
-   },
+   "bots": {},
    "region": "US",
    "name": "Florida Politics",
    "dr": 78.0
@@ -72369,11 +73000,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/openid2/",
-      "/tncms/track/",
-      "/tncms/counter/",
-      "/tncms/dmp/",
-      "/tncms/weather/"
+      "/tncms/media/",
+      "/tncms/messaging/",
+      "/tncms/webservice/",
+      "/tncms/csrf/",
+      "/tncms/dmp/"
      ]
     },
     "CCBot": {
@@ -72386,11 +73017,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/openid2/",
-      "/tncms/track/",
-      "/tncms/counter/",
-      "/tncms/dmp/",
-      "/tncms/weather/"
+      "/tncms/media/",
+      "/tncms/messaging/",
+      "/tncms/webservice/",
+      "/tncms/csrf/",
+      "/tncms/dmp/"
      ]
     },
     "ClaudeBot": {
@@ -72403,11 +73034,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/openid2/",
-      "/tncms/track/",
-      "/tncms/counter/",
-      "/tncms/dmp/",
-      "/tncms/weather/"
+      "/tncms/media/",
+      "/tncms/messaging/",
+      "/tncms/webservice/",
+      "/tncms/csrf/",
+      "/tncms/dmp/"
      ]
     },
     "anthropic-ai": {
@@ -72420,11 +73051,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/openid2/",
-      "/tncms/track/",
-      "/tncms/counter/",
-      "/tncms/dmp/",
-      "/tncms/weather/"
+      "/tncms/media/",
+      "/tncms/messaging/",
+      "/tncms/webservice/",
+      "/tncms/csrf/",
+      "/tncms/dmp/"
      ]
     },
     "Google-Extended": {
@@ -72437,11 +73068,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/openid2/",
-      "/tncms/track/",
-      "/tncms/counter/",
-      "/tncms/dmp/",
-      "/tncms/weather/"
+      "/tncms/media/",
+      "/tncms/messaging/",
+      "/tncms/webservice/",
+      "/tncms/csrf/",
+      "/tncms/dmp/"
      ]
     },
     "Applebot-Extended": {
@@ -72454,11 +73085,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/openid2/",
-      "/tncms/track/",
-      "/tncms/counter/",
-      "/tncms/dmp/",
-      "/tncms/weather/"
+      "/tncms/media/",
+      "/tncms/messaging/",
+      "/tncms/webservice/",
+      "/tncms/csrf/",
+      "/tncms/dmp/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -72471,11 +73102,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/openid2/",
-      "/tncms/track/",
-      "/tncms/counter/",
-      "/tncms/dmp/",
-      "/tncms/weather/"
+      "/tncms/media/",
+      "/tncms/messaging/",
+      "/tncms/webservice/",
+      "/tncms/csrf/",
+      "/tncms/dmp/"
      ]
     },
     "Bytespider": {
@@ -72488,11 +73119,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/openid2/",
-      "/tncms/track/",
-      "/tncms/counter/",
-      "/tncms/dmp/",
-      "/tncms/weather/"
+      "/tncms/media/",
+      "/tncms/messaging/",
+      "/tncms/webservice/",
+      "/tncms/csrf/",
+      "/tncms/dmp/"
      ]
     },
     "OAI-SearchBot": {
@@ -72505,11 +73136,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/openid2/",
-      "/tncms/track/",
-      "/tncms/counter/",
-      "/tncms/dmp/",
-      "/tncms/weather/"
+      "/tncms/media/",
+      "/tncms/messaging/",
+      "/tncms/webservice/",
+      "/tncms/csrf/",
+      "/tncms/dmp/"
      ]
     },
     "Claude-SearchBot": {
@@ -72522,11 +73153,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/openid2/",
-      "/tncms/track/",
-      "/tncms/counter/",
-      "/tncms/dmp/",
-      "/tncms/weather/"
+      "/tncms/media/",
+      "/tncms/messaging/",
+      "/tncms/webservice/",
+      "/tncms/csrf/",
+      "/tncms/dmp/"
      ]
     },
     "PerplexityBot": {
@@ -72539,11 +73170,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/openid2/",
-      "/tncms/track/",
-      "/tncms/counter/",
-      "/tncms/dmp/",
-      "/tncms/weather/"
+      "/tncms/media/",
+      "/tncms/messaging/",
+      "/tncms/webservice/",
+      "/tncms/csrf/",
+      "/tncms/dmp/"
      ]
     },
     "ChatGPT-User": {
@@ -72556,11 +73187,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/openid2/",
-      "/tncms/track/",
-      "/tncms/counter/",
-      "/tncms/dmp/",
-      "/tncms/weather/"
+      "/tncms/media/",
+      "/tncms/messaging/",
+      "/tncms/webservice/",
+      "/tncms/csrf/",
+      "/tncms/dmp/"
      ]
     },
     "Claude-User": {
@@ -72573,11 +73204,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/openid2/",
-      "/tncms/track/",
-      "/tncms/counter/",
-      "/tncms/dmp/",
-      "/tncms/weather/"
+      "/tncms/media/",
+      "/tncms/messaging/",
+      "/tncms/webservice/",
+      "/tncms/csrf/",
+      "/tncms/dmp/"
      ]
     },
     "Perplexity-User": {
@@ -72590,11 +73221,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/openid2/",
-      "/tncms/track/",
-      "/tncms/counter/",
-      "/tncms/dmp/",
-      "/tncms/weather/"
+      "/tncms/media/",
+      "/tncms/messaging/",
+      "/tncms/webservice/",
+      "/tncms/csrf/",
+      "/tncms/dmp/"
      ]
     }
    },
@@ -72705,7 +73336,7 @@
       "/site-menus/",
       "/template/",
       "/test/",
-      "/tncms/counter/"
+      "/tncms/csrf/"
      ]
     },
     "CCBot": {
@@ -72722,7 +73353,7 @@
       "/site-menus/",
       "/template/",
       "/test/",
-      "/tncms/counter/"
+      "/tncms/csrf/"
      ]
     },
     "ClaudeBot": {
@@ -72739,7 +73370,7 @@
       "/site-menus/",
       "/template/",
       "/test/",
-      "/tncms/counter/"
+      "/tncms/csrf/"
      ]
     },
     "anthropic-ai": {
@@ -72756,7 +73387,7 @@
       "/site-menus/",
       "/template/",
       "/test/",
-      "/tncms/counter/"
+      "/tncms/csrf/"
      ]
     },
     "Google-Extended": {
@@ -72773,7 +73404,7 @@
       "/site-menus/",
       "/template/",
       "/test/",
-      "/tncms/counter/"
+      "/tncms/csrf/"
      ]
     },
     "Applebot-Extended": {
@@ -72790,7 +73421,7 @@
       "/site-menus/",
       "/template/",
       "/test/",
-      "/tncms/counter/"
+      "/tncms/csrf/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -72807,7 +73438,7 @@
       "/site-menus/",
       "/template/",
       "/test/",
-      "/tncms/counter/"
+      "/tncms/csrf/"
      ]
     },
     "Bytespider": {
@@ -72824,7 +73455,7 @@
       "/site-menus/",
       "/template/",
       "/test/",
-      "/tncms/counter/"
+      "/tncms/csrf/"
      ]
     },
     "OAI-SearchBot": {
@@ -72841,7 +73472,7 @@
       "/site-menus/",
       "/template/",
       "/test/",
-      "/tncms/counter/"
+      "/tncms/csrf/"
      ]
     },
     "Claude-SearchBot": {
@@ -72858,7 +73489,7 @@
       "/site-menus/",
       "/template/",
       "/test/",
-      "/tncms/counter/"
+      "/tncms/csrf/"
      ]
     },
     "PerplexityBot": {
@@ -72875,7 +73506,7 @@
       "/site-menus/",
       "/template/",
       "/test/",
-      "/tncms/counter/"
+      "/tncms/csrf/"
      ]
     },
     "ChatGPT-User": {
@@ -72892,7 +73523,7 @@
       "/site-menus/",
       "/template/",
       "/test/",
-      "/tncms/counter/"
+      "/tncms/csrf/"
      ]
     },
     "Claude-User": {
@@ -72909,7 +73540,7 @@
       "/site-menus/",
       "/template/",
       "/test/",
-      "/tncms/counter/"
+      "/tncms/csrf/"
      ]
     },
     "Perplexity-User": {
@@ -72926,7 +73557,7 @@
       "/site-menus/",
       "/template/",
       "/test/",
-      "/tncms/counter/"
+      "/tncms/csrf/"
      ]
     }
    },
@@ -74404,11 +75035,11 @@
       "/best-of-kern/scrape/",
       "/calendar/",
       "/test/",
-      "/tncms/gtm/",
-      "/tncms/csrf/",
-      "/tncms/openweb/*",
       "/tncms/search/",
-      "/tncms/tax/"
+      "/tncms/messaging/",
+      "/tncms/tax/",
+      "/tncms/csrf/",
+      "/tncms/gtm/"
      ]
     },
     "PerplexityBot": {
@@ -74431,11 +75062,11 @@
       "/best-of-kern/scrape/",
       "/calendar/",
       "/test/",
-      "/tncms/gtm/",
-      "/tncms/csrf/",
-      "/tncms/openweb/*",
       "/tncms/search/",
-      "/tncms/tax/"
+      "/tncms/messaging/",
+      "/tncms/tax/",
+      "/tncms/csrf/",
+      "/tncms/gtm/"
      ]
     },
     "Perplexity-User": {
@@ -74448,11 +75079,11 @@
       "/best-of-kern/scrape/",
       "/calendar/",
       "/test/",
-      "/tncms/gtm/",
-      "/tncms/csrf/",
-      "/tncms/openweb/*",
       "/tncms/search/",
-      "/tncms/tax/"
+      "/tncms/messaging/",
+      "/tncms/tax/",
+      "/tncms/csrf/",
+      "/tncms/gtm/"
      ]
     }
    },
@@ -75795,8 +76426,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/block/",
-      "/tncms/messaging/"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "CCBot": {
@@ -75812,8 +76443,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/block/",
-      "/tncms/messaging/"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "ClaudeBot": {
@@ -75829,8 +76460,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/block/",
-      "/tncms/messaging/"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "anthropic-ai": {
@@ -75846,8 +76477,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/block/",
-      "/tncms/messaging/"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "Google-Extended": {
@@ -75863,8 +76494,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/block/",
-      "/tncms/messaging/"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "Applebot-Extended": {
@@ -75880,8 +76511,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/block/",
-      "/tncms/messaging/"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -75897,8 +76528,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/block/",
-      "/tncms/messaging/"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "Bytespider": {
@@ -75914,8 +76545,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/block/",
-      "/tncms/messaging/"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "OAI-SearchBot": {
@@ -75931,8 +76562,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/block/",
-      "/tncms/messaging/"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "Claude-SearchBot": {
@@ -75948,8 +76579,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/block/",
-      "/tncms/messaging/"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "PerplexityBot": {
@@ -75965,8 +76596,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/block/",
-      "/tncms/messaging/"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "ChatGPT-User": {
@@ -75982,8 +76613,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/block/",
-      "/tncms/messaging/"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "Claude-User": {
@@ -75999,8 +76630,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/block/",
-      "/tncms/messaging/"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "Perplexity-User": {
@@ -76016,8 +76647,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/block/",
-      "/tncms/messaging/"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     }
    },
@@ -77533,7 +78164,7 @@
       "/native/youth_sports/",
       "/nowapp/delete_account/",
       "/subscriptions/test/",
-      "/tncms/dmp/"
+      "/tncms/admin/"
      ]
     },
     "PerplexityBot": {
@@ -77560,7 +78191,7 @@
       "/native/youth_sports/",
       "/nowapp/delete_account/",
       "/subscriptions/test/",
-      "/tncms/dmp/"
+      "/tncms/admin/"
      ]
     },
     "Perplexity-User": {
@@ -77577,7 +78208,7 @@
       "/native/youth_sports/",
       "/nowapp/delete_account/",
       "/subscriptions/test/",
-      "/tncms/dmp/"
+      "/tncms/admin/"
      ]
     }
    },
@@ -79881,11 +80512,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
+      "/tncms/search/",
       "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/counter/",
-      "/tncms/gtm/"
+      "/tncms/csrf/",
+      "/tncms/track/",
+      "/tncms/webservice/"
      ]
     },
     "CCBot": {
@@ -79898,11 +80529,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
+      "/tncms/search/",
       "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/counter/",
-      "/tncms/gtm/"
+      "/tncms/csrf/",
+      "/tncms/track/",
+      "/tncms/webservice/"
      ]
     },
     "ClaudeBot": {
@@ -79915,11 +80546,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
+      "/tncms/search/",
       "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/counter/",
-      "/tncms/gtm/"
+      "/tncms/csrf/",
+      "/tncms/track/",
+      "/tncms/webservice/"
      ]
     },
     "anthropic-ai": {
@@ -79932,11 +80563,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
+      "/tncms/search/",
       "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/counter/",
-      "/tncms/gtm/"
+      "/tncms/csrf/",
+      "/tncms/track/",
+      "/tncms/webservice/"
      ]
     },
     "Google-Extended": {
@@ -79949,11 +80580,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
+      "/tncms/search/",
       "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/counter/",
-      "/tncms/gtm/"
+      "/tncms/csrf/",
+      "/tncms/track/",
+      "/tncms/webservice/"
      ]
     },
     "Applebot-Extended": {
@@ -79966,11 +80597,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
+      "/tncms/search/",
       "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/counter/",
-      "/tncms/gtm/"
+      "/tncms/csrf/",
+      "/tncms/track/",
+      "/tncms/webservice/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -79983,11 +80614,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
+      "/tncms/search/",
       "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/counter/",
-      "/tncms/gtm/"
+      "/tncms/csrf/",
+      "/tncms/track/",
+      "/tncms/webservice/"
      ]
     },
     "Bytespider": {
@@ -80000,11 +80631,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
+      "/tncms/search/",
       "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/counter/",
-      "/tncms/gtm/"
+      "/tncms/csrf/",
+      "/tncms/track/",
+      "/tncms/webservice/"
      ]
     },
     "OAI-SearchBot": {
@@ -80017,11 +80648,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
+      "/tncms/search/",
       "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/counter/",
-      "/tncms/gtm/"
+      "/tncms/csrf/",
+      "/tncms/track/",
+      "/tncms/webservice/"
      ]
     },
     "Claude-SearchBot": {
@@ -80034,11 +80665,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
+      "/tncms/search/",
       "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/counter/",
-      "/tncms/gtm/"
+      "/tncms/csrf/",
+      "/tncms/track/",
+      "/tncms/webservice/"
      ]
     },
     "PerplexityBot": {
@@ -80051,11 +80682,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
+      "/tncms/search/",
       "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/counter/",
-      "/tncms/gtm/"
+      "/tncms/csrf/",
+      "/tncms/track/",
+      "/tncms/webservice/"
      ]
     },
     "ChatGPT-User": {
@@ -80068,11 +80699,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
+      "/tncms/search/",
       "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/counter/",
-      "/tncms/gtm/"
+      "/tncms/csrf/",
+      "/tncms/track/",
+      "/tncms/webservice/"
      ]
     },
     "Claude-User": {
@@ -80085,11 +80716,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
+      "/tncms/search/",
       "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/counter/",
-      "/tncms/gtm/"
+      "/tncms/csrf/",
+      "/tncms/track/",
+      "/tncms/webservice/"
      ]
     },
     "Perplexity-User": {
@@ -80102,11 +80733,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/admin/",
+      "/tncms/search/",
       "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/counter/",
-      "/tncms/gtm/"
+      "/tncms/csrf/",
+      "/tncms/track/",
+      "/tncms/webservice/"
      ]
     }
    },
@@ -80710,7 +81341,7 @@
       "/template/",
       "/test/",
       "/topic/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "CCBot": {
@@ -80727,7 +81358,7 @@
       "/template/",
       "/test/",
       "/topic/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "ClaudeBot": {
@@ -80744,7 +81375,7 @@
       "/template/",
       "/test/",
       "/topic/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "anthropic-ai": {
@@ -80761,7 +81392,7 @@
       "/template/",
       "/test/",
       "/topic/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "Google-Extended": {
@@ -80778,7 +81409,7 @@
       "/template/",
       "/test/",
       "/topic/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "Applebot-Extended": {
@@ -80795,7 +81426,7 @@
       "/template/",
       "/test/",
       "/topic/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -80812,7 +81443,7 @@
       "/template/",
       "/test/",
       "/topic/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "Bytespider": {
@@ -80829,7 +81460,7 @@
       "/template/",
       "/test/",
       "/topic/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "OAI-SearchBot": {
@@ -80846,7 +81477,7 @@
       "/template/",
       "/test/",
       "/topic/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "Claude-SearchBot": {
@@ -80863,7 +81494,7 @@
       "/template/",
       "/test/",
       "/topic/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "PerplexityBot": {
@@ -80880,7 +81511,7 @@
       "/template/",
       "/test/",
       "/topic/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "ChatGPT-User": {
@@ -80897,7 +81528,7 @@
       "/template/",
       "/test/",
       "/topic/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "Claude-User": {
@@ -80914,7 +81545,7 @@
       "/template/",
       "/test/",
       "/topic/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "Perplexity-User": {
@@ -80931,7 +81562,7 @@
       "/template/",
       "/test/",
       "/topic/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     }
    },
@@ -81515,13 +82146,13 @@
       "/tncms/tracking/",
       "/_services/",
       "/tncms/weather/",
-      "/tncms/webservice/",
-      "/tncms/auth/",
-      "/tncms/openid2/",
-      "/tncms/media/",
+      "/tncms/block/",
       "/tncms/messaging/",
-      "/tncms/search/",
-      "/tncms/counter/"
+      "/tncms/webservice/",
+      "/tncms/track/",
+      "/tncms/tax/",
+      "/tncms/openweb/*",
+      "/tncms/auth/"
      ]
     },
     "PerplexityBot": {
@@ -81542,13 +82173,13 @@
       "/tncms/tracking/",
       "/_services/",
       "/tncms/weather/",
-      "/tncms/webservice/",
-      "/tncms/auth/",
-      "/tncms/openid2/",
-      "/tncms/media/",
+      "/tncms/block/",
       "/tncms/messaging/",
-      "/tncms/search/",
-      "/tncms/counter/"
+      "/tncms/webservice/",
+      "/tncms/track/",
+      "/tncms/tax/",
+      "/tncms/openweb/*",
+      "/tncms/auth/"
      ]
     },
     "Perplexity-User": {
@@ -81559,13 +82190,13 @@
       "/tncms/tracking/",
       "/_services/",
       "/tncms/weather/",
-      "/tncms/webservice/",
-      "/tncms/auth/",
-      "/tncms/openid2/",
-      "/tncms/media/",
+      "/tncms/block/",
       "/tncms/messaging/",
-      "/tncms/search/",
-      "/tncms/counter/"
+      "/tncms/webservice/",
+      "/tncms/track/",
+      "/tncms/tax/",
+      "/tncms/openweb/*",
+      "/tncms/auth/"
      ]
     }
    },
@@ -81628,13 +82259,13 @@
       "/tncms/tracking/",
       "/_services/",
       "/nowapp/delete_account/",
-      "/tncms/media/",
+      "/tncms/csrf/",
+      "/tncms/gtm/",
+      "/tncms/tax/",
+      "/tncms/openid2/",
+      "/tncms/messaging/",
       "/tncms/track/",
-      "/tncms/dmp/",
-      "/tncms/openweb/*",
-      "/tncms/admin/",
-      "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/admin/"
      ]
     },
     "Claude-SearchBot": {
@@ -81645,13 +82276,13 @@
       "/tncms/tracking/",
       "/_services/",
       "/nowapp/delete_account/",
-      "/tncms/media/",
+      "/tncms/csrf/",
+      "/tncms/gtm/",
+      "/tncms/tax/",
+      "/tncms/openid2/",
+      "/tncms/messaging/",
       "/tncms/track/",
-      "/tncms/dmp/",
-      "/tncms/openweb/*",
-      "/tncms/admin/",
-      "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/admin/"
      ]
     },
     "PerplexityBot": {
@@ -81662,13 +82293,13 @@
       "/tncms/tracking/",
       "/_services/",
       "/nowapp/delete_account/",
-      "/tncms/media/",
+      "/tncms/csrf/",
+      "/tncms/gtm/",
+      "/tncms/tax/",
+      "/tncms/openid2/",
+      "/tncms/messaging/",
       "/tncms/track/",
-      "/tncms/dmp/",
-      "/tncms/openweb/*",
-      "/tncms/admin/",
-      "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/admin/"
      ]
     },
     "ChatGPT-User": {
@@ -81679,13 +82310,13 @@
       "/tncms/tracking/",
       "/_services/",
       "/nowapp/delete_account/",
-      "/tncms/media/",
+      "/tncms/csrf/",
+      "/tncms/gtm/",
+      "/tncms/tax/",
+      "/tncms/openid2/",
+      "/tncms/messaging/",
       "/tncms/track/",
-      "/tncms/dmp/",
-      "/tncms/openweb/*",
-      "/tncms/admin/",
-      "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/admin/"
      ]
     },
     "Claude-User": {
@@ -81696,13 +82327,13 @@
       "/tncms/tracking/",
       "/_services/",
       "/nowapp/delete_account/",
-      "/tncms/media/",
+      "/tncms/csrf/",
+      "/tncms/gtm/",
+      "/tncms/tax/",
+      "/tncms/openid2/",
+      "/tncms/messaging/",
       "/tncms/track/",
-      "/tncms/dmp/",
-      "/tncms/openweb/*",
-      "/tncms/admin/",
-      "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/admin/"
      ]
     },
     "Perplexity-User": {
@@ -81713,13 +82344,13 @@
       "/tncms/tracking/",
       "/_services/",
       "/nowapp/delete_account/",
-      "/tncms/media/",
+      "/tncms/csrf/",
+      "/tncms/gtm/",
+      "/tncms/tax/",
+      "/tncms/openid2/",
+      "/tncms/messaging/",
       "/tncms/track/",
-      "/tncms/dmp/",
-      "/tncms/openweb/*",
-      "/tncms/admin/",
-      "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/admin/"
      ]
     }
    },
@@ -82480,9 +83111,9 @@
       "/feeder/",
       "/nowapp/delete_account/",
       "/template/",
-      "/tncms/gtm/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/track/"
+      "/tncms/counter/"
      ]
     },
     "CCBot": {
@@ -82497,9 +83128,9 @@
       "/feeder/",
       "/nowapp/delete_account/",
       "/template/",
-      "/tncms/gtm/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/track/"
+      "/tncms/counter/"
      ]
     },
     "ClaudeBot": {
@@ -82514,9 +83145,9 @@
       "/feeder/",
       "/nowapp/delete_account/",
       "/template/",
-      "/tncms/gtm/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/track/"
+      "/tncms/counter/"
      ]
     },
     "anthropic-ai": {
@@ -82531,9 +83162,9 @@
       "/feeder/",
       "/nowapp/delete_account/",
       "/template/",
-      "/tncms/gtm/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/track/"
+      "/tncms/counter/"
      ]
     },
     "Google-Extended": {
@@ -82548,9 +83179,9 @@
       "/feeder/",
       "/nowapp/delete_account/",
       "/template/",
-      "/tncms/gtm/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/track/"
+      "/tncms/counter/"
      ]
     },
     "Applebot-Extended": {
@@ -82565,9 +83196,9 @@
       "/feeder/",
       "/nowapp/delete_account/",
       "/template/",
-      "/tncms/gtm/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/track/"
+      "/tncms/counter/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -82582,9 +83213,9 @@
       "/feeder/",
       "/nowapp/delete_account/",
       "/template/",
-      "/tncms/gtm/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/track/"
+      "/tncms/counter/"
      ]
     },
     "Bytespider": {
@@ -82599,9 +83230,9 @@
       "/feeder/",
       "/nowapp/delete_account/",
       "/template/",
-      "/tncms/gtm/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/track/"
+      "/tncms/counter/"
      ]
     },
     "OAI-SearchBot": {
@@ -82616,9 +83247,9 @@
       "/feeder/",
       "/nowapp/delete_account/",
       "/template/",
-      "/tncms/gtm/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/track/"
+      "/tncms/counter/"
      ]
     },
     "Claude-SearchBot": {
@@ -82633,9 +83264,9 @@
       "/feeder/",
       "/nowapp/delete_account/",
       "/template/",
-      "/tncms/gtm/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/track/"
+      "/tncms/counter/"
      ]
     },
     "PerplexityBot": {
@@ -82650,9 +83281,9 @@
       "/feeder/",
       "/nowapp/delete_account/",
       "/template/",
-      "/tncms/gtm/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/track/"
+      "/tncms/counter/"
      ]
     },
     "ChatGPT-User": {
@@ -82667,9 +83298,9 @@
       "/feeder/",
       "/nowapp/delete_account/",
       "/template/",
-      "/tncms/gtm/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/track/"
+      "/tncms/counter/"
      ]
     },
     "Claude-User": {
@@ -82684,9 +83315,9 @@
       "/feeder/",
       "/nowapp/delete_account/",
       "/template/",
-      "/tncms/gtm/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/track/"
+      "/tncms/counter/"
      ]
     },
     "Perplexity-User": {
@@ -82701,9 +83332,9 @@
       "/feeder/",
       "/nowapp/delete_account/",
       "/template/",
-      "/tncms/gtm/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/track/"
+      "/tncms/counter/"
      ]
     }
    },
@@ -83212,7 +83843,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/openweb/*"
+      "/tncms/gtm/"
      ]
     },
     "CCBot": {
@@ -83229,7 +83860,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/openweb/*"
+      "/tncms/gtm/"
      ]
     },
     "ClaudeBot": {
@@ -83246,7 +83877,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/openweb/*"
+      "/tncms/gtm/"
      ]
     },
     "anthropic-ai": {
@@ -83263,7 +83894,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/openweb/*"
+      "/tncms/gtm/"
      ]
     },
     "Google-Extended": {
@@ -83280,7 +83911,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/openweb/*"
+      "/tncms/gtm/"
      ]
     },
     "Applebot-Extended": {
@@ -83297,7 +83928,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/openweb/*"
+      "/tncms/gtm/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -83314,7 +83945,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/openweb/*"
+      "/tncms/gtm/"
      ]
     },
     "Bytespider": {
@@ -83331,7 +83962,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/openweb/*"
+      "/tncms/gtm/"
      ]
     },
     "OAI-SearchBot": {
@@ -83348,7 +83979,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/openweb/*"
+      "/tncms/gtm/"
      ]
     },
     "Claude-SearchBot": {
@@ -83365,7 +83996,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/openweb/*"
+      "/tncms/gtm/"
      ]
     },
     "PerplexityBot": {
@@ -83382,7 +84013,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/openweb/*"
+      "/tncms/gtm/"
      ]
     },
     "ChatGPT-User": {
@@ -83399,7 +84030,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/openweb/*"
+      "/tncms/gtm/"
      ]
     },
     "Claude-User": {
@@ -83416,7 +84047,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/openweb/*"
+      "/tncms/gtm/"
      ]
     },
     "Perplexity-User": {
@@ -83433,7 +84064,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/openweb/*"
+      "/tncms/gtm/"
      ]
     }
    },
@@ -83681,9 +84312,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/template/",
+      "/tncms/gtm/",
       "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/"
+      "/tncms/messaging/"
      ]
     },
     "CCBot": {
@@ -83698,9 +84329,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/template/",
+      "/tncms/gtm/",
       "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/"
+      "/tncms/messaging/"
      ]
     },
     "ClaudeBot": {
@@ -83715,9 +84346,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/template/",
+      "/tncms/gtm/",
       "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/"
+      "/tncms/messaging/"
      ]
     },
     "anthropic-ai": {
@@ -83732,9 +84363,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/template/",
+      "/tncms/gtm/",
       "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/"
+      "/tncms/messaging/"
      ]
     },
     "Google-Extended": {
@@ -83749,9 +84380,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/template/",
+      "/tncms/gtm/",
       "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/"
+      "/tncms/messaging/"
      ]
     },
     "Applebot-Extended": {
@@ -83766,9 +84397,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/template/",
+      "/tncms/gtm/",
       "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/"
+      "/tncms/messaging/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -83783,9 +84414,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/template/",
+      "/tncms/gtm/",
       "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/"
+      "/tncms/messaging/"
      ]
     },
     "Bytespider": {
@@ -83800,9 +84431,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/template/",
+      "/tncms/gtm/",
       "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/"
+      "/tncms/messaging/"
      ]
     },
     "OAI-SearchBot": {
@@ -83817,9 +84448,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/template/",
+      "/tncms/gtm/",
       "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/"
+      "/tncms/messaging/"
      ]
     },
     "Claude-SearchBot": {
@@ -83834,9 +84465,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/template/",
+      "/tncms/gtm/",
       "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/"
+      "/tncms/messaging/"
      ]
     },
     "PerplexityBot": {
@@ -83851,9 +84482,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/template/",
+      "/tncms/gtm/",
       "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/"
+      "/tncms/messaging/"
      ]
     },
     "ChatGPT-User": {
@@ -83868,9 +84499,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/template/",
+      "/tncms/gtm/",
       "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/"
+      "/tncms/messaging/"
      ]
     },
     "Claude-User": {
@@ -83885,9 +84516,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/template/",
+      "/tncms/gtm/",
       "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/"
+      "/tncms/messaging/"
      ]
     },
     "Perplexity-User": {
@@ -83902,9 +84533,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/template/",
+      "/tncms/gtm/",
       "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/"
+      "/tncms/messaging/"
      ]
     }
    },
@@ -84850,11 +85481,11 @@
       "/news/asia_pacific/",
       "/news/local/covid/",
       "/nowapp/delete_account/",
-      "/tncms/search/",
-      "/tncms/messaging/",
       "/tncms/tax/",
-      "/tncms/csrf/",
-      "/tncms/gtm/"
+      "/tncms/messaging/",
+      "/tncms/gtm/",
+      "/tncms/track/",
+      "/tncms/webservice/"
      ]
     },
     "PerplexityBot": {
@@ -84877,11 +85508,11 @@
       "/news/asia_pacific/",
       "/news/local/covid/",
       "/nowapp/delete_account/",
-      "/tncms/search/",
-      "/tncms/messaging/",
       "/tncms/tax/",
-      "/tncms/csrf/",
-      "/tncms/gtm/"
+      "/tncms/messaging/",
+      "/tncms/gtm/",
+      "/tncms/track/",
+      "/tncms/webservice/"
      ]
     },
     "Perplexity-User": {
@@ -84894,11 +85525,11 @@
       "/news/asia_pacific/",
       "/news/local/covid/",
       "/nowapp/delete_account/",
-      "/tncms/search/",
-      "/tncms/messaging/",
       "/tncms/tax/",
-      "/tncms/csrf/",
-      "/tncms/gtm/"
+      "/tncms/messaging/",
+      "/tncms/gtm/",
+      "/tncms/track/",
+      "/tncms/webservice/"
      ]
     }
    },
@@ -84920,14 +85551,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/media/",
-      "/tncms/webservice/",
-      "/tncms/auth/",
-      "/tncms/openweb/*",
-      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/",
       "/tncms/gtm/",
       "/tncms/track/",
-      "/tncms/tax/"
+      "/tncms/webservice/",
+      "/tncms/block/",
+      "/tncms/openid2/",
+      "/tncms/counter/"
      ]
     },
     "CCBot": {
@@ -84942,14 +85573,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/media/",
-      "/tncms/webservice/",
-      "/tncms/auth/",
-      "/tncms/openweb/*",
-      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/",
       "/tncms/gtm/",
       "/tncms/track/",
-      "/tncms/tax/"
+      "/tncms/webservice/",
+      "/tncms/block/",
+      "/tncms/openid2/",
+      "/tncms/counter/"
      ]
     },
     "anthropic-ai": {
@@ -84959,14 +85590,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/media/",
-      "/tncms/webservice/",
-      "/tncms/auth/",
-      "/tncms/openweb/*",
-      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/",
       "/tncms/gtm/",
       "/tncms/track/",
-      "/tncms/tax/"
+      "/tncms/webservice/",
+      "/tncms/block/",
+      "/tncms/openid2/",
+      "/tncms/counter/"
      ]
     },
     "Google-Extended": {
@@ -84976,14 +85607,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/media/",
-      "/tncms/webservice/",
-      "/tncms/auth/",
-      "/tncms/openweb/*",
-      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/",
       "/tncms/gtm/",
       "/tncms/track/",
-      "/tncms/tax/"
+      "/tncms/webservice/",
+      "/tncms/block/",
+      "/tncms/openid2/",
+      "/tncms/counter/"
      ]
     },
     "Applebot-Extended": {
@@ -84993,14 +85624,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/media/",
-      "/tncms/webservice/",
-      "/tncms/auth/",
-      "/tncms/openweb/*",
-      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/",
       "/tncms/gtm/",
       "/tncms/track/",
-      "/tncms/tax/"
+      "/tncms/webservice/",
+      "/tncms/block/",
+      "/tncms/openid2/",
+      "/tncms/counter/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -85010,14 +85641,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/media/",
-      "/tncms/webservice/",
-      "/tncms/auth/",
-      "/tncms/openweb/*",
-      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/",
       "/tncms/gtm/",
       "/tncms/track/",
-      "/tncms/tax/"
+      "/tncms/webservice/",
+      "/tncms/block/",
+      "/tncms/openid2/",
+      "/tncms/counter/"
      ]
     },
     "Bytespider": {
@@ -85032,14 +85663,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/media/",
-      "/tncms/webservice/",
-      "/tncms/auth/",
-      "/tncms/openweb/*",
-      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/",
       "/tncms/gtm/",
       "/tncms/track/",
-      "/tncms/tax/"
+      "/tncms/webservice/",
+      "/tncms/block/",
+      "/tncms/openid2/",
+      "/tncms/counter/"
      ]
     },
     "Claude-SearchBot": {
@@ -85049,14 +85680,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/media/",
-      "/tncms/webservice/",
-      "/tncms/auth/",
-      "/tncms/openweb/*",
-      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/",
       "/tncms/gtm/",
       "/tncms/track/",
-      "/tncms/tax/"
+      "/tncms/webservice/",
+      "/tncms/block/",
+      "/tncms/openid2/",
+      "/tncms/counter/"
      ]
     },
     "PerplexityBot": {
@@ -85066,14 +85697,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/media/",
-      "/tncms/webservice/",
-      "/tncms/auth/",
-      "/tncms/openweb/*",
-      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/",
       "/tncms/gtm/",
       "/tncms/track/",
-      "/tncms/tax/"
+      "/tncms/webservice/",
+      "/tncms/block/",
+      "/tncms/openid2/",
+      "/tncms/counter/"
      ]
     },
     "ChatGPT-User": {
@@ -85083,14 +85714,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/media/",
-      "/tncms/webservice/",
-      "/tncms/auth/",
-      "/tncms/openweb/*",
-      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/",
       "/tncms/gtm/",
       "/tncms/track/",
-      "/tncms/tax/"
+      "/tncms/webservice/",
+      "/tncms/block/",
+      "/tncms/openid2/",
+      "/tncms/counter/"
      ]
     },
     "Claude-User": {
@@ -85100,14 +85731,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/media/",
-      "/tncms/webservice/",
-      "/tncms/auth/",
-      "/tncms/openweb/*",
-      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/",
       "/tncms/gtm/",
       "/tncms/track/",
-      "/tncms/tax/"
+      "/tncms/webservice/",
+      "/tncms/block/",
+      "/tncms/openid2/",
+      "/tncms/counter/"
      ]
     },
     "Perplexity-User": {
@@ -85117,14 +85748,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/media/",
-      "/tncms/webservice/",
-      "/tncms/auth/",
-      "/tncms/openweb/*",
-      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/",
       "/tncms/gtm/",
       "/tncms/track/",
-      "/tncms/tax/"
+      "/tncms/webservice/",
+      "/tncms/block/",
+      "/tncms/openid2/",
+      "/tncms/counter/"
      ]
     }
    },
@@ -85313,11 +85944,11 @@
       "/apgstate/",
       "/nonsub-register/",
       "/test/",
-      "/tncms/counter/",
-      "/tncms/block/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/counter/",
+      "/tncms/media/",
+      "/tncms/dmp/"
      ]
     },
     "CCBot": {
@@ -85330,11 +85961,11 @@
       "/apgstate/",
       "/nonsub-register/",
       "/test/",
-      "/tncms/counter/",
-      "/tncms/block/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/counter/",
+      "/tncms/media/",
+      "/tncms/dmp/"
      ]
     },
     "ClaudeBot": {
@@ -85347,11 +85978,11 @@
       "/apgstate/",
       "/nonsub-register/",
       "/test/",
-      "/tncms/counter/",
-      "/tncms/block/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/counter/",
+      "/tncms/media/",
+      "/tncms/dmp/"
      ]
     },
     "anthropic-ai": {
@@ -85364,11 +85995,11 @@
       "/apgstate/",
       "/nonsub-register/",
       "/test/",
-      "/tncms/counter/",
-      "/tncms/block/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/counter/",
+      "/tncms/media/",
+      "/tncms/dmp/"
      ]
     },
     "Google-Extended": {
@@ -85381,11 +86012,11 @@
       "/apgstate/",
       "/nonsub-register/",
       "/test/",
-      "/tncms/counter/",
-      "/tncms/block/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/counter/",
+      "/tncms/media/",
+      "/tncms/dmp/"
      ]
     },
     "Applebot-Extended": {
@@ -85398,11 +86029,11 @@
       "/apgstate/",
       "/nonsub-register/",
       "/test/",
-      "/tncms/counter/",
-      "/tncms/block/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/counter/",
+      "/tncms/media/",
+      "/tncms/dmp/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -85415,11 +86046,11 @@
       "/apgstate/",
       "/nonsub-register/",
       "/test/",
-      "/tncms/counter/",
-      "/tncms/block/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/counter/",
+      "/tncms/media/",
+      "/tncms/dmp/"
      ]
     },
     "Bytespider": {
@@ -85432,11 +86063,11 @@
       "/apgstate/",
       "/nonsub-register/",
       "/test/",
-      "/tncms/counter/",
-      "/tncms/block/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/counter/",
+      "/tncms/media/",
+      "/tncms/dmp/"
      ]
     },
     "OAI-SearchBot": {
@@ -85449,11 +86080,11 @@
       "/apgstate/",
       "/nonsub-register/",
       "/test/",
-      "/tncms/counter/",
-      "/tncms/block/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/counter/",
+      "/tncms/media/",
+      "/tncms/dmp/"
      ]
     },
     "Claude-SearchBot": {
@@ -85466,11 +86097,11 @@
       "/apgstate/",
       "/nonsub-register/",
       "/test/",
-      "/tncms/counter/",
-      "/tncms/block/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/counter/",
+      "/tncms/media/",
+      "/tncms/dmp/"
      ]
     },
     "PerplexityBot": {
@@ -85483,11 +86114,11 @@
       "/apgstate/",
       "/nonsub-register/",
       "/test/",
-      "/tncms/counter/",
-      "/tncms/block/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/counter/",
+      "/tncms/media/",
+      "/tncms/dmp/"
      ]
     },
     "ChatGPT-User": {
@@ -85500,11 +86131,11 @@
       "/apgstate/",
       "/nonsub-register/",
       "/test/",
-      "/tncms/counter/",
-      "/tncms/block/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/counter/",
+      "/tncms/media/",
+      "/tncms/dmp/"
      ]
     },
     "Claude-User": {
@@ -85517,11 +86148,11 @@
       "/apgstate/",
       "/nonsub-register/",
       "/test/",
-      "/tncms/counter/",
-      "/tncms/block/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/counter/",
+      "/tncms/media/",
+      "/tncms/dmp/"
      ]
     },
     "Perplexity-User": {
@@ -85534,11 +86165,11 @@
       "/apgstate/",
       "/nonsub-register/",
       "/test/",
-      "/tncms/counter/",
-      "/tncms/block/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/counter/",
+      "/tncms/media/",
+      "/tncms/dmp/"
      ]
     }
    },
@@ -85608,11 +86239,11 @@
       "/newsletter-templates/test/",
       "/nowapp/delete_account/",
       "/pelcro-test/",
-      "/tncms/counter/",
-      "/tncms/webservice/",
-      "/tncms/search/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/tax/"
+      "/tncms/counter/",
+      "/tncms/media/",
+      "/tncms/dmp/"
      ]
     },
     "PerplexityBot": {
@@ -85635,11 +86266,11 @@
       "/newsletter-templates/test/",
       "/nowapp/delete_account/",
       "/pelcro-test/",
-      "/tncms/counter/",
-      "/tncms/webservice/",
-      "/tncms/search/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/tax/"
+      "/tncms/counter/",
+      "/tncms/media/",
+      "/tncms/dmp/"
      ]
     },
     "Perplexity-User": {
@@ -85652,11 +86283,11 @@
       "/newsletter-templates/test/",
       "/nowapp/delete_account/",
       "/pelcro-test/",
-      "/tncms/counter/",
-      "/tncms/webservice/",
-      "/tncms/search/",
+      "/tncms/openweb/*",
       "/tncms/messaging/",
-      "/tncms/tax/"
+      "/tncms/counter/",
+      "/tncms/media/",
+      "/tncms/dmp/"
      ]
     }
    },
@@ -86095,11 +86726,11 @@
       "/archives/",
       "/other/",
       "/test/",
-      "/tncms/search/",
-      "/tncms/messaging/",
-      "/tncms/tax/",
-      "/tncms/csrf/",
-      "/tncms/gtm/"
+      "/tncms/openweb/*",
+      "/tncms/track/",
+      "/tncms/webservice/",
+      "/tncms/admin/",
+      "/tncms/tax/"
      ]
     },
     "PerplexityBot": {
@@ -86122,11 +86753,11 @@
       "/archives/",
       "/other/",
       "/test/",
-      "/tncms/search/",
-      "/tncms/messaging/",
-      "/tncms/tax/",
-      "/tncms/csrf/",
-      "/tncms/gtm/"
+      "/tncms/openweb/*",
+      "/tncms/track/",
+      "/tncms/webservice/",
+      "/tncms/admin/",
+      "/tncms/tax/"
      ]
     },
     "Perplexity-User": {
@@ -86139,11 +86770,11 @@
       "/archives/",
       "/other/",
       "/test/",
-      "/tncms/search/",
-      "/tncms/messaging/",
-      "/tncms/tax/",
-      "/tncms/csrf/",
-      "/tncms/gtm/"
+      "/tncms/openweb/*",
+      "/tncms/track/",
+      "/tncms/webservice/",
+      "/tncms/admin/",
+      "/tncms/tax/"
      ]
     }
    },
@@ -86408,13 +87039,13 @@
       "/tncms/tracking/",
       "/_services/",
       "/sports/olympics/",
-      "/tncms/tax/",
-      "/tncms/messaging/",
-      "/tncms/gtm/",
-      "/tncms/track/",
-      "/tncms/webservice/",
+      "/tncms/weather/",
       "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/messaging/",
+      "/tncms/webservice/",
+      "/tncms/track/",
+      "/tncms/tax/",
+      "/tncms/openweb/*"
      ]
     },
     "PerplexityBot": {
@@ -86435,13 +87066,13 @@
       "/tncms/tracking/",
       "/_services/",
       "/sports/olympics/",
-      "/tncms/tax/",
-      "/tncms/messaging/",
-      "/tncms/gtm/",
-      "/tncms/track/",
-      "/tncms/webservice/",
+      "/tncms/weather/",
       "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/messaging/",
+      "/tncms/webservice/",
+      "/tncms/track/",
+      "/tncms/tax/",
+      "/tncms/openweb/*"
      ]
     },
     "Perplexity-User": {
@@ -86452,13 +87083,13 @@
       "/tncms/tracking/",
       "/_services/",
       "/sports/olympics/",
-      "/tncms/tax/",
-      "/tncms/messaging/",
-      "/tncms/gtm/",
-      "/tncms/track/",
-      "/tncms/webservice/",
+      "/tncms/weather/",
       "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/messaging/",
+      "/tncms/webservice/",
+      "/tncms/track/",
+      "/tncms/tax/",
+      "/tncms/openweb/*"
      ]
     }
    },
@@ -87331,8 +87962,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openid2/",
+      "/tncms/track/"
      ]
     },
     "CCBot": {
@@ -87348,8 +87979,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openid2/",
+      "/tncms/track/"
      ]
     },
     "ClaudeBot": {
@@ -87365,8 +87996,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openid2/",
+      "/tncms/track/"
      ]
     },
     "anthropic-ai": {
@@ -87382,8 +88013,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openid2/",
+      "/tncms/track/"
      ]
     },
     "Google-Extended": {
@@ -87399,8 +88030,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openid2/",
+      "/tncms/track/"
      ]
     },
     "Applebot-Extended": {
@@ -87416,8 +88047,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openid2/",
+      "/tncms/track/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -87433,8 +88064,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openid2/",
+      "/tncms/track/"
      ]
     },
     "Bytespider": {
@@ -87450,8 +88081,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openid2/",
+      "/tncms/track/"
      ]
     },
     "OAI-SearchBot": {
@@ -87467,8 +88098,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openid2/",
+      "/tncms/track/"
      ]
     },
     "Claude-SearchBot": {
@@ -87484,8 +88115,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openid2/",
+      "/tncms/track/"
      ]
     },
     "PerplexityBot": {
@@ -87501,8 +88132,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openid2/",
+      "/tncms/track/"
      ]
     },
     "ChatGPT-User": {
@@ -87518,8 +88149,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openid2/",
+      "/tncms/track/"
      ]
     },
     "Claude-User": {
@@ -87535,8 +88166,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openid2/",
+      "/tncms/track/"
      ]
     },
     "Perplexity-User": {
@@ -87552,8 +88183,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openid2/",
+      "/tncms/track/"
      ]
     }
    },
@@ -88506,8 +89137,8 @@
       "/test/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/dmp/",
+      "/tncms/block/"
      ]
     },
     "CCBot": {
@@ -88523,8 +89154,8 @@
       "/test/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/dmp/",
+      "/tncms/block/"
      ]
     },
     "ClaudeBot": {
@@ -88540,8 +89171,8 @@
       "/test/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/dmp/",
+      "/tncms/block/"
      ]
     },
     "anthropic-ai": {
@@ -88557,8 +89188,8 @@
       "/test/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/dmp/",
+      "/tncms/block/"
      ]
     },
     "Google-Extended": {
@@ -88574,8 +89205,8 @@
       "/test/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/dmp/",
+      "/tncms/block/"
      ]
     },
     "Applebot-Extended": {
@@ -88591,8 +89222,8 @@
       "/test/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/dmp/",
+      "/tncms/block/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -88608,8 +89239,8 @@
       "/test/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/dmp/",
+      "/tncms/block/"
      ]
     },
     "Bytespider": {
@@ -88625,8 +89256,8 @@
       "/test/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/dmp/",
+      "/tncms/block/"
      ]
     },
     "OAI-SearchBot": {
@@ -88642,8 +89273,8 @@
       "/test/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/dmp/",
+      "/tncms/block/"
      ]
     },
     "Claude-SearchBot": {
@@ -88659,8 +89290,8 @@
       "/test/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/dmp/",
+      "/tncms/block/"
      ]
     },
     "PerplexityBot": {
@@ -88676,8 +89307,8 @@
       "/test/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/dmp/",
+      "/tncms/block/"
      ]
     },
     "ChatGPT-User": {
@@ -88693,8 +89324,8 @@
       "/test/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/dmp/",
+      "/tncms/block/"
      ]
     },
     "Claude-User": {
@@ -88710,8 +89341,8 @@
       "/test/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/dmp/",
+      "/tncms/block/"
      ]
     },
     "Perplexity-User": {
@@ -88727,8 +89358,8 @@
       "/test/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/dmp/",
+      "/tncms/block/"
      ]
     }
    },
@@ -88764,11 +89395,11 @@
       "/test/",
       "/newsletters/arts_and_entertainment/",
       "/nowapp/delete_account/",
-      "/tncms/counter/",
-      "/tncms/block/",
-      "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/",
+      "/tncms/auth/"
      ]
     },
     "CCBot": {
@@ -88781,11 +89412,11 @@
       "/test/",
       "/newsletters/arts_and_entertainment/",
       "/nowapp/delete_account/",
-      "/tncms/counter/",
-      "/tncms/block/",
-      "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/",
+      "/tncms/auth/"
      ]
     },
     "ClaudeBot": {
@@ -88798,11 +89429,11 @@
       "/test/",
       "/newsletters/arts_and_entertainment/",
       "/nowapp/delete_account/",
-      "/tncms/counter/",
-      "/tncms/block/",
-      "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/",
+      "/tncms/auth/"
      ]
     },
     "anthropic-ai": {
@@ -88815,11 +89446,11 @@
       "/test/",
       "/newsletters/arts_and_entertainment/",
       "/nowapp/delete_account/",
-      "/tncms/counter/",
-      "/tncms/block/",
-      "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/",
+      "/tncms/auth/"
      ]
     },
     "Google-Extended": {
@@ -88832,11 +89463,11 @@
       "/test/",
       "/newsletters/arts_and_entertainment/",
       "/nowapp/delete_account/",
-      "/tncms/counter/",
-      "/tncms/block/",
-      "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/",
+      "/tncms/auth/"
      ]
     },
     "Applebot-Extended": {
@@ -88849,11 +89480,11 @@
       "/test/",
       "/newsletters/arts_and_entertainment/",
       "/nowapp/delete_account/",
-      "/tncms/counter/",
-      "/tncms/block/",
-      "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/",
+      "/tncms/auth/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -88866,11 +89497,11 @@
       "/test/",
       "/newsletters/arts_and_entertainment/",
       "/nowapp/delete_account/",
-      "/tncms/counter/",
-      "/tncms/block/",
-      "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/",
+      "/tncms/auth/"
      ]
     },
     "Bytespider": {
@@ -88883,11 +89514,11 @@
       "/test/",
       "/newsletters/arts_and_entertainment/",
       "/nowapp/delete_account/",
-      "/tncms/counter/",
-      "/tncms/block/",
-      "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/",
+      "/tncms/auth/"
      ]
     },
     "OAI-SearchBot": {
@@ -88900,11 +89531,11 @@
       "/test/",
       "/newsletters/arts_and_entertainment/",
       "/nowapp/delete_account/",
-      "/tncms/counter/",
-      "/tncms/block/",
-      "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/",
+      "/tncms/auth/"
      ]
     },
     "Claude-SearchBot": {
@@ -88917,11 +89548,11 @@
       "/test/",
       "/newsletters/arts_and_entertainment/",
       "/nowapp/delete_account/",
-      "/tncms/counter/",
-      "/tncms/block/",
-      "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/",
+      "/tncms/auth/"
      ]
     },
     "PerplexityBot": {
@@ -88934,11 +89565,11 @@
       "/test/",
       "/newsletters/arts_and_entertainment/",
       "/nowapp/delete_account/",
-      "/tncms/counter/",
-      "/tncms/block/",
-      "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/",
+      "/tncms/auth/"
      ]
     },
     "ChatGPT-User": {
@@ -88951,11 +89582,11 @@
       "/test/",
       "/newsletters/arts_and_entertainment/",
       "/nowapp/delete_account/",
-      "/tncms/counter/",
-      "/tncms/block/",
-      "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/",
+      "/tncms/auth/"
      ]
     },
     "Claude-User": {
@@ -88968,11 +89599,11 @@
       "/test/",
       "/newsletters/arts_and_entertainment/",
       "/nowapp/delete_account/",
-      "/tncms/counter/",
-      "/tncms/block/",
-      "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/",
+      "/tncms/auth/"
      ]
     },
     "Perplexity-User": {
@@ -88985,11 +89616,11 @@
       "/test/",
       "/newsletters/arts_and_entertainment/",
       "/nowapp/delete_account/",
-      "/tncms/counter/",
-      "/tncms/block/",
-      "/tncms/messaging/",
-      "/tncms/admin/",
-      "/tncms/openweb/*"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/",
+      "/tncms/auth/"
      ]
     }
    },
@@ -89173,12 +89804,12 @@
       "/_services/",
       "/nowapp/delete_account/",
       "/video/live/live_noindex/",
-      "/tncms/csrf/",
       "/tncms/gtm/",
-      "/tncms/tax/",
-      "/tncms/openid2/",
+      "/tncms/media/",
       "/tncms/messaging/",
-      "/tncms/track/"
+      "/tncms/csrf/",
+      "/tncms/track/",
+      "/tncms/auth/"
      ]
     },
     "PerplexityBot": {
@@ -89200,12 +89831,12 @@
       "/_services/",
       "/nowapp/delete_account/",
       "/video/live/live_noindex/",
-      "/tncms/csrf/",
       "/tncms/gtm/",
-      "/tncms/tax/",
-      "/tncms/openid2/",
+      "/tncms/media/",
       "/tncms/messaging/",
-      "/tncms/track/"
+      "/tncms/csrf/",
+      "/tncms/track/",
+      "/tncms/auth/"
      ]
     },
     "Perplexity-User": {
@@ -89217,12 +89848,12 @@
       "/_services/",
       "/nowapp/delete_account/",
       "/video/live/live_noindex/",
-      "/tncms/csrf/",
       "/tncms/gtm/",
-      "/tncms/tax/",
-      "/tncms/openid2/",
+      "/tncms/media/",
       "/tncms/messaging/",
-      "/tncms/track/"
+      "/tncms/csrf/",
+      "/tncms/track/",
+      "/tncms/auth/"
      ]
     }
    },
@@ -90004,9 +90635,9 @@
       "/site/forms/printrequest/",
       "/test/",
       "/test_homepage/",
-      "/tncms/gtm/",
-      "/tncms/csrf/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/"
      ]
     },
     "CCBot": {
@@ -90021,9 +90652,9 @@
       "/site/forms/printrequest/",
       "/test/",
       "/test_homepage/",
-      "/tncms/gtm/",
-      "/tncms/csrf/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/"
      ]
     },
     "ClaudeBot": {
@@ -90038,9 +90669,9 @@
       "/site/forms/printrequest/",
       "/test/",
       "/test_homepage/",
-      "/tncms/gtm/",
-      "/tncms/csrf/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/"
      ]
     },
     "anthropic-ai": {
@@ -90055,9 +90686,9 @@
       "/site/forms/printrequest/",
       "/test/",
       "/test_homepage/",
-      "/tncms/gtm/",
-      "/tncms/csrf/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/"
      ]
     },
     "Google-Extended": {
@@ -90072,9 +90703,9 @@
       "/site/forms/printrequest/",
       "/test/",
       "/test_homepage/",
-      "/tncms/gtm/",
-      "/tncms/csrf/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/"
      ]
     },
     "Applebot-Extended": {
@@ -90089,9 +90720,9 @@
       "/site/forms/printrequest/",
       "/test/",
       "/test_homepage/",
-      "/tncms/gtm/",
-      "/tncms/csrf/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -90106,9 +90737,9 @@
       "/site/forms/printrequest/",
       "/test/",
       "/test_homepage/",
-      "/tncms/gtm/",
-      "/tncms/csrf/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/"
      ]
     },
     "Bytespider": {
@@ -90123,9 +90754,9 @@
       "/site/forms/printrequest/",
       "/test/",
       "/test_homepage/",
-      "/tncms/gtm/",
-      "/tncms/csrf/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/"
      ]
     },
     "OAI-SearchBot": {
@@ -90140,9 +90771,9 @@
       "/site/forms/printrequest/",
       "/test/",
       "/test_homepage/",
-      "/tncms/gtm/",
-      "/tncms/csrf/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/"
      ]
     },
     "Claude-SearchBot": {
@@ -90157,9 +90788,9 @@
       "/site/forms/printrequest/",
       "/test/",
       "/test_homepage/",
-      "/tncms/gtm/",
-      "/tncms/csrf/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/"
      ]
     },
     "PerplexityBot": {
@@ -90174,9 +90805,9 @@
       "/site/forms/printrequest/",
       "/test/",
       "/test_homepage/",
-      "/tncms/gtm/",
-      "/tncms/csrf/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/"
      ]
     },
     "ChatGPT-User": {
@@ -90191,9 +90822,9 @@
       "/site/forms/printrequest/",
       "/test/",
       "/test_homepage/",
-      "/tncms/gtm/",
-      "/tncms/csrf/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/"
      ]
     },
     "Claude-User": {
@@ -90208,9 +90839,9 @@
       "/site/forms/printrequest/",
       "/test/",
       "/test_homepage/",
-      "/tncms/gtm/",
-      "/tncms/csrf/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/"
      ]
     },
     "Perplexity-User": {
@@ -90225,9 +90856,9 @@
       "/site/forms/printrequest/",
       "/test/",
       "/test_homepage/",
-      "/tncms/gtm/",
-      "/tncms/csrf/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/",
+      "/tncms/tax/",
+      "/tncms/messaging/"
      ]
     }
    },
@@ -90321,9 +90952,9 @@
       "/exclusives/extra/everydayheroes/",
       "/place_an_ad/",
       "/test/homepage_test/",
-      "/tncms/tax/",
-      "/tncms/messaging/",
-      "/tncms/gtm/"
+      "/tncms/openid2/",
+      "/tncms/dmp/",
+      "/tncms/openweb/*"
      ]
     },
     "PerplexityBot": {
@@ -90348,9 +90979,9 @@
       "/exclusives/extra/everydayheroes/",
       "/place_an_ad/",
       "/test/homepage_test/",
-      "/tncms/tax/",
-      "/tncms/messaging/",
-      "/tncms/gtm/"
+      "/tncms/openid2/",
+      "/tncms/dmp/",
+      "/tncms/openweb/*"
      ]
     },
     "Perplexity-User": {
@@ -90365,9 +90996,9 @@
       "/exclusives/extra/everydayheroes/",
       "/place_an_ad/",
       "/test/homepage_test/",
-      "/tncms/tax/",
-      "/tncms/messaging/",
-      "/tncms/gtm/"
+      "/tncms/openid2/",
+      "/tncms/dmp/",
+      "/tncms/openweb/*"
      ]
     }
    },
@@ -90664,11 +91295,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
+      "/tncms/messaging/",
+      "/tncms/tax/",
       "/tncms/block/",
-      "/tncms/openid2/",
-      "/tncms/webservice/",
-      "/tncms/search/"
+      "/tncms/weather/",
+      "/tncms/openid2/"
      ]
     },
     "CCBot": {
@@ -90681,11 +91312,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
+      "/tncms/messaging/",
+      "/tncms/tax/",
       "/tncms/block/",
-      "/tncms/openid2/",
-      "/tncms/webservice/",
-      "/tncms/search/"
+      "/tncms/weather/",
+      "/tncms/openid2/"
      ]
     },
     "ClaudeBot": {
@@ -90698,11 +91329,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
+      "/tncms/messaging/",
+      "/tncms/tax/",
       "/tncms/block/",
-      "/tncms/openid2/",
-      "/tncms/webservice/",
-      "/tncms/search/"
+      "/tncms/weather/",
+      "/tncms/openid2/"
      ]
     },
     "anthropic-ai": {
@@ -90715,11 +91346,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
+      "/tncms/messaging/",
+      "/tncms/tax/",
       "/tncms/block/",
-      "/tncms/openid2/",
-      "/tncms/webservice/",
-      "/tncms/search/"
+      "/tncms/weather/",
+      "/tncms/openid2/"
      ]
     },
     "Google-Extended": {
@@ -90732,11 +91363,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
+      "/tncms/messaging/",
+      "/tncms/tax/",
       "/tncms/block/",
-      "/tncms/openid2/",
-      "/tncms/webservice/",
-      "/tncms/search/"
+      "/tncms/weather/",
+      "/tncms/openid2/"
      ]
     },
     "Applebot-Extended": {
@@ -90749,11 +91380,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
+      "/tncms/messaging/",
+      "/tncms/tax/",
       "/tncms/block/",
-      "/tncms/openid2/",
-      "/tncms/webservice/",
-      "/tncms/search/"
+      "/tncms/weather/",
+      "/tncms/openid2/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -90766,11 +91397,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
+      "/tncms/messaging/",
+      "/tncms/tax/",
       "/tncms/block/",
-      "/tncms/openid2/",
-      "/tncms/webservice/",
-      "/tncms/search/"
+      "/tncms/weather/",
+      "/tncms/openid2/"
      ]
     },
     "Bytespider": {
@@ -90783,11 +91414,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
+      "/tncms/messaging/",
+      "/tncms/tax/",
       "/tncms/block/",
-      "/tncms/openid2/",
-      "/tncms/webservice/",
-      "/tncms/search/"
+      "/tncms/weather/",
+      "/tncms/openid2/"
      ]
     },
     "OAI-SearchBot": {
@@ -90800,11 +91431,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
+      "/tncms/messaging/",
+      "/tncms/tax/",
       "/tncms/block/",
-      "/tncms/openid2/",
-      "/tncms/webservice/",
-      "/tncms/search/"
+      "/tncms/weather/",
+      "/tncms/openid2/"
      ]
     },
     "Claude-SearchBot": {
@@ -90817,11 +91448,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
+      "/tncms/messaging/",
+      "/tncms/tax/",
       "/tncms/block/",
-      "/tncms/openid2/",
-      "/tncms/webservice/",
-      "/tncms/search/"
+      "/tncms/weather/",
+      "/tncms/openid2/"
      ]
     },
     "PerplexityBot": {
@@ -90834,11 +91465,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
+      "/tncms/messaging/",
+      "/tncms/tax/",
       "/tncms/block/",
-      "/tncms/openid2/",
-      "/tncms/webservice/",
-      "/tncms/search/"
+      "/tncms/weather/",
+      "/tncms/openid2/"
      ]
     },
     "ChatGPT-User": {
@@ -90851,11 +91482,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
+      "/tncms/messaging/",
+      "/tncms/tax/",
       "/tncms/block/",
-      "/tncms/openid2/",
-      "/tncms/webservice/",
-      "/tncms/search/"
+      "/tncms/weather/",
+      "/tncms/openid2/"
      ]
     },
     "Claude-User": {
@@ -90868,11 +91499,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
+      "/tncms/messaging/",
+      "/tncms/tax/",
       "/tncms/block/",
-      "/tncms/openid2/",
-      "/tncms/webservice/",
-      "/tncms/search/"
+      "/tncms/weather/",
+      "/tncms/openid2/"
      ]
     },
     "Perplexity-User": {
@@ -90885,11 +91516,11 @@
       "/exclusive/get-healthy/",
       "/exclusive/subscription/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
+      "/tncms/messaging/",
+      "/tncms/tax/",
       "/tncms/block/",
-      "/tncms/openid2/",
-      "/tncms/webservice/",
-      "/tncms/search/"
+      "/tncms/weather/",
+      "/tncms/openid2/"
      ]
     }
    },
@@ -91145,7 +91776,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "CCBot": {
@@ -91162,7 +91793,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "ClaudeBot": {
@@ -91179,7 +91810,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "anthropic-ai": {
@@ -91196,7 +91827,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "Google-Extended": {
@@ -91213,7 +91844,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "Applebot-Extended": {
@@ -91230,7 +91861,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -91247,7 +91878,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "Bytespider": {
@@ -91264,7 +91895,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "OAI-SearchBot": {
@@ -91281,7 +91912,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "Claude-SearchBot": {
@@ -91298,7 +91929,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "PerplexityBot": {
@@ -91315,7 +91946,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "ChatGPT-User": {
@@ -91332,7 +91963,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "Claude-User": {
@@ -91349,7 +91980,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     },
     "Perplexity-User": {
@@ -91366,7 +91997,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/gtm/"
+      "/tncms/media/"
      ]
     }
    },
@@ -93542,7 +94173,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/topic/",
-      "/tncms/messaging/"
+      "/tncms/gtm/"
      ]
     },
     "CCBot": {
@@ -93559,7 +94190,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/topic/",
-      "/tncms/messaging/"
+      "/tncms/gtm/"
      ]
     },
     "ClaudeBot": {
@@ -93576,7 +94207,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/topic/",
-      "/tncms/messaging/"
+      "/tncms/gtm/"
      ]
     },
     "anthropic-ai": {
@@ -93593,7 +94224,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/topic/",
-      "/tncms/messaging/"
+      "/tncms/gtm/"
      ]
     },
     "Google-Extended": {
@@ -93610,7 +94241,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/topic/",
-      "/tncms/messaging/"
+      "/tncms/gtm/"
      ]
     },
     "Applebot-Extended": {
@@ -93627,7 +94258,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/topic/",
-      "/tncms/messaging/"
+      "/tncms/gtm/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -93644,7 +94275,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/topic/",
-      "/tncms/messaging/"
+      "/tncms/gtm/"
      ]
     },
     "Bytespider": {
@@ -93661,7 +94292,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/topic/",
-      "/tncms/messaging/"
+      "/tncms/gtm/"
      ]
     },
     "OAI-SearchBot": {
@@ -93678,7 +94309,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/topic/",
-      "/tncms/messaging/"
+      "/tncms/gtm/"
      ]
     },
     "Claude-SearchBot": {
@@ -93695,7 +94326,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/topic/",
-      "/tncms/messaging/"
+      "/tncms/gtm/"
      ]
     },
     "PerplexityBot": {
@@ -93712,7 +94343,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/topic/",
-      "/tncms/messaging/"
+      "/tncms/gtm/"
      ]
     },
     "ChatGPT-User": {
@@ -93729,7 +94360,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/topic/",
-      "/tncms/messaging/"
+      "/tncms/gtm/"
      ]
     },
     "Claude-User": {
@@ -93746,7 +94377,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/topic/",
-      "/tncms/messaging/"
+      "/tncms/gtm/"
      ]
     },
     "Perplexity-User": {
@@ -93763,7 +94394,7 @@
       "/nowapp/delete_account/",
       "/test/",
       "/topic/",
-      "/tncms/messaging/"
+      "/tncms/gtm/"
      ]
     }
    },
@@ -94823,8 +95454,8 @@
       "/newsletters/intro/",
       "/newsletters/obituaries/",
       "/nonsub-register/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "CCBot": {
@@ -94840,8 +95471,8 @@
       "/newsletters/intro/",
       "/newsletters/obituaries/",
       "/nonsub-register/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "ClaudeBot": {
@@ -94857,8 +95488,8 @@
       "/newsletters/intro/",
       "/newsletters/obituaries/",
       "/nonsub-register/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "anthropic-ai": {
@@ -94874,8 +95505,8 @@
       "/newsletters/intro/",
       "/newsletters/obituaries/",
       "/nonsub-register/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "Google-Extended": {
@@ -94891,8 +95522,8 @@
       "/newsletters/intro/",
       "/newsletters/obituaries/",
       "/nonsub-register/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "Applebot-Extended": {
@@ -94908,8 +95539,8 @@
       "/newsletters/intro/",
       "/newsletters/obituaries/",
       "/nonsub-register/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -94925,8 +95556,8 @@
       "/newsletters/intro/",
       "/newsletters/obituaries/",
       "/nonsub-register/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "Bytespider": {
@@ -94942,8 +95573,8 @@
       "/newsletters/intro/",
       "/newsletters/obituaries/",
       "/nonsub-register/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "OAI-SearchBot": {
@@ -94959,8 +95590,8 @@
       "/newsletters/intro/",
       "/newsletters/obituaries/",
       "/nonsub-register/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "Claude-SearchBot": {
@@ -94976,8 +95607,8 @@
       "/newsletters/intro/",
       "/newsletters/obituaries/",
       "/nonsub-register/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "PerplexityBot": {
@@ -94993,8 +95624,8 @@
       "/newsletters/intro/",
       "/newsletters/obituaries/",
       "/nonsub-register/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "ChatGPT-User": {
@@ -95010,8 +95641,8 @@
       "/newsletters/intro/",
       "/newsletters/obituaries/",
       "/nonsub-register/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "Claude-User": {
@@ -95027,8 +95658,8 @@
       "/newsletters/intro/",
       "/newsletters/obituaries/",
       "/nonsub-register/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     },
     "Perplexity-User": {
@@ -95044,8 +95675,8 @@
       "/newsletters/intro/",
       "/newsletters/obituaries/",
       "/nonsub-register/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*"
+      "/tncms/auth/",
+      "/tncms/admin/"
      ]
     }
    },
@@ -95055,7 +95686,7 @@
   },
   {
    "domain": "mdjonline.com",
-   "fetched": "https://www.mdjonline.com/robots.txt",
+   "fetched": "https://mdjonline.com/robots.txt",
    "error": null,
    "edge": "unknown",
    "cloudflare_managed": false,
@@ -95085,11 +95716,11 @@
       "/constant_contact/",
       "/native/delete_account/",
       "/news/documents/",
-      "/tncms/messaging/",
-      "/tncms/gtm/",
-      "/tncms/webservice/",
+      "/tncms/auth/",
+      "/tncms/csrf/",
+      "/tncms/dmp/",
       "/tncms/media/",
-      "/tncms/search/"
+      "/tncms/openweb/*"
      ]
     },
     "Google-Extended": {
@@ -95122,11 +95753,11 @@
       "/constant_contact/",
       "/native/delete_account/",
       "/news/documents/",
-      "/tncms/messaging/",
-      "/tncms/gtm/",
-      "/tncms/webservice/",
+      "/tncms/auth/",
+      "/tncms/csrf/",
+      "/tncms/dmp/",
       "/tncms/media/",
-      "/tncms/search/"
+      "/tncms/openweb/*"
      ]
     },
     "Claude-SearchBot": {
@@ -95139,11 +95770,11 @@
       "/constant_contact/",
       "/native/delete_account/",
       "/news/documents/",
-      "/tncms/messaging/",
-      "/tncms/gtm/",
-      "/tncms/webservice/",
+      "/tncms/auth/",
+      "/tncms/csrf/",
+      "/tncms/dmp/",
       "/tncms/media/",
-      "/tncms/search/"
+      "/tncms/openweb/*"
      ]
     },
     "PerplexityBot": {
@@ -95156,11 +95787,11 @@
       "/constant_contact/",
       "/native/delete_account/",
       "/news/documents/",
-      "/tncms/messaging/",
-      "/tncms/gtm/",
-      "/tncms/webservice/",
+      "/tncms/auth/",
+      "/tncms/csrf/",
+      "/tncms/dmp/",
       "/tncms/media/",
-      "/tncms/search/"
+      "/tncms/openweb/*"
      ]
     },
     "ChatGPT-User": {
@@ -95173,11 +95804,11 @@
       "/constant_contact/",
       "/native/delete_account/",
       "/news/documents/",
-      "/tncms/messaging/",
-      "/tncms/gtm/",
-      "/tncms/webservice/",
+      "/tncms/auth/",
+      "/tncms/csrf/",
+      "/tncms/dmp/",
       "/tncms/media/",
-      "/tncms/search/"
+      "/tncms/openweb/*"
      ]
     },
     "Claude-User": {
@@ -95190,11 +95821,11 @@
       "/constant_contact/",
       "/native/delete_account/",
       "/news/documents/",
-      "/tncms/messaging/",
-      "/tncms/gtm/",
-      "/tncms/webservice/",
+      "/tncms/auth/",
+      "/tncms/csrf/",
+      "/tncms/dmp/",
       "/tncms/media/",
-      "/tncms/search/"
+      "/tncms/openweb/*"
      ]
     },
     "Perplexity-User": {
@@ -95207,11 +95838,11 @@
       "/constant_contact/",
       "/native/delete_account/",
       "/news/documents/",
-      "/tncms/messaging/",
-      "/tncms/gtm/",
-      "/tncms/webservice/",
+      "/tncms/auth/",
+      "/tncms/csrf/",
+      "/tncms/dmp/",
       "/tncms/media/",
-      "/tncms/search/"
+      "/tncms/openweb/*"
      ]
     }
    },
@@ -95278,14 +95909,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/gtm/",
       "/tncms/media/",
-      "/tncms/messaging/",
       "/tncms/csrf/",
-      "/tncms/track/",
-      "/tncms/auth/",
       "/tncms/webservice/",
-      "/tncms/admin/"
+      "/tncms/gtm/",
+      "/tncms/dmp/",
+      "/tncms/block/",
+      "/tncms/admin/",
+      "/tncms/auth/"
      ]
     },
     "PerplexityBot": {
@@ -95305,14 +95936,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/gtm/",
       "/tncms/media/",
-      "/tncms/messaging/",
       "/tncms/csrf/",
-      "/tncms/track/",
-      "/tncms/auth/",
       "/tncms/webservice/",
-      "/tncms/admin/"
+      "/tncms/gtm/",
+      "/tncms/dmp/",
+      "/tncms/block/",
+      "/tncms/admin/",
+      "/tncms/auth/"
      ]
     },
     "Perplexity-User": {
@@ -95322,14 +95953,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/gtm/",
       "/tncms/media/",
-      "/tncms/messaging/",
       "/tncms/csrf/",
-      "/tncms/track/",
-      "/tncms/auth/",
       "/tncms/webservice/",
-      "/tncms/admin/"
+      "/tncms/gtm/",
+      "/tncms/dmp/",
+      "/tncms/block/",
+      "/tncms/admin/",
+      "/tncms/auth/"
      ]
     }
    },
@@ -96314,12 +96945,12 @@
       "/_services/",
       "/myaccount/",
       "/test/",
-      "/tncms/auth/",
-      "/tncms/csrf/",
+      "/tncms/webservice/",
+      "/tncms/tax/",
       "/tncms/dmp/",
-      "/tncms/media/",
-      "/tncms/openweb/*",
-      "/tncms/weather/"
+      "/tncms/auth/",
+      "/tncms/weather/",
+      "/tncms/track/"
      ]
     },
     "Applebot-Extended": {
@@ -96351,12 +96982,12 @@
       "/_services/",
       "/myaccount/",
       "/test/",
-      "/tncms/auth/",
-      "/tncms/csrf/",
+      "/tncms/webservice/",
+      "/tncms/tax/",
       "/tncms/dmp/",
-      "/tncms/media/",
-      "/tncms/openweb/*",
-      "/tncms/weather/"
+      "/tncms/auth/",
+      "/tncms/weather/",
+      "/tncms/track/"
      ]
     },
     "PerplexityBot": {
@@ -96378,12 +97009,12 @@
       "/_services/",
       "/myaccount/",
       "/test/",
-      "/tncms/auth/",
-      "/tncms/csrf/",
+      "/tncms/webservice/",
+      "/tncms/tax/",
       "/tncms/dmp/",
-      "/tncms/media/",
-      "/tncms/openweb/*",
-      "/tncms/weather/"
+      "/tncms/auth/",
+      "/tncms/weather/",
+      "/tncms/track/"
      ]
     },
     "Perplexity-User": {
@@ -96395,12 +97026,12 @@
       "/_services/",
       "/myaccount/",
       "/test/",
-      "/tncms/auth/",
-      "/tncms/csrf/",
+      "/tncms/webservice/",
+      "/tncms/tax/",
       "/tncms/dmp/",
-      "/tncms/media/",
-      "/tncms/openweb/*",
-      "/tncms/weather/"
+      "/tncms/auth/",
+      "/tncms/weather/",
+      "/tncms/track/"
      ]
     }
    },
@@ -96519,8 +97150,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/media/",
-      "/tncms/messaging/"
+      "/tncms/tax/",
+      "/tncms/media/"
      ]
     },
     "CCBot": {
@@ -96536,8 +97167,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/media/",
-      "/tncms/messaging/"
+      "/tncms/tax/",
+      "/tncms/media/"
      ]
     },
     "ClaudeBot": {
@@ -96553,8 +97184,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/media/",
-      "/tncms/messaging/"
+      "/tncms/tax/",
+      "/tncms/media/"
      ]
     },
     "anthropic-ai": {
@@ -96570,8 +97201,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/media/",
-      "/tncms/messaging/"
+      "/tncms/tax/",
+      "/tncms/media/"
      ]
     },
     "Google-Extended": {
@@ -96587,8 +97218,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/media/",
-      "/tncms/messaging/"
+      "/tncms/tax/",
+      "/tncms/media/"
      ]
     },
     "Applebot-Extended": {
@@ -96604,8 +97235,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/media/",
-      "/tncms/messaging/"
+      "/tncms/tax/",
+      "/tncms/media/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -96621,8 +97252,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/media/",
-      "/tncms/messaging/"
+      "/tncms/tax/",
+      "/tncms/media/"
      ]
     },
     "Bytespider": {
@@ -96638,8 +97269,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/media/",
-      "/tncms/messaging/"
+      "/tncms/tax/",
+      "/tncms/media/"
      ]
     },
     "OAI-SearchBot": {
@@ -96655,8 +97286,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/media/",
-      "/tncms/messaging/"
+      "/tncms/tax/",
+      "/tncms/media/"
      ]
     },
     "Claude-SearchBot": {
@@ -96672,8 +97303,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/media/",
-      "/tncms/messaging/"
+      "/tncms/tax/",
+      "/tncms/media/"
      ]
     },
     "PerplexityBot": {
@@ -96689,8 +97320,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/media/",
-      "/tncms/messaging/"
+      "/tncms/tax/",
+      "/tncms/media/"
      ]
     },
     "ChatGPT-User": {
@@ -96706,8 +97337,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/media/",
-      "/tncms/messaging/"
+      "/tncms/tax/",
+      "/tncms/media/"
      ]
     },
     "Claude-User": {
@@ -96723,8 +97354,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/media/",
-      "/tncms/messaging/"
+      "/tncms/tax/",
+      "/tncms/media/"
      ]
     },
     "Perplexity-User": {
@@ -96740,8 +97371,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/media/",
-      "/tncms/messaging/"
+      "/tncms/tax/",
+      "/tncms/media/"
      ]
     }
    },
@@ -97397,14 +98028,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/counter/",
-      "/tncms/block/",
-      "/tncms/messaging/",
+      "/tncms/auth/",
       "/tncms/admin/",
-      "/tncms/openweb/*",
-      "/tncms/track/",
-      "/tncms/webservice/",
-      "/tncms/dmp/"
+      "/tncms/media/",
+      "/tncms/gtm/",
+      "/tncms/block/",
+      "/tncms/dmp/",
+      "/tncms/counter/",
+      "/tncms/openweb/*"
      ]
     },
     "PerplexityBot": {
@@ -97424,14 +98055,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/counter/",
-      "/tncms/block/",
-      "/tncms/messaging/",
+      "/tncms/auth/",
       "/tncms/admin/",
-      "/tncms/openweb/*",
-      "/tncms/track/",
-      "/tncms/webservice/",
-      "/tncms/dmp/"
+      "/tncms/media/",
+      "/tncms/gtm/",
+      "/tncms/block/",
+      "/tncms/dmp/",
+      "/tncms/counter/",
+      "/tncms/openweb/*"
      ]
     },
     "Perplexity-User": {
@@ -97441,14 +98072,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/counter/",
-      "/tncms/block/",
-      "/tncms/messaging/",
+      "/tncms/auth/",
       "/tncms/admin/",
-      "/tncms/openweb/*",
-      "/tncms/track/",
-      "/tncms/webservice/",
-      "/tncms/dmp/"
+      "/tncms/media/",
+      "/tncms/gtm/",
+      "/tncms/block/",
+      "/tncms/dmp/",
+      "/tncms/counter/",
+      "/tncms/openweb/*"
      ]
     }
    },
@@ -98212,10 +98843,10 @@
       "/subscribe/kiosk/",
       "/subscribe/return/",
       "/test/",
-      "/tncms/gtm/",
-      "/tncms/dmp/",
       "/tncms/messaging/",
-      "/tncms/tax/"
+      "/tncms/tax/",
+      "/tncms/block/",
+      "/tncms/weather/"
      ]
     },
     "PerplexityBot": {
@@ -98239,10 +98870,10 @@
       "/subscribe/kiosk/",
       "/subscribe/return/",
       "/test/",
-      "/tncms/gtm/",
-      "/tncms/dmp/",
       "/tncms/messaging/",
-      "/tncms/tax/"
+      "/tncms/tax/",
+      "/tncms/block/",
+      "/tncms/weather/"
      ]
     },
     "Perplexity-User": {
@@ -98256,10 +98887,10 @@
       "/subscribe/kiosk/",
       "/subscribe/return/",
       "/test/",
-      "/tncms/gtm/",
-      "/tncms/dmp/",
       "/tncms/messaging/",
-      "/tncms/tax/"
+      "/tncms/tax/",
+      "/tncms/block/",
+      "/tncms/weather/"
      ]
     }
    },
@@ -98908,7 +99539,7 @@
       "/sports/mizhistorypodcast/",
       "/test/",
       "/test/weather/",
-      "/tncms/track/"
+      "/tncms/webservice/"
      ]
     },
     "PerplexityBot": {
@@ -98935,7 +99566,7 @@
       "/sports/mizhistorypodcast/",
       "/test/",
       "/test/weather/",
-      "/tncms/track/"
+      "/tncms/webservice/"
      ]
     },
     "Perplexity-User": {
@@ -98952,7 +99583,7 @@
       "/sports/mizhistorypodcast/",
       "/test/",
       "/test/weather/",
-      "/tncms/track/"
+      "/tncms/webservice/"
      ]
     }
    },
@@ -99156,13 +99787,13 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/openid2/",
-      "/tncms/track/",
       "/tncms/counter/",
-      "/tncms/dmp/",
-      "/tncms/weather/",
-      "/tncms/media/",
       "/tncms/webservice/",
+      "/tncms/search/",
+      "/tncms/messaging/",
+      "/tncms/tax/",
+      "/tncms/track/",
+      "/tncms/admin/",
       "/tncms/auth/"
      ]
     },
@@ -99183,13 +99814,13 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/openid2/",
-      "/tncms/track/",
       "/tncms/counter/",
-      "/tncms/dmp/",
-      "/tncms/weather/",
-      "/tncms/media/",
       "/tncms/webservice/",
+      "/tncms/search/",
+      "/tncms/messaging/",
+      "/tncms/tax/",
+      "/tncms/track/",
+      "/tncms/admin/",
       "/tncms/auth/"
      ]
     },
@@ -99200,13 +99831,13 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/openid2/",
-      "/tncms/track/",
       "/tncms/counter/",
-      "/tncms/dmp/",
-      "/tncms/weather/",
-      "/tncms/media/",
       "/tncms/webservice/",
+      "/tncms/search/",
+      "/tncms/messaging/",
+      "/tncms/tax/",
+      "/tncms/track/",
+      "/tncms/admin/",
       "/tncms/auth/"
      ]
     }
@@ -99318,7 +99949,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/"
      ]
     },
     "CCBot": {
@@ -99335,7 +99966,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/"
      ]
     },
     "ClaudeBot": {
@@ -99352,7 +99983,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/"
      ]
     },
     "anthropic-ai": {
@@ -99369,7 +100000,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/"
      ]
     },
     "Google-Extended": {
@@ -99386,7 +100017,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/"
      ]
     },
     "Applebot-Extended": {
@@ -99403,7 +100034,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -99420,7 +100051,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/"
      ]
     },
     "Bytespider": {
@@ -99437,7 +100068,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/"
      ]
     },
     "OAI-SearchBot": {
@@ -99454,7 +100085,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/"
      ]
     },
     "Claude-SearchBot": {
@@ -99471,7 +100102,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/"
      ]
     },
     "PerplexityBot": {
@@ -99488,7 +100119,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/"
      ]
     },
     "ChatGPT-User": {
@@ -99505,7 +100136,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/"
      ]
     },
     "Claude-User": {
@@ -99522,7 +100153,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/"
      ]
     },
     "Perplexity-User": {
@@ -99539,7 +100170,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/openweb/*"
+      "/tncms/openid2/"
      ]
     }
    },
@@ -99560,138 +100191,11 @@
   },
   {
    "domain": "fairobserver.com",
-   "fetched": "https://fairobserver.com/robots.txt",
-   "error": null,
-   "edge": "hcdn",
+   "fetched": null,
+   "error": "<urlopen error [Errno 101] Network is unreachable>",
+   "edge": "unknown",
    "cloudflare_managed": false,
-   "bots": {
-    "GPTBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/wp-admin/",
-      "/fo-staging/"
-     ]
-    },
-    "CCBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/wp-admin/",
-      "/fo-staging/"
-     ]
-    },
-    "ClaudeBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/wp-admin/",
-      "/fo-staging/"
-     ]
-    },
-    "anthropic-ai": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/wp-admin/",
-      "/fo-staging/"
-     ]
-    },
-    "Google-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/wp-admin/",
-      "/fo-staging/"
-     ]
-    },
-    "Applebot-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/wp-admin/",
-      "/fo-staging/"
-     ]
-    },
-    "Meta-ExternalAgent": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/wp-admin/",
-      "/fo-staging/"
-     ]
-    },
-    "Bytespider": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/wp-admin/",
-      "/fo-staging/"
-     ]
-    },
-    "OAI-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/wp-admin/",
-      "/fo-staging/"
-     ]
-    },
-    "Claude-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/wp-admin/",
-      "/fo-staging/"
-     ]
-    },
-    "PerplexityBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/wp-admin/",
-      "/fo-staging/"
-     ]
-    },
-    "ChatGPT-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/wp-admin/",
-      "/fo-staging/"
-     ]
-    },
-    "Claude-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/wp-admin/",
-      "/fo-staging/"
-     ]
-    },
-    "Perplexity-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/wp-admin/",
-      "/fo-staging/"
-     ]
-    }
-   },
+   "bots": {},
    "region": "US",
    "name": "Fair Observer",
    "dr": 72.0
@@ -99715,9 +100219,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/test/",
-      "/tncms/dmp/",
-      "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/counter/",
+      "/tncms/webservice/",
+      "/tncms/search/"
      ]
     },
     "CCBot": {
@@ -99732,9 +100236,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/test/",
-      "/tncms/dmp/",
-      "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/counter/",
+      "/tncms/webservice/",
+      "/tncms/search/"
      ]
     },
     "ClaudeBot": {
@@ -99749,9 +100253,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/test/",
-      "/tncms/dmp/",
-      "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/counter/",
+      "/tncms/webservice/",
+      "/tncms/search/"
      ]
     },
     "anthropic-ai": {
@@ -99766,9 +100270,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/test/",
-      "/tncms/dmp/",
-      "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/counter/",
+      "/tncms/webservice/",
+      "/tncms/search/"
      ]
     },
     "Google-Extended": {
@@ -99783,9 +100287,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/test/",
-      "/tncms/dmp/",
-      "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/counter/",
+      "/tncms/webservice/",
+      "/tncms/search/"
      ]
     },
     "Applebot-Extended": {
@@ -99800,9 +100304,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/test/",
-      "/tncms/dmp/",
-      "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/counter/",
+      "/tncms/webservice/",
+      "/tncms/search/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -99817,9 +100321,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/test/",
-      "/tncms/dmp/",
-      "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/counter/",
+      "/tncms/webservice/",
+      "/tncms/search/"
      ]
     },
     "Bytespider": {
@@ -99834,9 +100338,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/test/",
-      "/tncms/dmp/",
-      "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/counter/",
+      "/tncms/webservice/",
+      "/tncms/search/"
      ]
     },
     "OAI-SearchBot": {
@@ -99851,9 +100355,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/test/",
-      "/tncms/dmp/",
-      "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/counter/",
+      "/tncms/webservice/",
+      "/tncms/search/"
      ]
     },
     "Claude-SearchBot": {
@@ -99868,9 +100372,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/test/",
-      "/tncms/dmp/",
-      "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/counter/",
+      "/tncms/webservice/",
+      "/tncms/search/"
      ]
     },
     "PerplexityBot": {
@@ -99885,9 +100389,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/test/",
-      "/tncms/dmp/",
-      "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/counter/",
+      "/tncms/webservice/",
+      "/tncms/search/"
      ]
     },
     "ChatGPT-User": {
@@ -99902,9 +100406,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/test/",
-      "/tncms/dmp/",
-      "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/counter/",
+      "/tncms/webservice/",
+      "/tncms/search/"
      ]
     },
     "Claude-User": {
@@ -99919,9 +100423,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/test/",
-      "/tncms/dmp/",
-      "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/counter/",
+      "/tncms/webservice/",
+      "/tncms/search/"
      ]
     },
     "Perplexity-User": {
@@ -99936,9 +100440,9 @@
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
       "/test/",
-      "/tncms/dmp/",
-      "/tncms/block/",
-      "/tncms/openid2/"
+      "/tncms/counter/",
+      "/tncms/webservice/",
+      "/tncms/search/"
      ]
     }
    },
@@ -100006,13 +100510,13 @@
       "/tncms/tracking/",
       "/_services/",
       "/2024-favorite-christmas-movies/",
-      "/tncms/gtm/",
+      "/tncms/block/",
       "/tncms/messaging/",
-      "/tncms/track/",
-      "/tncms/admin/",
+      "/tncms/tax/",
       "/tncms/counter/",
+      "/tncms/gtm/",
       "/tncms/search/",
-      "/tncms/tax/"
+      "/tncms/csrf/"
      ]
     },
     "PerplexityBot": {
@@ -100033,13 +100537,13 @@
       "/tncms/tracking/",
       "/_services/",
       "/2024-favorite-christmas-movies/",
-      "/tncms/gtm/",
+      "/tncms/block/",
       "/tncms/messaging/",
-      "/tncms/track/",
-      "/tncms/admin/",
+      "/tncms/tax/",
       "/tncms/counter/",
+      "/tncms/gtm/",
       "/tncms/search/",
-      "/tncms/tax/"
+      "/tncms/csrf/"
      ]
     },
     "Perplexity-User": {
@@ -100050,13 +100554,13 @@
       "/tncms/tracking/",
       "/_services/",
       "/2024-favorite-christmas-movies/",
-      "/tncms/gtm/",
+      "/tncms/block/",
       "/tncms/messaging/",
-      "/tncms/track/",
-      "/tncms/admin/",
+      "/tncms/tax/",
       "/tncms/counter/",
+      "/tncms/gtm/",
       "/tncms/search/",
-      "/tncms/tax/"
+      "/tncms/csrf/"
      ]
     }
    },
@@ -100145,14 +100649,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*",
       "/tncms/csrf/",
+      "/tncms/auth/",
+      "/tncms/openweb/*",
       "/tncms/openid2/",
-      "/tncms/block/",
-      "/tncms/track/",
-      "/tncms/search/",
-      "/tncms/weather/"
+      "/tncms/tax/",
+      "/tncms/messaging/",
+      "/tncms/admin/",
+      "/tncms/search/"
      ]
     },
     "PerplexityBot": {
@@ -100172,14 +100676,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*",
       "/tncms/csrf/",
+      "/tncms/auth/",
+      "/tncms/openweb/*",
       "/tncms/openid2/",
-      "/tncms/block/",
-      "/tncms/track/",
-      "/tncms/search/",
-      "/tncms/weather/"
+      "/tncms/tax/",
+      "/tncms/messaging/",
+      "/tncms/admin/",
+      "/tncms/search/"
      ]
     },
     "Perplexity-User": {
@@ -100189,14 +100693,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/gtm/",
-      "/tncms/openweb/*",
       "/tncms/csrf/",
+      "/tncms/auth/",
+      "/tncms/openweb/*",
       "/tncms/openid2/",
-      "/tncms/block/",
-      "/tncms/track/",
-      "/tncms/search/",
-      "/tncms/weather/"
+      "/tncms/tax/",
+      "/tncms/messaging/",
+      "/tncms/admin/",
+      "/tncms/search/"
      ]
     }
    },
@@ -100517,9 +101021,9 @@
       "/classifieds/community/announcements/legal/",
       "/newsletter/optimize/test/",
       "/test/",
-      "/tncms/admin/",
-      "/tncms/dmp/",
-      "/tncms/openid2/"
+      "/tncms/webservice/",
+      "/tncms/tax/",
+      "/tncms/dmp/"
      ]
     },
     "Google-Extended": {
@@ -100554,9 +101058,9 @@
       "/classifieds/community/announcements/legal/",
       "/newsletter/optimize/test/",
       "/test/",
-      "/tncms/admin/",
-      "/tncms/dmp/",
-      "/tncms/openid2/"
+      "/tncms/webservice/",
+      "/tncms/tax/",
+      "/tncms/dmp/"
      ]
     },
     "Claude-SearchBot": {
@@ -100571,9 +101075,9 @@
       "/classifieds/community/announcements/legal/",
       "/newsletter/optimize/test/",
       "/test/",
-      "/tncms/admin/",
-      "/tncms/dmp/",
-      "/tncms/openid2/"
+      "/tncms/webservice/",
+      "/tncms/tax/",
+      "/tncms/dmp/"
      ]
     },
     "PerplexityBot": {
@@ -100588,9 +101092,9 @@
       "/classifieds/community/announcements/legal/",
       "/newsletter/optimize/test/",
       "/test/",
-      "/tncms/admin/",
-      "/tncms/dmp/",
-      "/tncms/openid2/"
+      "/tncms/webservice/",
+      "/tncms/tax/",
+      "/tncms/dmp/"
      ]
     },
     "ChatGPT-User": {
@@ -100605,9 +101109,9 @@
       "/classifieds/community/announcements/legal/",
       "/newsletter/optimize/test/",
       "/test/",
-      "/tncms/admin/",
-      "/tncms/dmp/",
-      "/tncms/openid2/"
+      "/tncms/webservice/",
+      "/tncms/tax/",
+      "/tncms/dmp/"
      ]
     },
     "Claude-User": {
@@ -100622,9 +101126,9 @@
       "/classifieds/community/announcements/legal/",
       "/newsletter/optimize/test/",
       "/test/",
-      "/tncms/admin/",
-      "/tncms/dmp/",
-      "/tncms/openid2/"
+      "/tncms/webservice/",
+      "/tncms/tax/",
+      "/tncms/dmp/"
      ]
     },
     "Perplexity-User": {
@@ -100639,9 +101143,9 @@
       "/classifieds/community/announcements/legal/",
       "/newsletter/optimize/test/",
       "/test/",
-      "/tncms/admin/",
-      "/tncms/dmp/",
-      "/tncms/openid2/"
+      "/tncms/webservice/",
+      "/tncms/tax/",
+      "/tncms/dmp/"
      ]
     }
    },
@@ -100708,14 +101212,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/openweb/*",
       "/tncms/track/",
-      "/tncms/webservice/",
-      "/tncms/admin/",
-      "/tncms/tax/",
-      "/tncms/counter/",
-      "/tncms/weather/",
-      "/tncms/media/"
+      "/tncms/block/",
+      "/tncms/search/",
+      "/tncms/media/",
+      "/tncms/csrf/",
+      "/tncms/auth/",
+      "/tncms/openweb/*",
+      "/tncms/openid2/"
      ]
     },
     "PerplexityBot": {
@@ -100735,14 +101239,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/openweb/*",
       "/tncms/track/",
-      "/tncms/webservice/",
-      "/tncms/admin/",
-      "/tncms/tax/",
-      "/tncms/counter/",
-      "/tncms/weather/",
-      "/tncms/media/"
+      "/tncms/block/",
+      "/tncms/search/",
+      "/tncms/media/",
+      "/tncms/csrf/",
+      "/tncms/auth/",
+      "/tncms/openweb/*",
+      "/tncms/openid2/"
      ]
     },
     "Perplexity-User": {
@@ -100752,14 +101256,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/openweb/*",
       "/tncms/track/",
-      "/tncms/webservice/",
-      "/tncms/admin/",
-      "/tncms/tax/",
-      "/tncms/counter/",
-      "/tncms/weather/",
-      "/tncms/media/"
+      "/tncms/block/",
+      "/tncms/search/",
+      "/tncms/media/",
+      "/tncms/csrf/",
+      "/tncms/auth/",
+      "/tncms/openweb/*",
+      "/tncms/openid2/"
      ]
     }
    },
@@ -101378,14 +101882,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/csrf/",
       "/tncms/gtm/",
+      "/tncms/dmp/",
+      "/tncms/messaging/",
       "/tncms/tax/",
       "/tncms/openid2/",
-      "/tncms/messaging/",
-      "/tncms/track/",
-      "/tncms/admin/",
-      "/tncms/webservice/"
+      "/tncms/weather/",
+      "/tncms/csrf/",
+      "/tncms/track/"
      ]
     },
     "PerplexityBot": {
@@ -101405,14 +101909,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/csrf/",
       "/tncms/gtm/",
+      "/tncms/dmp/",
+      "/tncms/messaging/",
       "/tncms/tax/",
       "/tncms/openid2/",
-      "/tncms/messaging/",
-      "/tncms/track/",
-      "/tncms/admin/",
-      "/tncms/webservice/"
+      "/tncms/weather/",
+      "/tncms/csrf/",
+      "/tncms/track/"
      ]
     },
     "Perplexity-User": {
@@ -101422,14 +101926,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/csrf/",
       "/tncms/gtm/",
+      "/tncms/dmp/",
+      "/tncms/messaging/",
       "/tncms/tax/",
       "/tncms/openid2/",
-      "/tncms/messaging/",
-      "/tncms/track/",
-      "/tncms/admin/",
-      "/tncms/webservice/"
+      "/tncms/weather/",
+      "/tncms/csrf/",
+      "/tncms/track/"
      ]
     }
    },
@@ -101457,8 +101961,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openweb/*",
+      "/tncms/weather/"
      ]
     },
     "CCBot": {
@@ -101474,8 +101978,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openweb/*",
+      "/tncms/weather/"
      ]
     },
     "ClaudeBot": {
@@ -101491,8 +101995,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openweb/*",
+      "/tncms/weather/"
      ]
     },
     "anthropic-ai": {
@@ -101508,8 +102012,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openweb/*",
+      "/tncms/weather/"
      ]
     },
     "Google-Extended": {
@@ -101525,8 +102029,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openweb/*",
+      "/tncms/weather/"
      ]
     },
     "Applebot-Extended": {
@@ -101542,8 +102046,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openweb/*",
+      "/tncms/weather/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -101559,8 +102063,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openweb/*",
+      "/tncms/weather/"
      ]
     },
     "Bytespider": {
@@ -101576,8 +102080,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openweb/*",
+      "/tncms/weather/"
      ]
     },
     "OAI-SearchBot": {
@@ -101593,8 +102097,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openweb/*",
+      "/tncms/weather/"
      ]
     },
     "Claude-SearchBot": {
@@ -101610,8 +102114,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openweb/*",
+      "/tncms/weather/"
      ]
     },
     "PerplexityBot": {
@@ -101627,8 +102131,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openweb/*",
+      "/tncms/weather/"
      ]
     },
     "ChatGPT-User": {
@@ -101644,8 +102148,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openweb/*",
+      "/tncms/weather/"
      ]
     },
     "Claude-User": {
@@ -101661,8 +102165,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openweb/*",
+      "/tncms/weather/"
      ]
     },
     "Perplexity-User": {
@@ -101678,8 +102182,8 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/csrf/",
-      "/tncms/auth/"
+      "/tncms/openweb/*",
+      "/tncms/weather/"
      ]
     }
    },
@@ -101870,10 +102374,10 @@
       "/extra/",
       "/news/public_safety_report/",
       "/test3/",
-      "/tncms/search/",
-      "/tncms/dmp/",
+      "/tncms/openweb/*",
+      "/tncms/tax/",
       "/tncms/csrf/",
-      "/tncms/track/"
+      "/tncms/gtm/"
      ]
     },
     "PerplexityBot": {
@@ -101897,10 +102401,10 @@
       "/extra/",
       "/news/public_safety_report/",
       "/test3/",
-      "/tncms/search/",
-      "/tncms/dmp/",
+      "/tncms/openweb/*",
+      "/tncms/tax/",
       "/tncms/csrf/",
-      "/tncms/track/"
+      "/tncms/gtm/"
      ]
     },
     "Perplexity-User": {
@@ -101914,10 +102418,10 @@
       "/extra/",
       "/news/public_safety_report/",
       "/test3/",
-      "/tncms/search/",
-      "/tncms/dmp/",
+      "/tncms/openweb/*",
+      "/tncms/tax/",
       "/tncms/csrf/",
-      "/tncms/track/"
+      "/tncms/gtm/"
      ]
     }
    },
@@ -102206,10 +102710,10 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/",
-      "/tncms/gtm/"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/"
      ]
     },
     "CCBot": {
@@ -102223,10 +102727,10 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/",
-      "/tncms/gtm/"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/"
      ]
     },
     "ClaudeBot": {
@@ -102240,10 +102744,10 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/",
-      "/tncms/gtm/"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/"
      ]
     },
     "anthropic-ai": {
@@ -102257,10 +102761,10 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/",
-      "/tncms/gtm/"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/"
      ]
     },
     "Google-Extended": {
@@ -102274,10 +102778,10 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/",
-      "/tncms/gtm/"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/"
      ]
     },
     "Applebot-Extended": {
@@ -102291,10 +102795,10 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/",
-      "/tncms/gtm/"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -102308,10 +102812,10 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/",
-      "/tncms/gtm/"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/"
      ]
     },
     "Bytespider": {
@@ -102325,10 +102829,10 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/",
-      "/tncms/gtm/"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/"
      ]
     },
     "OAI-SearchBot": {
@@ -102342,10 +102846,10 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/",
-      "/tncms/gtm/"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/"
      ]
     },
     "Claude-SearchBot": {
@@ -102359,10 +102863,10 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/",
-      "/tncms/gtm/"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/"
      ]
     },
     "PerplexityBot": {
@@ -102376,10 +102880,10 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/",
-      "/tncms/gtm/"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/"
      ]
     },
     "ChatGPT-User": {
@@ -102393,10 +102897,10 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/",
-      "/tncms/gtm/"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/"
      ]
     },
     "Claude-User": {
@@ -102410,10 +102914,10 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/",
-      "/tncms/gtm/"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/"
      ]
     },
     "Perplexity-User": {
@@ -102427,10 +102931,10 @@
       "/nowapp/delete_account/",
       "/test/",
       "/wrapper/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/webservice/",
-      "/tncms/gtm/"
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/search/"
      ]
     }
    },
@@ -102867,11 +103371,152 @@
   },
   {
    "domain": "mndaily.com",
-   "fetched": null,
-   "error": "HTTP 403",
-   "edge": "unknown",
+   "fetched": "https://mndaily.com/robots.txt",
+   "error": null,
+   "edge": "cloudflare",
    "cloudflare_managed": false,
-   "bots": {},
+   "bots": {
+    "GPTBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/cgi-bin/",
+      "/?s=",
+      "/*?*"
+     ]
+    },
+    "CCBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/cgi-bin/",
+      "/?s=",
+      "/*?*"
+     ]
+    },
+    "ClaudeBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/cgi-bin/",
+      "/?s=",
+      "/*?*"
+     ]
+    },
+    "anthropic-ai": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/cgi-bin/",
+      "/?s=",
+      "/*?*"
+     ]
+    },
+    "Google-Extended": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/cgi-bin/",
+      "/?s=",
+      "/*?*"
+     ]
+    },
+    "Applebot-Extended": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/cgi-bin/",
+      "/?s=",
+      "/*?*"
+     ]
+    },
+    "Meta-ExternalAgent": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/cgi-bin/",
+      "/?s=",
+      "/*?*"
+     ]
+    },
+    "Bytespider": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/cgi-bin/",
+      "/?s=",
+      "/*?*"
+     ]
+    },
+    "OAI-SearchBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/cgi-bin/",
+      "/?s=",
+      "/*?*"
+     ]
+    },
+    "Claude-SearchBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/cgi-bin/",
+      "/?s=",
+      "/*?*"
+     ]
+    },
+    "PerplexityBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/cgi-bin/",
+      "/?s=",
+      "/*?*"
+     ]
+    },
+    "ChatGPT-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/cgi-bin/",
+      "/?s=",
+      "/*?*"
+     ]
+    },
+    "Claude-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/cgi-bin/",
+      "/?s=",
+      "/*?*"
+     ]
+    },
+    "Perplexity-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/cgi-bin/",
+      "/?s=",
+      "/*?*"
+     ]
+    }
+   },
    "region": "US",
    "name": "Minnesota Daily",
    "dr": 72.0
@@ -104058,82 +104703,11 @@
   },
   {
    "domain": "tucsonsentinel.com",
-   "fetched": "https://www.tucsonsentinel.com/robots.txt",
-   "error": null,
-   "edge": "cloudflare",
+   "fetched": null,
+   "error": "HTTP 403",
+   "edge": "unknown",
    "cloudflare_managed": false,
-   "bots": {
-    "GPTBot": {
-     "verdict": "blocked",
-     "via": "gptbot",
-     "explicit": true
-    },
-    "CCBot": {
-     "verdict": "blocked",
-     "via": "ccbot",
-     "explicit": true
-    },
-    "ClaudeBot": {
-     "verdict": "blocked",
-     "via": "claudebot",
-     "explicit": true
-    },
-    "anthropic-ai": {
-     "verdict": "blocked",
-     "via": "anthropic-ai",
-     "explicit": true
-    },
-    "Google-Extended": {
-     "verdict": "blocked",
-     "via": "google-extended",
-     "explicit": true
-    },
-    "Applebot-Extended": {
-     "verdict": "blocked",
-     "via": "applebot-extended",
-     "explicit": true
-    },
-    "Meta-ExternalAgent": {
-     "verdict": "allowed",
-     "via": "*",
-     "explicit": false
-    },
-    "Bytespider": {
-     "verdict": "blocked",
-     "via": "bytespider",
-     "explicit": true
-    },
-    "OAI-SearchBot": {
-     "verdict": "allowed",
-     "via": "*",
-     "explicit": false
-    },
-    "Claude-SearchBot": {
-     "verdict": "allowed",
-     "via": "*",
-     "explicit": false
-    },
-    "PerplexityBot": {
-     "verdict": "allowed",
-     "via": "*",
-     "explicit": false
-    },
-    "ChatGPT-User": {
-     "verdict": "blocked",
-     "via": "chatgpt-user",
-     "explicit": true
-    },
-    "Claude-User": {
-     "verdict": "allowed",
-     "via": "*",
-     "explicit": false
-    },
-    "Perplexity-User": {
-     "verdict": "allowed",
-     "via": "*",
-     "explicit": false
-    }
-   },
+   "bots": {},
    "region": "US",
    "name": "Tucson Sentinel",
    "dr": 72.0
@@ -105120,12 +105694,12 @@
       "/_services/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/weather/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/track/"
+      "/tncms/openweb/*",
+      "/tncms/track/",
+      "/tncms/webservice/",
+      "/tncms/admin/",
+      "/tncms/tax/",
+      "/tncms/counter/"
      ]
     },
     "CCBot": {
@@ -105137,12 +105711,12 @@
       "/_services/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/weather/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/track/"
+      "/tncms/openweb/*",
+      "/tncms/track/",
+      "/tncms/webservice/",
+      "/tncms/admin/",
+      "/tncms/tax/",
+      "/tncms/counter/"
      ]
     },
     "ClaudeBot": {
@@ -105154,12 +105728,12 @@
       "/_services/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/weather/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/track/"
+      "/tncms/openweb/*",
+      "/tncms/track/",
+      "/tncms/webservice/",
+      "/tncms/admin/",
+      "/tncms/tax/",
+      "/tncms/counter/"
      ]
     },
     "anthropic-ai": {
@@ -105171,12 +105745,12 @@
       "/_services/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/weather/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/track/"
+      "/tncms/openweb/*",
+      "/tncms/track/",
+      "/tncms/webservice/",
+      "/tncms/admin/",
+      "/tncms/tax/",
+      "/tncms/counter/"
      ]
     },
     "Google-Extended": {
@@ -105188,12 +105762,12 @@
       "/_services/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/weather/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/track/"
+      "/tncms/openweb/*",
+      "/tncms/track/",
+      "/tncms/webservice/",
+      "/tncms/admin/",
+      "/tncms/tax/",
+      "/tncms/counter/"
      ]
     },
     "Applebot-Extended": {
@@ -105205,12 +105779,12 @@
       "/_services/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/weather/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/track/"
+      "/tncms/openweb/*",
+      "/tncms/track/",
+      "/tncms/webservice/",
+      "/tncms/admin/",
+      "/tncms/tax/",
+      "/tncms/counter/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -105222,12 +105796,12 @@
       "/_services/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/weather/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/track/"
+      "/tncms/openweb/*",
+      "/tncms/track/",
+      "/tncms/webservice/",
+      "/tncms/admin/",
+      "/tncms/tax/",
+      "/tncms/counter/"
      ]
     },
     "Bytespider": {
@@ -105239,12 +105813,12 @@
       "/_services/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/weather/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/track/"
+      "/tncms/openweb/*",
+      "/tncms/track/",
+      "/tncms/webservice/",
+      "/tncms/admin/",
+      "/tncms/tax/",
+      "/tncms/counter/"
      ]
     },
     "OAI-SearchBot": {
@@ -105256,12 +105830,12 @@
       "/_services/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/weather/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/track/"
+      "/tncms/openweb/*",
+      "/tncms/track/",
+      "/tncms/webservice/",
+      "/tncms/admin/",
+      "/tncms/tax/",
+      "/tncms/counter/"
      ]
     },
     "Claude-SearchBot": {
@@ -105273,12 +105847,12 @@
       "/_services/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/weather/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/track/"
+      "/tncms/openweb/*",
+      "/tncms/track/",
+      "/tncms/webservice/",
+      "/tncms/admin/",
+      "/tncms/tax/",
+      "/tncms/counter/"
      ]
     },
     "PerplexityBot": {
@@ -105290,12 +105864,12 @@
       "/_services/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/weather/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/track/"
+      "/tncms/openweb/*",
+      "/tncms/track/",
+      "/tncms/webservice/",
+      "/tncms/admin/",
+      "/tncms/tax/",
+      "/tncms/counter/"
      ]
     },
     "ChatGPT-User": {
@@ -105307,12 +105881,12 @@
       "/_services/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/weather/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/track/"
+      "/tncms/openweb/*",
+      "/tncms/track/",
+      "/tncms/webservice/",
+      "/tncms/admin/",
+      "/tncms/tax/",
+      "/tncms/counter/"
      ]
     },
     "Claude-User": {
@@ -105324,12 +105898,12 @@
       "/_services/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/weather/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/track/"
+      "/tncms/openweb/*",
+      "/tncms/track/",
+      "/tncms/webservice/",
+      "/tncms/admin/",
+      "/tncms/tax/",
+      "/tncms/counter/"
      ]
     },
     "Perplexity-User": {
@@ -105341,12 +105915,12 @@
       "/_services/",
       "/exclusive/get-healthy/",
       "/nowapp/delete_account/",
-      "/tncms/dmp/",
-      "/tncms/openid2/",
-      "/tncms/weather/",
-      "/tncms/media/",
-      "/tncms/csrf/",
-      "/tncms/track/"
+      "/tncms/openweb/*",
+      "/tncms/track/",
+      "/tncms/webservice/",
+      "/tncms/admin/",
+      "/tncms/tax/",
+      "/tncms/counter/"
      ]
     }
    },
@@ -105413,14 +105987,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/media/",
-      "/tncms/track/",
-      "/tncms/dmp/",
       "/tncms/openweb/*",
-      "/tncms/admin/",
-      "/tncms/block/",
+      "/tncms/weather/",
       "/tncms/openid2/",
-      "/tncms/webservice/"
+      "/tncms/search/",
+      "/tncms/auth/",
+      "/tncms/track/",
+      "/tncms/gtm/",
+      "/tncms/dmp/"
      ]
     },
     "PerplexityBot": {
@@ -105440,14 +106014,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/media/",
-      "/tncms/track/",
-      "/tncms/dmp/",
       "/tncms/openweb/*",
-      "/tncms/admin/",
-      "/tncms/block/",
+      "/tncms/weather/",
       "/tncms/openid2/",
-      "/tncms/webservice/"
+      "/tncms/search/",
+      "/tncms/auth/",
+      "/tncms/track/",
+      "/tncms/gtm/",
+      "/tncms/dmp/"
      ]
     },
     "Perplexity-User": {
@@ -105457,14 +106031,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/media/",
-      "/tncms/track/",
-      "/tncms/dmp/",
       "/tncms/openweb/*",
-      "/tncms/admin/",
-      "/tncms/block/",
+      "/tncms/weather/",
       "/tncms/openid2/",
-      "/tncms/webservice/"
+      "/tncms/search/",
+      "/tncms/auth/",
+      "/tncms/track/",
+      "/tncms/gtm/",
+      "/tncms/dmp/"
      ]
     }
    },
@@ -105613,14 +106187,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/openweb/*",
-      "/tncms/track/",
-      "/tncms/webservice/",
-      "/tncms/admin/",
-      "/tncms/tax/",
-      "/tncms/counter/",
       "/tncms/weather/",
-      "/tncms/media/"
+      "/tncms/webservice/",
+      "/tncms/auth/",
+      "/tncms/openid2/",
+      "/tncms/media/",
+      "/tncms/messaging/",
+      "/tncms/search/",
+      "/tncms/counter/"
      ]
     },
     "PerplexityBot": {
@@ -105640,14 +106214,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/openweb/*",
-      "/tncms/track/",
-      "/tncms/webservice/",
-      "/tncms/admin/",
-      "/tncms/tax/",
-      "/tncms/counter/",
       "/tncms/weather/",
-      "/tncms/media/"
+      "/tncms/webservice/",
+      "/tncms/auth/",
+      "/tncms/openid2/",
+      "/tncms/media/",
+      "/tncms/messaging/",
+      "/tncms/search/",
+      "/tncms/counter/"
      ]
     },
     "Perplexity-User": {
@@ -105657,14 +106231,14 @@
      "paths": [
       "/tncms/tracking/",
       "/_services/",
-      "/tncms/openweb/*",
-      "/tncms/track/",
-      "/tncms/webservice/",
-      "/tncms/admin/",
-      "/tncms/tax/",
-      "/tncms/counter/",
       "/tncms/weather/",
-      "/tncms/media/"
+      "/tncms/webservice/",
+      "/tncms/auth/",
+      "/tncms/openid2/",
+      "/tncms/media/",
+      "/tncms/messaging/",
+      "/tncms/search/",
+      "/tncms/counter/"
      ]
     }
    },
@@ -105734,11 +106308,11 @@
       "/news/nationandworld/",
       "/nowapp/delete_account/",
       "/site/forms/private/",
-      "/tncms/csrf/",
+      "/tncms/webservice/",
+      "/tncms/tax/",
+      "/tncms/dmp/",
       "/tncms/auth/",
-      "/tncms/openid2/",
-      "/tncms/search/",
-      "/tncms/openweb/*"
+      "/tncms/weather/"
      ]
     },
     "PerplexityBot": {
@@ -105761,11 +106335,11 @@
       "/news/nationandworld/",
       "/nowapp/delete_account/",
       "/site/forms/private/",
-      "/tncms/csrf/",
+      "/tncms/webservice/",
+      "/tncms/tax/",
+      "/tncms/dmp/",
       "/tncms/auth/",
-      "/tncms/openid2/",
-      "/tncms/search/",
-      "/tncms/openweb/*"
+      "/tncms/weather/"
      ]
     },
     "Perplexity-User": {
@@ -105778,11 +106352,11 @@
       "/news/nationandworld/",
       "/nowapp/delete_account/",
       "/site/forms/private/",
-      "/tncms/csrf/",
+      "/tncms/webservice/",
+      "/tncms/tax/",
+      "/tncms/dmp/",
       "/tncms/auth/",
-      "/tncms/openid2/",
-      "/tncms/search/",
-      "/tncms/openweb/*"
+      "/tncms/weather/"
      ]
     }
    },
@@ -105811,7 +106385,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/dmp/"
+      "/tncms/messaging/"
      ]
     },
     "CCBot": {
@@ -105828,7 +106402,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/dmp/"
+      "/tncms/messaging/"
      ]
     },
     "ClaudeBot": {
@@ -105845,7 +106419,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/dmp/"
+      "/tncms/messaging/"
      ]
     },
     "anthropic-ai": {
@@ -105862,7 +106436,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/dmp/"
+      "/tncms/messaging/"
      ]
     },
     "Google-Extended": {
@@ -105879,7 +106453,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/dmp/"
+      "/tncms/messaging/"
      ]
     },
     "Applebot-Extended": {
@@ -105896,7 +106470,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/dmp/"
+      "/tncms/messaging/"
      ]
     },
     "Meta-ExternalAgent": {
@@ -105913,7 +106487,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/dmp/"
+      "/tncms/messaging/"
      ]
     },
     "Bytespider": {
@@ -105930,7 +106504,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/dmp/"
+      "/tncms/messaging/"
      ]
     },
     "OAI-SearchBot": {
@@ -105947,7 +106521,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/dmp/"
+      "/tncms/messaging/"
      ]
     },
     "Claude-SearchBot": {
@@ -105964,7 +106538,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/dmp/"
+      "/tncms/messaging/"
      ]
     },
     "PerplexityBot": {
@@ -105981,7 +106555,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/dmp/"
+      "/tncms/messaging/"
      ]
     },
     "ChatGPT-User": {
@@ -105998,7 +106572,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/dmp/"
+      "/tncms/messaging/"
      ]
     },
     "Claude-User": {
@@ -106015,7 +106589,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/dmp/"
+      "/tncms/messaging/"
      ]
     },
     "Perplexity-User": {
@@ -106032,7 +106606,7 @@
       "/nowapp/delete_account/",
       "/template/",
       "/test/",
-      "/tncms/dmp/"
+      "/tncms/messaging/"
      ]
     }
    },
@@ -106185,10 +106759,10 @@
       "/fix/",
       "/test/nxt/",
       "/test/testform/",
-      "/tncms/weather/",
-      "/tncms/block/",
-      "/tncms/messaging/",
-      "/tncms/webservice/"
+      "/tncms/admin/",
+      "/tncms/dmp/",
+      "/tncms/openid2/",
+      "/tncms/counter/"
      ]
     },
     "PerplexityBot": {
@@ -106212,10 +106786,10 @@
       "/fix/",
       "/test/nxt/",
       "/test/testform/",
-      "/tncms/weather/",
-      "/tncms/block/",
-      "/tncms/messaging/",
-      "/tncms/webservice/"
+      "/tncms/admin/",
+      "/tncms/dmp/",
+      "/tncms/openid2/",
+      "/tncms/counter/"
      ]
     },
     "Perplexity-User": {
@@ -106229,10 +106803,10 @@
       "/fix/",
       "/test/nxt/",
       "/test/testform/",
-      "/tncms/weather/",
-      "/tncms/block/",
-      "/tncms/messaging/",
-      "/tncms/webservice/"
+      "/tncms/admin/",
+      "/tncms/dmp/",
+      "/tncms/openid2/",
+      "/tncms/counter/"
      ]
     }
    },
@@ -106303,10 +106877,10 @@
       "/test/nxt/",
       "/test_ent/",
       "/tntest/",
+      "/tncms/admin/",
+      "/tncms/dmp/",
       "/tncms/openid2/",
-      "/tncms/tax/",
-      "/tncms/messaging/",
-      "/tncms/csrf/"
+      "/tncms/counter/"
      ]
     },
     "PerplexityBot": {
@@ -106330,10 +106904,10 @@
       "/test/nxt/",
       "/test_ent/",
       "/tntest/",
+      "/tncms/admin/",
+      "/tncms/dmp/",
       "/tncms/openid2/",
-      "/tncms/tax/",
-      "/tncms/messaging/",
-      "/tncms/csrf/"
+      "/tncms/counter/"
      ]
     },
     "Perplexity-User": {
@@ -106347,10 +106921,10 @@
       "/test/nxt/",
       "/test_ent/",
       "/tntest/",
+      "/tncms/admin/",
+      "/tncms/dmp/",
       "/tncms/openid2/",
-      "/tncms/tax/",
-      "/tncms/messaging/",
-      "/tncms/csrf/"
+      "/tncms/counter/"
      ]
     }
    },
@@ -106650,12 +107224,12 @@
       "/_services/",
       "/native/sports/",
       "/nowapp/delete_account/",
+      "/tncms/openid2/",
       "/tncms/tax/",
       "/tncms/messaging/",
-      "/tncms/gtm/",
+      "/tncms/csrf/",
       "/tncms/track/",
-      "/tncms/webservice/",
-      "/tncms/block/"
+      "/tncms/webservice/"
      ]
     },
     "PerplexityBot": {
@@ -106677,12 +107251,12 @@
       "/_services/",
       "/native/sports/",
       "/nowapp/delete_account/",
+      "/tncms/openid2/",
       "/tncms/tax/",
       "/tncms/messaging/",
-      "/tncms/gtm/",
+      "/tncms/csrf/",
       "/tncms/track/",
-      "/tncms/webservice/",
-      "/tncms/block/"
+      "/tncms/webservice/"
      ]
     },
     "Perplexity-User": {
@@ -106694,12 +107268,12 @@
       "/_services/",
       "/native/sports/",
       "/nowapp/delete_account/",
+      "/tncms/openid2/",
       "/tncms/tax/",
       "/tncms/messaging/",
-      "/tncms/gtm/",
+      "/tncms/csrf/",
       "/tncms/track/",
-      "/tncms/webservice/",
-      "/tncms/block/"
+      "/tncms/webservice/"
      ]
     }
    },
@@ -106767,13 +107341,13 @@
       "/tncms/tracking/",
       "/_services/",
       "/place_an_ad/",
-      "/tncms/gtm/",
-      "/tncms/messaging/",
-      "/tncms/track/",
-      "/tncms/admin/",
-      "/tncms/counter/",
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
       "/tncms/search/",
-      "/tncms/tax/"
+      "/tncms/auth/",
+      "/tncms/track/",
+      "/tncms/gtm/"
      ]
     },
     "PerplexityBot": {
@@ -106794,13 +107368,13 @@
       "/tncms/tracking/",
       "/_services/",
       "/place_an_ad/",
-      "/tncms/gtm/",
-      "/tncms/messaging/",
-      "/tncms/track/",
-      "/tncms/admin/",
-      "/tncms/counter/",
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
       "/tncms/search/",
-      "/tncms/tax/"
+      "/tncms/auth/",
+      "/tncms/track/",
+      "/tncms/gtm/"
      ]
     },
     "Perplexity-User": {
@@ -106811,13 +107385,13 @@
       "/tncms/tracking/",
       "/_services/",
       "/place_an_ad/",
-      "/tncms/gtm/",
-      "/tncms/messaging/",
-      "/tncms/track/",
-      "/tncms/admin/",
-      "/tncms/counter/",
+      "/tncms/openweb/*",
+      "/tncms/weather/",
+      "/tncms/openid2/",
       "/tncms/search/",
-      "/tncms/tax/"
+      "/tncms/auth/",
+      "/tncms/track/",
+      "/tncms/gtm/"
      ]
     }
    },
@@ -108539,12 +109113,12 @@
       "/_services/",
       "/newsletters/scene/scene_test/",
       "/nowapp/delete_account/",
-      "/tncms/openweb/*",
-      "/tncms/track/",
-      "/tncms/webservice/",
       "/tncms/admin/",
-      "/tncms/tax/",
-      "/tncms/counter/"
+      "/tncms/counter/",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/gtm/",
+      "/tncms/dmp/"
      ]
     },
     "PerplexityBot": {
@@ -108566,12 +109140,12 @@
       "/_services/",
       "/newsletters/scene/scene_test/",
       "/nowapp/delete_account/",
-      "/tncms/openweb/*",
-      "/tncms/track/",
-      "/tncms/webservice/",
       "/tncms/admin/",
-      "/tncms/tax/",
-      "/tncms/counter/"
+      "/tncms/counter/",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/gtm/",
+      "/tncms/dmp/"
      ]
     },
     "Perplexity-User": {
@@ -108583,12 +109157,12 @@
       "/_services/",
       "/newsletters/scene/scene_test/",
       "/nowapp/delete_account/",
-      "/tncms/openweb/*",
-      "/tncms/track/",
-      "/tncms/webservice/",
       "/tncms/admin/",
-      "/tncms/tax/",
-      "/tncms/counter/"
+      "/tncms/counter/",
+      "/tncms/weather/",
+      "/tncms/openid2/",
+      "/tncms/gtm/",
+      "/tncms/dmp/"
      ]
     }
    },
