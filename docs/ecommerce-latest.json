@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-29T15:01:13.790637+00:00",
+ "run_at": "2026-12-30T14:18:49.453826+00:00",
  "user_agent": "LeeFootAIBotAudit/0.1 (+https://leefoot.com; robots.txt transparency audit; contact: lee@leefoot.com)",
  "collector": "github-actions",
  "bots": {
@@ -23,7 +23,7 @@
    "domain": "amazon.co.uk",
    "fetched": "https://www.amazon.co.uk/robots.txt",
    "error": null,
-   "edge": "server",
+   "edge": "cloudfront",
    "cloudflare_managed": false,
    "bots": {
     "GPTBot": {
@@ -821,7 +821,7 @@
    },
    "region": "UK",
    "name": "John Lewis",
-   "dr": 82.0
+   "dr": 83.0
   },
   {
    "domain": "marksandspencer.com",
@@ -1071,7 +1071,7 @@
    },
    "region": "UK",
    "name": "Marks & Spencer",
-   "dr": 82.0
+   "dr": 83.0
   },
   {
    "domain": "vinted.co.uk",
@@ -1114,17 +1114,9 @@
      "explicit": true
     },
     "Applebot-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/checkout",
-      "/util",
-      "/apipie/",
-      "/admin_alert/new",
-      "/member/",
-      "/inbox"
-     ]
+     "verdict": "blocked",
+     "via": "applebot-extended",
+     "explicit": true
     },
     "Meta-ExternalAgent": {
      "verdict": "partial",
@@ -1233,7 +1225,7 @@
    },
    "region": "UK",
    "name": "Vinted UK",
-   "dr": 79.0
+   "dr": 80.0
   },
   {
    "domain": "swarovski.com",
@@ -1463,7 +1455,7 @@
    "bots": {},
    "region": "UK",
    "name": "B&Q",
-   "dr": 78.0
+   "dr": 79.0
   },
   {
    "domain": "rs-online.com",
@@ -1578,7 +1570,7 @@
    "bots": {},
    "region": "UK",
    "name": "Sports Direct",
-   "dr": 74.0
+   "dr": 75.0
   },
   {
    "domain": "smythstoys.com",
@@ -2236,7 +2228,7 @@
    },
    "region": "UK",
    "name": "New Look",
-   "dr": 72.0
+   "dr": 73.0
   },
   {
    "domain": "tkmaxx.com",
@@ -2351,7 +2343,7 @@
    "bots": {},
    "region": "UK",
    "name": "Depop",
-   "dr": 84.0
+   "dr": 85.0
   },
   {
    "domain": "waterstones.com",
@@ -2459,11 +2451,174 @@
   },
   {
    "domain": "vestiairecollective.com",
-   "fetched": null,
-   "error": "HTTP 403",
-   "edge": "unknown",
+   "fetched": "https://www.vestiairecollective.com/robots.txt",
+   "error": null,
+   "edge": "cloudflare",
    "cloudflare_managed": false,
-   "bots": {},
+   "bots": {
+    "GPTBot": {
+     "verdict": "partial",
+     "via": "gptbot",
+     "explicit": true,
+     "paths": [
+      "/admin/",
+      "/api/",
+      "/commanders-act-gateway/",
+      "/membres/",
+      "/members/",
+      "/my-account.shtml",
+      "/shop-cart.shtml",
+      "/shop-order.shtml"
+     ]
+    },
+    "CCBot": {
+     "verdict": "blocked",
+     "via": "ccbot",
+     "explicit": true
+    },
+    "ClaudeBot": {
+     "verdict": "partial",
+     "via": "claudebot",
+     "explicit": true,
+     "paths": [
+      "/admin/",
+      "/api/",
+      "/commanders-act-gateway/",
+      "/membres/",
+      "/members/",
+      "/my-account.shtml",
+      "/shop-cart.shtml",
+      "/shop-order.shtml"
+     ]
+    },
+    "anthropic-ai": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/admin/",
+      "/api/",
+      "/commanders-act-gateway/",
+      "/ads.txt",
+      "/cache/",
+      "/documents/",
+      "/email/",
+      "/email_sign/",
+      "/ezfo_config/",
+      "/importcontact/"
+     ]
+    },
+    "Google-Extended": {
+     "verdict": "blocked",
+     "via": "google-extended",
+     "explicit": true
+    },
+    "Applebot-Extended": {
+     "verdict": "blocked",
+     "via": "applebot-extended",
+     "explicit": true
+    },
+    "Meta-ExternalAgent": {
+     "verdict": "blocked",
+     "via": "meta-externalagent",
+     "explicit": true
+    },
+    "Bytespider": {
+     "verdict": "blocked",
+     "via": "bytespider",
+     "explicit": true
+    },
+    "OAI-SearchBot": {
+     "verdict": "partial",
+     "via": "oai-searchbot",
+     "explicit": true,
+     "paths": [
+      "/admin/",
+      "/api/",
+      "/commanders-act-gateway/",
+      "/membres/",
+      "/members/",
+      "/my-account.shtml",
+      "/shop-cart.shtml",
+      "/shop-order.shtml"
+     ]
+    },
+    "Claude-SearchBot": {
+     "verdict": "partial",
+     "via": "claude-searchbot",
+     "explicit": true,
+     "paths": [
+      "/admin/",
+      "/api/",
+      "/commanders-act-gateway/",
+      "/membres/",
+      "/members/",
+      "/my-account.shtml",
+      "/shop-cart.shtml",
+      "/shop-order.shtml"
+     ]
+    },
+    "PerplexityBot": {
+     "verdict": "partial",
+     "via": "perplexitybot",
+     "explicit": true,
+     "paths": [
+      "/admin/",
+      "/api/",
+      "/commanders-act-gateway/",
+      "/membres/",
+      "/members/",
+      "/my-account.shtml",
+      "/shop-cart.shtml",
+      "/shop-order.shtml"
+     ]
+    },
+    "ChatGPT-User": {
+     "verdict": "partial",
+     "via": "chatgpt-user",
+     "explicit": true,
+     "paths": [
+      "/admin/",
+      "/api/",
+      "/commanders-act-gateway/",
+      "/membres/",
+      "/members/",
+      "/my-account.shtml",
+      "/shop-cart.shtml",
+      "/shop-order.shtml"
+     ]
+    },
+    "Claude-User": {
+     "verdict": "partial",
+     "via": "claude-user",
+     "explicit": true,
+     "paths": [
+      "/admin/",
+      "/api/",
+      "/commanders-act-gateway/",
+      "/membres/",
+      "/members/",
+      "/my-account.shtml",
+      "/shop-cart.shtml",
+      "/shop-order.shtml"
+     ]
+    },
+    "Perplexity-User": {
+     "verdict": "partial",
+     "via": "perplexity-user",
+     "explicit": true,
+     "paths": [
+      "/admin/",
+      "/api/",
+      "/commanders-act-gateway/",
+      "/membres/",
+      "/members/",
+      "/my-account.shtml",
+      "/shop-cart.shtml",
+      "/shop-order.shtml"
+     ]
+    }
+   },
    "region": "UK",
    "name": "Vestiaire Collective",
    "dr": 79.0
@@ -2952,7 +3107,7 @@
    },
    "region": "UK",
    "name": "AbeBooks UK",
-   "dr": 78.0
+   "dr": 79.0
   },
   {
    "domain": "net-a-porter.com",
@@ -2967,250 +3122,11 @@
   },
   {
    "domain": "primark.com",
-   "fetched": "https://www.primark.com/robots.txt",
-   "error": null,
+   "fetched": null,
+   "error": "HTTP 403",
    "edge": "unknown",
    "cloudflare_managed": false,
-   "bots": {
-    "GPTBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/shopping-list",
-      "/*/shopping-bag",
-      "/*/auth/login",
-      "/*/auth/logout",
-      "/*/order-confirmation",
-      "/*/profile",
-      "/*/sign-in",
-      "/*/sign-up",
-      "/*/ByEmail/Primark/ChooseProduct",
-      "/checkout"
-     ]
-    },
-    "CCBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/shopping-list",
-      "/*/shopping-bag",
-      "/*/auth/login",
-      "/*/auth/logout",
-      "/*/order-confirmation",
-      "/*/profile",
-      "/*/sign-in",
-      "/*/sign-up",
-      "/*/ByEmail/Primark/ChooseProduct",
-      "/checkout"
-     ]
-    },
-    "ClaudeBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/shopping-list",
-      "/*/shopping-bag",
-      "/*/auth/login",
-      "/*/auth/logout",
-      "/*/order-confirmation",
-      "/*/profile",
-      "/*/sign-in",
-      "/*/sign-up",
-      "/*/ByEmail/Primark/ChooseProduct",
-      "/checkout"
-     ]
-    },
-    "anthropic-ai": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/shopping-list",
-      "/*/shopping-bag",
-      "/*/auth/login",
-      "/*/auth/logout",
-      "/*/order-confirmation",
-      "/*/profile",
-      "/*/sign-in",
-      "/*/sign-up",
-      "/*/ByEmail/Primark/ChooseProduct",
-      "/checkout"
-     ]
-    },
-    "Google-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/shopping-list",
-      "/*/shopping-bag",
-      "/*/auth/login",
-      "/*/auth/logout",
-      "/*/order-confirmation",
-      "/*/profile",
-      "/*/sign-in",
-      "/*/sign-up",
-      "/*/ByEmail/Primark/ChooseProduct",
-      "/checkout"
-     ]
-    },
-    "Applebot-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/shopping-list",
-      "/*/shopping-bag",
-      "/*/auth/login",
-      "/*/auth/logout",
-      "/*/order-confirmation",
-      "/*/profile",
-      "/*/sign-in",
-      "/*/sign-up",
-      "/*/ByEmail/Primark/ChooseProduct",
-      "/checkout"
-     ]
-    },
-    "Meta-ExternalAgent": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/shopping-list",
-      "/*/shopping-bag",
-      "/*/auth/login",
-      "/*/auth/logout",
-      "/*/order-confirmation",
-      "/*/profile",
-      "/*/sign-in",
-      "/*/sign-up",
-      "/*/ByEmail/Primark/ChooseProduct",
-      "/checkout"
-     ]
-    },
-    "Bytespider": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/shopping-list",
-      "/*/shopping-bag",
-      "/*/auth/login",
-      "/*/auth/logout",
-      "/*/order-confirmation",
-      "/*/profile",
-      "/*/sign-in",
-      "/*/sign-up",
-      "/*/ByEmail/Primark/ChooseProduct",
-      "/checkout"
-     ]
-    },
-    "OAI-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/shopping-list",
-      "/*/shopping-bag",
-      "/*/auth/login",
-      "/*/auth/logout",
-      "/*/order-confirmation",
-      "/*/profile",
-      "/*/sign-in",
-      "/*/sign-up",
-      "/*/ByEmail/Primark/ChooseProduct",
-      "/checkout"
-     ]
-    },
-    "Claude-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/shopping-list",
-      "/*/shopping-bag",
-      "/*/auth/login",
-      "/*/auth/logout",
-      "/*/order-confirmation",
-      "/*/profile",
-      "/*/sign-in",
-      "/*/sign-up",
-      "/*/ByEmail/Primark/ChooseProduct",
-      "/checkout"
-     ]
-    },
-    "PerplexityBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/shopping-list",
-      "/*/shopping-bag",
-      "/*/auth/login",
-      "/*/auth/logout",
-      "/*/order-confirmation",
-      "/*/profile",
-      "/*/sign-in",
-      "/*/sign-up",
-      "/*/ByEmail/Primark/ChooseProduct",
-      "/checkout"
-     ]
-    },
-    "ChatGPT-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/shopping-list",
-      "/*/shopping-bag",
-      "/*/auth/login",
-      "/*/auth/logout",
-      "/*/order-confirmation",
-      "/*/profile",
-      "/*/sign-in",
-      "/*/sign-up",
-      "/*/ByEmail/Primark/ChooseProduct",
-      "/checkout"
-     ]
-    },
-    "Claude-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/shopping-list",
-      "/*/shopping-bag",
-      "/*/auth/login",
-      "/*/auth/logout",
-      "/*/order-confirmation",
-      "/*/profile",
-      "/*/sign-in",
-      "/*/sign-up",
-      "/*/ByEmail/Primark/ChooseProduct",
-      "/checkout"
-     ]
-    },
-    "Perplexity-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/shopping-list",
-      "/*/shopping-bag",
-      "/*/auth/login",
-      "/*/auth/logout",
-      "/*/order-confirmation",
-      "/*/profile",
-      "/*/sign-in",
-      "/*/sign-up",
-      "/*/ByEmail/Primark/ChooseProduct",
-      "/checkout"
-     ]
-    }
-   },
+   "bots": {},
    "region": "UK",
    "name": "Primark",
    "dr": 77.0
@@ -3545,7 +3461,7 @@
    },
    "region": "UK",
    "name": "Shein UK",
-   "dr": 74.0
+   "dr": 75.0
   },
   {
    "domain": "halfords.com",
@@ -3930,7 +3846,7 @@
    },
    "region": "UK",
    "name": "Deichmann",
-   "dr": 75.0
+   "dr": 76.0
   },
   {
    "domain": "farnell.com",
@@ -4062,7 +3978,7 @@
    },
    "region": "UK",
    "name": "Decathlon UK",
-   "dr": 75.0
+   "dr": 76.0
   },
   {
    "domain": "jdsports.co.uk",
@@ -4144,7 +4060,7 @@
    },
    "region": "UK",
    "name": "JD Sports",
-   "dr": 72.0
+   "dr": 73.0
   },
   {
    "domain": "riverisland.com",
@@ -4644,7 +4560,7 @@
    },
    "region": "UK",
    "name": "Charles Tyrwhitt",
-   "dr": 67.0
+   "dr": 68.0
   },
   {
    "domain": "wickes.co.uk",
@@ -4655,7 +4571,7 @@
    "bots": {},
    "region": "UK",
    "name": "Wickes",
-   "dr": 73.0
+   "dr": 74.0
   },
   {
    "domain": "superdrug.com",
@@ -4916,7 +4832,7 @@
    },
    "region": "UK",
    "name": "Matalan",
-   "dr": 69.0
+   "dr": 70.0
   },
   {
    "domain": "qvcuk.com",
@@ -4927,7 +4843,7 @@
    "bots": {},
    "region": "UK",
    "name": "QVC UK",
-   "dr": 65.0
+   "dr": 66.0
   },
   {
    "domain": "selfridges.com",
@@ -5177,7 +5093,7 @@
    },
    "region": "UK",
    "name": "Selfridges",
-   "dr": 80.0
+   "dr": 81.0
   },
   {
    "domain": "boohoo.com",
@@ -6042,7 +5958,7 @@
    "bots": {},
    "region": "UK",
    "name": "Waitrose",
-   "dr": 80.0
+   "dr": 81.0
   },
   {
    "domain": "cos.com",
@@ -6202,7 +6118,7 @@
    },
    "region": "UK",
    "name": "Morrisons",
-   "dr": 78.0
+   "dr": 79.0
   },
   {
    "domain": "onbuy.com",
@@ -6463,7 +6379,7 @@
    },
    "region": "UK",
    "name": "Holland & Barrett",
-   "dr": 76.0
+   "dr": 77.0
   },
   {
    "domain": "elementgames.co.uk",
@@ -7434,7 +7350,7 @@
    },
    "region": "UK",
    "name": "World of Books",
-   "dr": 76.0
+   "dr": 77.0
   },
   {
    "domain": "autodoc.co.uk",
@@ -7706,7 +7622,7 @@
    "bots": {},
    "region": "UK",
    "name": "Juno Records",
-   "dr": 75.0
+   "dr": 76.0
   },
   {
    "domain": "adidas.co.uk",
@@ -7717,7 +7633,7 @@
    "bots": {},
    "region": "UK",
    "name": "Adidas UK",
-   "dr": 81.0
+   "dr": 80.0
   },
   {
    "domain": "fatface.com",
@@ -8107,21 +8023,9 @@
      ]
     },
     "Bytespider": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/cart",
-      "/orders",
-      "/checkouts/",
-      "/checkout",
-      "/79135441122/checkouts",
-      "/79135441122/orders",
-      "/carts",
-      "/account",
-      "/collections/*sort_by*"
-     ]
+     "verdict": "blocked",
+     "via": "bytespider",
+     "explicit": true
     },
     "OAI-SearchBot": {
      "verdict": "partial",
@@ -8228,7 +8132,7 @@
    },
    "region": "UK",
    "name": "The Outnet",
-   "dr": 72.0
+   "dr": 73.0
   },
   {
    "domain": "hmv.com",
@@ -9571,7 +9475,7 @@
    },
    "region": "UK",
    "name": "Peacocks",
-   "dr": 56.0
+   "dr": 57.0
   },
   {
    "domain": "cottontraders.com",
@@ -10966,7 +10870,7 @@
    },
    "region": "UK",
    "name": "Space NK",
-   "dr": 73.0
+   "dr": 74.0
   },
   {
    "domain": "lovecrafts.com",
@@ -11216,7 +11120,7 @@
    },
    "region": "UK",
    "name": "LoveCrafts",
-   "dr": 75.0
+   "dr": 76.0
   },
   {
    "domain": "notino.co.uk",
@@ -11466,7 +11370,7 @@
    },
    "region": "UK",
    "name": "Notino UK",
-   "dr": 67.0
+   "dr": 68.0
   },
   {
    "domain": "petsathome.com",
@@ -12115,7 +12019,7 @@
   },
   {
    "domain": "farrow-ball.com",
-   "fetched": "https://www.farrow-ball.com/robots",
+   "fetched": "https://www.farrow-ball.com/robots.txt",
    "error": null,
    "edge": "fastly",
    "cloudflare_managed": false,
@@ -12615,155 +12519,14 @@
   },
   {
    "domain": "topshop.com",
-   "fetched": "https://www.topshop.com/robots.txt",
-   "error": null,
-   "edge": "topshop",
+   "fetched": null,
+   "error": "The read operation timed out",
+   "edge": "unknown",
    "cloudflare_managed": false,
-   "bots": {
-    "GPTBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/bag$",
-      "/*/bag?",
-      "/*/bag/"
-     ]
-    },
-    "CCBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/bag$",
-      "/*/bag?",
-      "/*/bag/"
-     ]
-    },
-    "ClaudeBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/bag$",
-      "/*/bag?",
-      "/*/bag/"
-     ]
-    },
-    "anthropic-ai": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/bag$",
-      "/*/bag?",
-      "/*/bag/"
-     ]
-    },
-    "Google-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/bag$",
-      "/*/bag?",
-      "/*/bag/"
-     ]
-    },
-    "Applebot-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/bag$",
-      "/*/bag?",
-      "/*/bag/"
-     ]
-    },
-    "Meta-ExternalAgent": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/bag$",
-      "/*/bag?",
-      "/*/bag/"
-     ]
-    },
-    "Bytespider": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/bag$",
-      "/*/bag?",
-      "/*/bag/"
-     ]
-    },
-    "OAI-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/bag$",
-      "/*/bag?",
-      "/*/bag/"
-     ]
-    },
-    "Claude-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/bag$",
-      "/*/bag?",
-      "/*/bag/"
-     ]
-    },
-    "PerplexityBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/bag$",
-      "/*/bag?",
-      "/*/bag/"
-     ]
-    },
-    "ChatGPT-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/bag$",
-      "/*/bag?",
-      "/*/bag/"
-     ]
-    },
-    "Claude-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/bag$",
-      "/*/bag?",
-      "/*/bag/"
-     ]
-    },
-    "Perplexity-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/*/bag$",
-      "/*/bag?",
-      "/*/bag/"
-     ]
-    }
-   },
+   "bots": {},
    "region": "UK",
    "name": "Topshop",
-   "dr": 75.0
+   "dr": 76.0
   },
   {
    "domain": "iceland.co.uk",
@@ -14292,14 +14055,253 @@
   },
   {
    "domain": "robertdyas.co.uk",
-   "fetched": null,
-   "error": "HTTP 503",
-   "edge": "unknown",
+   "fetched": "https://www.robertdyas.co.uk/robots.txt",
+   "error": null,
+   "edge": "cloudflare",
    "cloudflare_managed": false,
-   "bots": {},
+   "bots": {
+    "GPTBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/index.php/",
+      "/catalog/product_compare/",
+      "/catalog/category/view/",
+      "/catalog/product/view/",
+      "/wishlist/",
+      "/admin/",
+      "/catalogsearch/",
+      "/checkout*",
+      "/onestepcheckout/",
+      "/customer/"
+     ]
+    },
+    "CCBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/index.php/",
+      "/catalog/product_compare/",
+      "/catalog/category/view/",
+      "/catalog/product/view/",
+      "/wishlist/",
+      "/admin/",
+      "/catalogsearch/",
+      "/checkout*",
+      "/onestepcheckout/",
+      "/customer/"
+     ]
+    },
+    "ClaudeBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/index.php/",
+      "/catalog/product_compare/",
+      "/catalog/category/view/",
+      "/catalog/product/view/",
+      "/wishlist/",
+      "/admin/",
+      "/catalogsearch/",
+      "/checkout*",
+      "/onestepcheckout/",
+      "/customer/"
+     ]
+    },
+    "anthropic-ai": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/index.php/",
+      "/catalog/product_compare/",
+      "/catalog/category/view/",
+      "/catalog/product/view/",
+      "/wishlist/",
+      "/admin/",
+      "/catalogsearch/",
+      "/checkout*",
+      "/onestepcheckout/",
+      "/customer/"
+     ]
+    },
+    "Google-Extended": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/index.php/",
+      "/catalog/product_compare/",
+      "/catalog/category/view/",
+      "/catalog/product/view/",
+      "/wishlist/",
+      "/admin/",
+      "/catalogsearch/",
+      "/checkout*",
+      "/onestepcheckout/",
+      "/customer/"
+     ]
+    },
+    "Applebot-Extended": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/index.php/",
+      "/catalog/product_compare/",
+      "/catalog/category/view/",
+      "/catalog/product/view/",
+      "/wishlist/",
+      "/admin/",
+      "/catalogsearch/",
+      "/checkout*",
+      "/onestepcheckout/",
+      "/customer/"
+     ]
+    },
+    "Meta-ExternalAgent": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/index.php/",
+      "/catalog/product_compare/",
+      "/catalog/category/view/",
+      "/catalog/product/view/",
+      "/wishlist/",
+      "/admin/",
+      "/catalogsearch/",
+      "/checkout*",
+      "/onestepcheckout/",
+      "/customer/"
+     ]
+    },
+    "Bytespider": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/index.php/",
+      "/catalog/product_compare/",
+      "/catalog/category/view/",
+      "/catalog/product/view/",
+      "/wishlist/",
+      "/admin/",
+      "/catalogsearch/",
+      "/checkout*",
+      "/onestepcheckout/",
+      "/customer/"
+     ]
+    },
+    "OAI-SearchBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/index.php/",
+      "/catalog/product_compare/",
+      "/catalog/category/view/",
+      "/catalog/product/view/",
+      "/wishlist/",
+      "/admin/",
+      "/catalogsearch/",
+      "/checkout*",
+      "/onestepcheckout/",
+      "/customer/"
+     ]
+    },
+    "Claude-SearchBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/index.php/",
+      "/catalog/product_compare/",
+      "/catalog/category/view/",
+      "/catalog/product/view/",
+      "/wishlist/",
+      "/admin/",
+      "/catalogsearch/",
+      "/checkout*",
+      "/onestepcheckout/",
+      "/customer/"
+     ]
+    },
+    "PerplexityBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/index.php/",
+      "/catalog/product_compare/",
+      "/catalog/category/view/",
+      "/catalog/product/view/",
+      "/wishlist/",
+      "/admin/",
+      "/catalogsearch/",
+      "/checkout*",
+      "/onestepcheckout/",
+      "/customer/"
+     ]
+    },
+    "ChatGPT-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/index.php/",
+      "/catalog/product_compare/",
+      "/catalog/category/view/",
+      "/catalog/product/view/",
+      "/wishlist/",
+      "/admin/",
+      "/catalogsearch/",
+      "/checkout*",
+      "/onestepcheckout/",
+      "/customer/"
+     ]
+    },
+    "Claude-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/index.php/",
+      "/catalog/product_compare/",
+      "/catalog/category/view/",
+      "/catalog/product/view/",
+      "/wishlist/",
+      "/admin/",
+      "/catalogsearch/",
+      "/checkout*",
+      "/onestepcheckout/",
+      "/customer/"
+     ]
+    },
+    "Perplexity-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/index.php/",
+      "/catalog/product_compare/",
+      "/catalog/category/view/",
+      "/catalog/product/view/",
+      "/wishlist/",
+      "/admin/",
+      "/catalogsearch/",
+      "/checkout*",
+      "/onestepcheckout/",
+      "/customer/"
+     ]
+    }
+   },
    "region": "UK",
    "name": "Robert Dyas",
-   "dr": 64.0
+   "dr": 65.0
   },
   {
    "domain": "gooutdoors.co.uk",
@@ -14560,15 +14562,198 @@
    "bots": {},
    "region": "UK",
    "name": "Hobbycraft",
-   "dr": 73.0
+   "dr": 74.0
   },
   {
    "domain": "homebase.co.uk",
-   "fetched": null,
-   "error": "HTTP 403",
-   "edge": "unknown",
+   "fetched": "https://www.homebase.co.uk/robots.txt",
+   "error": null,
+   "edge": "cloudflare",
    "cloudflare_managed": false,
-   "bots": {},
+   "bots": {
+    "GPTBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/en-uk/search",
+      "/en-uk/cart",
+      "/en-uk/my-account",
+      "/en-uk/checkout",
+      "/*.pdf$",
+      "/ajax/dynamic/data"
+     ]
+    },
+    "CCBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/en-uk/search",
+      "/en-uk/cart",
+      "/en-uk/my-account",
+      "/en-uk/checkout",
+      "/*.pdf$",
+      "/ajax/dynamic/data"
+     ]
+    },
+    "ClaudeBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/en-uk/search",
+      "/en-uk/cart",
+      "/en-uk/my-account",
+      "/en-uk/checkout",
+      "/*.pdf$",
+      "/ajax/dynamic/data"
+     ]
+    },
+    "anthropic-ai": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/en-uk/search",
+      "/en-uk/cart",
+      "/en-uk/my-account",
+      "/en-uk/checkout",
+      "/*.pdf$",
+      "/ajax/dynamic/data"
+     ]
+    },
+    "Google-Extended": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/en-uk/search",
+      "/en-uk/cart",
+      "/en-uk/my-account",
+      "/en-uk/checkout",
+      "/*.pdf$",
+      "/ajax/dynamic/data"
+     ]
+    },
+    "Applebot-Extended": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/en-uk/search",
+      "/en-uk/cart",
+      "/en-uk/my-account",
+      "/en-uk/checkout",
+      "/*.pdf$",
+      "/ajax/dynamic/data"
+     ]
+    },
+    "Meta-ExternalAgent": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/en-uk/search",
+      "/en-uk/cart",
+      "/en-uk/my-account",
+      "/en-uk/checkout",
+      "/*.pdf$",
+      "/ajax/dynamic/data"
+     ]
+    },
+    "Bytespider": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/en-uk/search",
+      "/en-uk/cart",
+      "/en-uk/my-account",
+      "/en-uk/checkout",
+      "/*.pdf$",
+      "/ajax/dynamic/data"
+     ]
+    },
+    "OAI-SearchBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/en-uk/search",
+      "/en-uk/cart",
+      "/en-uk/my-account",
+      "/en-uk/checkout",
+      "/*.pdf$",
+      "/ajax/dynamic/data"
+     ]
+    },
+    "Claude-SearchBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/en-uk/search",
+      "/en-uk/cart",
+      "/en-uk/my-account",
+      "/en-uk/checkout",
+      "/*.pdf$",
+      "/ajax/dynamic/data"
+     ]
+    },
+    "PerplexityBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/en-uk/search",
+      "/en-uk/cart",
+      "/en-uk/my-account",
+      "/en-uk/checkout",
+      "/*.pdf$",
+      "/ajax/dynamic/data"
+     ]
+    },
+    "ChatGPT-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/en-uk/search",
+      "/en-uk/cart",
+      "/en-uk/my-account",
+      "/en-uk/checkout",
+      "/*.pdf$",
+      "/ajax/dynamic/data"
+     ]
+    },
+    "Claude-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/en-uk/search",
+      "/en-uk/cart",
+      "/en-uk/my-account",
+      "/en-uk/checkout",
+      "/*.pdf$",
+      "/ajax/dynamic/data"
+     ]
+    },
+    "Perplexity-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/en-uk/search",
+      "/en-uk/cart",
+      "/en-uk/my-account",
+      "/en-uk/checkout",
+      "/*.pdf$",
+      "/ajax/dynamic/data"
+     ]
+    }
+   },
    "region": "UK",
    "name": "Homebase",
    "dr": 71.0
@@ -14843,7 +15028,7 @@
    "bots": {},
    "region": "UK",
    "name": "JD Williams",
-   "dr": 58.0
+   "dr": 59.0
   },
   {
    "domain": "appliancesdirect.co.uk",
@@ -15175,7 +15360,7 @@
    },
    "region": "UK",
    "name": "Phase Eight",
-   "dr": 59.0
+   "dr": 60.0
   },
   {
    "domain": "schuh.co.uk",
@@ -15257,7 +15442,7 @@
    },
    "region": "UK",
    "name": "Schuh",
-   "dr": 67.0
+   "dr": 68.0
   },
   {
    "domain": "lovehoney.co.uk",
@@ -15942,7 +16127,7 @@
    },
    "region": "UK",
    "name": "Office",
-   "dr": 61.0
+   "dr": 64.0
   },
   {
    "domain": "cinch.co.uk",
@@ -16192,7 +16377,7 @@
    },
    "region": "UK",
    "name": "Cinch",
-   "dr": 60.0
+   "dr": 61.0
   },
   {
    "domain": "zooplus.co.uk",
@@ -16543,7 +16728,7 @@
    },
    "region": "UK",
    "name": "The White Company",
-   "dr": 71.0
+   "dr": 72.0
   },
   {
    "domain": "infinitymotorcycles.com",
@@ -16554,7 +16739,7 @@
    "bots": {},
    "region": "UK",
    "name": "Infinity Motorcycles",
-   "dr": 44.0
+   "dr": 46.0
   },
   {
    "domain": "backmarket.co.uk",
@@ -16804,7 +16989,7 @@
    },
    "region": "UK",
    "name": "Back Market UK",
-   "dr": 66.0
+   "dr": 68.0
   },
   {
    "domain": "cultbeauty.co.uk",
@@ -18087,7 +18272,7 @@
    },
    "region": "UK",
    "name": "La Redoute UK",
-   "dr": 60.0
+   "dr": 59.0
   },
   {
    "domain": "bulk.com",
@@ -18178,7 +18363,7 @@
    },
    "region": "UK",
    "name": "Bulk",
-   "dr": 67.0
+   "dr": 66.0
   },
   {
    "domain": "thomassabo.com",
@@ -18428,7 +18613,7 @@
    },
    "region": "UK",
    "name": "Thomas Sabo",
-   "dr": 63.0
+   "dr": 64.0
   },
   {
    "domain": "monicavinader.com",
@@ -18678,7 +18863,7 @@
    },
    "region": "UK",
    "name": "Monica Vinader",
-   "dr": 71.0
+   "dr": 70.0
   },
   {
    "domain": "victoriassecret.co.uk",
@@ -18928,7 +19113,7 @@
    },
    "region": "UK",
    "name": "Victoria's Secret UK",
-   "dr": 72.0
+   "dr": 69.0
   },
   {
    "domain": "roughtrade.com",
@@ -19271,86 +19456,15 @@
    },
    "region": "UK",
    "name": "Hobbs",
-   "dr": 59.0
+   "dr": 61.0
   },
   {
    "domain": "footasylum.com",
-   "fetched": "https://www.footasylum.com:443/",
-   "error": null,
-   "edge": "cloudflare",
+   "fetched": null,
+   "error": "HTTP 403",
+   "edge": "unknown",
    "cloudflare_managed": false,
-   "bots": {
-    "GPTBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "CCBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "ClaudeBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "anthropic-ai": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "Google-Extended": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "Applebot-Extended": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "Meta-ExternalAgent": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "Bytespider": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "OAI-SearchBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "Claude-SearchBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "PerplexityBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "ChatGPT-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "Claude-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "Perplexity-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    }
-   },
+   "bots": {},
    "region": "UK",
    "name": "Footasylum",
    "dr": 58.0
@@ -19364,7 +19478,7 @@
    "bots": {},
    "region": "UK",
    "name": "Flannels",
-   "dr": 74.0
+   "dr": 73.0
   },
   {
    "domain": "thewhiskyexchange.com",
@@ -19625,7 +19739,7 @@
    "bots": {},
    "region": "UK",
    "name": "Zavvi",
-   "dr": 66.0
+   "dr": 67.0
   },
   {
    "domain": "monsoon.co.uk",
@@ -19968,7 +20082,7 @@
    },
    "region": "UK",
    "name": "Fred Perry",
-   "dr": 70.0
+   "dr": 71.0
   },
   {
    "domain": "scan.co.uk",
@@ -20072,7 +20186,7 @@
    },
    "region": "UK",
    "name": "DFS",
-   "dr": 63.0
+   "dr": 66.0
   },
   {
    "domain": "newbalance.co.uk",
@@ -20319,7 +20433,7 @@
    },
    "region": "UK",
    "name": "Kwik Fit",
-   "dr": 70.0
+   "dr": 71.0
   },
   {
    "domain": "crewclothing.co.uk",
@@ -20580,7 +20694,7 @@
    "bots": {},
    "region": "UK",
    "name": "GSF Car Parts",
-   "dr": 52.0
+   "dr": 54.0
   },
   {
    "domain": "sportsbikeshop.co.uk",
@@ -21314,7 +21428,7 @@
    },
    "region": "UK",
    "name": "Black Circles",
-   "dr": 66.0
+   "dr": 67.0
   },
   {
    "domain": "motorpoint.co.uk",
@@ -21480,7 +21594,7 @@
    },
    "region": "UK",
    "name": "Motorpoint",
-   "dr": 58.0
+   "dr": 59.0
   },
   {
    "domain": "habitat.co.uk",
@@ -21991,7 +22105,7 @@
    },
    "region": "UK",
    "name": "Whistles",
-   "dr": 62.0
+   "dr": 63.0
   },
   {
    "domain": "joules.com",
@@ -22741,7 +22855,7 @@
    },
    "region": "UK",
    "name": "FitFlop",
-   "dr": 57.0
+   "dr": 58.0
   },
   {
    "domain": "sweatybetty.com",
@@ -23252,7 +23366,7 @@
    "bots": {},
    "region": "UK",
    "name": "PlumbNation",
-   "dr": 50.0
+   "dr": 52.0
   },
   {
    "domain": "underarmour.co.uk",
@@ -23654,7 +23768,7 @@
    },
    "region": "UK",
    "name": "Card Factory",
-   "dr": 63.0
+   "dr": 64.0
   },
   {
    "domain": "viovet.co.uk",
@@ -24109,15 +24223,86 @@
    },
    "region": "UK",
    "name": "Richer Sounds",
-   "dr": 62.0
+   "dr": 64.0
   },
   {
    "domain": "guitarguitar.co.uk",
-   "fetched": null,
-   "error": "HTTP 403",
-   "edge": "unknown",
+   "fetched": "https://www.guitarguitar.co.uk/robots.txt",
+   "error": null,
+   "edge": "cloudflare",
    "cloudflare_managed": false,
-   "bots": {},
+   "bots": {
+    "GPTBot": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "CCBot": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "ClaudeBot": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "anthropic-ai": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "Google-Extended": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "Applebot-Extended": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "Meta-ExternalAgent": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "Bytespider": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "OAI-SearchBot": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "Claude-SearchBot": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "PerplexityBot": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "ChatGPT-User": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "Claude-User": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "Perplexity-User": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    }
+   },
    "region": "UK",
    "name": "GuitarGuitar",
    "dr": 64.0
@@ -24346,7 +24531,7 @@
    },
    "region": "UK",
    "name": "Shpock",
-   "dr": 69.0
+   "dr": 71.0
   },
   {
    "domain": "karenmillen.com",
@@ -24834,7 +25019,7 @@
    },
    "region": "UK",
    "name": "Seasalt Cornwall",
-   "dr": 66.0
+   "dr": 64.0
   },
   {
    "domain": "tedbaker.com",
@@ -25333,7 +25518,7 @@
    },
    "region": "UK",
    "name": "Lululemon UK",
-   "dr": 66.0
+   "dr": 67.0
   },
   {
    "domain": "espares.co.uk",
@@ -25583,7 +25768,7 @@
    },
    "region": "UK",
    "name": "eSpares",
-   "dr": 54.0
+   "dr": 55.0
   },
   {
    "domain": "beautybay.com",
@@ -26083,7 +26268,7 @@
    },
    "region": "UK",
    "name": "Vistaprint UK",
-   "dr": 69.0
+   "dr": 70.0
   },
   {
    "domain": "vapeclub.co.uk",
@@ -26594,7 +26779,7 @@
    },
    "region": "UK",
    "name": "IronmongeryDirect",
-   "dr": 54.0
+   "dr": 55.0
   },
   {
    "domain": "size.co.uk",
@@ -26855,7 +27040,7 @@
    "bots": {},
    "region": "UK",
    "name": "Glasses Direct",
-   "dr": 52.0
+   "dr": 54.0
   },
   {
    "domain": "shoezone.com",
@@ -26979,7 +27164,7 @@
    },
    "region": "UK",
    "name": "Shoe Zone",
-   "dr": 54.0
+   "dr": 55.0
   },
   {
    "domain": "ebuyer.com",
@@ -27740,7 +27925,7 @@
    },
    "region": "UK",
    "name": "Skechers UK",
-   "dr": 53.0
+   "dr": 54.0
   },
   {
    "domain": "savers.co.uk",
@@ -27751,7 +27936,7 @@
    "bots": {},
    "region": "UK",
    "name": "Savers",
-   "dr": 57.0
+   "dr": 56.0
   },
   {
    "domain": "masterofmalt.com",
@@ -27766,250 +27951,11 @@
   },
   {
    "domain": "woolwarehouse.co.uk",
-   "fetched": "https://www.woolwarehouse.co.uk/robots.txt",
-   "error": null,
+   "fetched": null,
+   "error": "<urlopen error timed out>",
    "edge": "unknown",
    "cloudflare_managed": false,
-   "bots": {
-    "GPTBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/404/",
-      "/app/",
-      "/cgi-bin/",
-      "/downloader/",
-      "/errors/",
-      "/includes/",
-      "/lib/",
-      "/magento/",
-      "/pkginfo/",
-      "/report/"
-     ]
-    },
-    "CCBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/404/",
-      "/app/",
-      "/cgi-bin/",
-      "/downloader/",
-      "/errors/",
-      "/includes/",
-      "/lib/",
-      "/magento/",
-      "/pkginfo/",
-      "/report/"
-     ]
-    },
-    "ClaudeBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/404/",
-      "/app/",
-      "/cgi-bin/",
-      "/downloader/",
-      "/errors/",
-      "/includes/",
-      "/lib/",
-      "/magento/",
-      "/pkginfo/",
-      "/report/"
-     ]
-    },
-    "anthropic-ai": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/404/",
-      "/app/",
-      "/cgi-bin/",
-      "/downloader/",
-      "/errors/",
-      "/includes/",
-      "/lib/",
-      "/magento/",
-      "/pkginfo/",
-      "/report/"
-     ]
-    },
-    "Google-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/404/",
-      "/app/",
-      "/cgi-bin/",
-      "/downloader/",
-      "/errors/",
-      "/includes/",
-      "/lib/",
-      "/magento/",
-      "/pkginfo/",
-      "/report/"
-     ]
-    },
-    "Applebot-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/404/",
-      "/app/",
-      "/cgi-bin/",
-      "/downloader/",
-      "/errors/",
-      "/includes/",
-      "/lib/",
-      "/magento/",
-      "/pkginfo/",
-      "/report/"
-     ]
-    },
-    "Meta-ExternalAgent": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/404/",
-      "/app/",
-      "/cgi-bin/",
-      "/downloader/",
-      "/errors/",
-      "/includes/",
-      "/lib/",
-      "/magento/",
-      "/pkginfo/",
-      "/report/"
-     ]
-    },
-    "Bytespider": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/404/",
-      "/app/",
-      "/cgi-bin/",
-      "/downloader/",
-      "/errors/",
-      "/includes/",
-      "/lib/",
-      "/magento/",
-      "/pkginfo/",
-      "/report/"
-     ]
-    },
-    "OAI-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/404/",
-      "/app/",
-      "/cgi-bin/",
-      "/downloader/",
-      "/errors/",
-      "/includes/",
-      "/lib/",
-      "/magento/",
-      "/pkginfo/",
-      "/report/"
-     ]
-    },
-    "Claude-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/404/",
-      "/app/",
-      "/cgi-bin/",
-      "/downloader/",
-      "/errors/",
-      "/includes/",
-      "/lib/",
-      "/magento/",
-      "/pkginfo/",
-      "/report/"
-     ]
-    },
-    "PerplexityBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/404/",
-      "/app/",
-      "/cgi-bin/",
-      "/downloader/",
-      "/errors/",
-      "/includes/",
-      "/lib/",
-      "/magento/",
-      "/pkginfo/",
-      "/report/"
-     ]
-    },
-    "ChatGPT-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/404/",
-      "/app/",
-      "/cgi-bin/",
-      "/downloader/",
-      "/errors/",
-      "/includes/",
-      "/lib/",
-      "/magento/",
-      "/pkginfo/",
-      "/report/"
-     ]
-    },
-    "Claude-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/404/",
-      "/app/",
-      "/cgi-bin/",
-      "/downloader/",
-      "/errors/",
-      "/includes/",
-      "/lib/",
-      "/magento/",
-      "/pkginfo/",
-      "/report/"
-     ]
-    },
-    "Perplexity-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/404/",
-      "/app/",
-      "/cgi-bin/",
-      "/downloader/",
-      "/errors/",
-      "/includes/",
-      "/lib/",
-      "/magento/",
-      "/pkginfo/",
-      "/report/"
-     ]
-    }
-   },
+   "bots": {},
    "region": "UK",
    "name": "Wool Warehouse",
    "dr": 63.0
@@ -28262,7 +28208,7 @@
    },
    "region": "UK",
    "name": "Gardening Express",
-   "dr": 54.0
+   "dr": 55.0
   },
   {
    "domain": "whsmith.co.uk",
@@ -28448,7 +28394,7 @@
    "bots": {},
    "region": "UK",
    "name": "Carhartt WIP",
-   "dr": 72.0
+   "dr": 73.0
   },
   {
    "domain": "annsummers.com",
@@ -28459,7 +28405,7 @@
    "bots": {},
    "region": "UK",
    "name": "Ann Summers",
-   "dr": 65.0
+   "dr": 66.0
   },
   {
    "domain": "clubhousegolf.co.uk",
@@ -28541,7 +28487,7 @@
    },
    "region": "UK",
    "name": "Clubhouse Golf",
-   "dr": 50.0
+   "dr": 38.0
   },
   {
    "domain": "forbiddenplanet.com",
@@ -29081,7 +29027,7 @@
    },
    "region": "UK",
    "name": "Secret Sales",
-   "dr": 60.0
+   "dr": 57.0
   },
   {
    "domain": "simplybe.co.uk",
@@ -29092,7 +29038,7 @@
    "bots": {},
    "region": "UK",
    "name": "Simply Be",
-   "dr": 62.0
+   "dr": 63.0
   },
   {
    "domain": "bloomandwild.com",
@@ -29924,7 +29870,7 @@
    },
    "region": "UK",
    "name": "Marks Electrical",
-   "dr": 53.0
+   "dr": 55.0
   },
   {
    "domain": "maplin.co.uk",
@@ -30391,7 +30337,7 @@
    },
    "region": "UK",
    "name": "Andertons",
-   "dr": 69.0
+   "dr": 70.0
   },
   {
    "domain": "papier.com",
@@ -30652,7 +30598,7 @@
    "bots": {},
    "region": "UK",
    "name": "MusicMagpie",
-   "dr": 66.0
+   "dr": 67.0
   },
   {
    "domain": "travisperkins.co.uk",
@@ -31484,7 +31430,7 @@
    },
    "region": "UK",
    "name": "Pimoroni",
-   "dr": 74.0
+   "dr": 75.0
   },
   {
    "domain": "allbeauty.com",
@@ -31734,7 +31680,7 @@
    },
    "region": "UK",
    "name": "Allbeauty",
-   "dr": 57.0
+   "dr": 58.0
   },
   {
    "domain": "photobox.co.uk",
@@ -32602,7 +32548,7 @@
    },
    "region": "UK",
    "name": "Dorothy Perkins",
-   "dr": 64.0
+   "dr": 62.0
   },
   {
    "domain": "wallpaperdirect.com",
@@ -32863,7 +32809,7 @@
    },
    "region": "UK",
    "name": "Tredz",
-   "dr": 62.0
+   "dr": 64.0
   },
   {
    "domain": "alpinetrek.co.uk",
@@ -33342,7 +33288,7 @@
    },
    "region": "UK",
    "name": "Box",
-   "dr": 60.0
+   "dr": 65.0
   },
   {
    "domain": "whitestuff.com",
@@ -33924,7 +33870,7 @@
    },
    "region": "UK",
    "name": "Regatta",
-   "dr": 65.0
+   "dr": 67.0
   },
   {
    "domain": "cef.co.uk",
@@ -34365,18 +34311,89 @@
    },
    "region": "UK",
    "name": "Vision Express",
-   "dr": 61.0
+   "dr": 63.0
   },
   {
    "domain": "pcspecialist.co.uk",
-   "fetched": null,
-   "error": "HTTP 403",
-   "edge": "unknown",
+   "fetched": "https://www.pcspecialist.co.uk/robots.txt",
+   "error": null,
+   "edge": "cloudflare",
    "cloudflare_managed": false,
-   "bots": {},
+   "bots": {
+    "GPTBot": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "CCBot": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "ClaudeBot": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "anthropic-ai": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "Google-Extended": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "Applebot-Extended": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "Meta-ExternalAgent": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "Bytespider": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "OAI-SearchBot": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "Claude-SearchBot": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "PerplexityBot": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "ChatGPT-User": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "Claude-User": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    },
+    "Perplexity-User": {
+     "verdict": "allowed",
+     "via": "*",
+     "explicit": false
+    }
+   },
    "region": "UK",
    "name": "PC Specialist",
-   "dr": 59.0
+   "dr": 58.0
   },
   {
    "domain": "hackett.com",
@@ -36289,7 +36306,7 @@
    "domain": "amazon.com",
    "fetched": "https://www.amazon.com/robots.txt",
    "error": null,
-   "edge": "server",
+   "edge": "cloudfront",
    "cloudflare_managed": false,
    "bots": {
     "GPTBot": {
@@ -36639,7 +36656,7 @@
    },
    "region": "US",
    "name": "Samsung",
-   "dr": 92.0
+   "dr": 93.0
   },
   {
    "domain": "ui.com",
@@ -37946,7 +37963,7 @@
    },
    "region": "US",
    "name": "Temu",
-   "dr": 84.0
+   "dr": 85.0
   },
   {
    "domain": "dell.com",
@@ -40780,7 +40797,7 @@
    },
    "region": "US",
    "name": "Costco",
-   "dr": 86.0
+   "dr": 87.0
   },
   {
    "domain": "garmin.com",
@@ -42389,7 +42406,7 @@
    "bots": {},
    "region": "US",
    "name": "Adidas",
-   "dr": 87.0
+   "dr": 88.0
   },
   {
    "domain": "instacart.com",
@@ -42543,254 +42560,15 @@
    },
    "region": "US",
    "name": "Instacart",
-   "dr": 86.0
+   "dr": 87.0
   },
   {
    "domain": "redbubble.com",
-   "fetched": "https://www.redbubble.com/robots.txt",
-   "error": null,
-   "edge": "cloudflare",
+   "fetched": null,
+   "error": "HTTP 403",
+   "edge": "unknown",
    "cloudflare_managed": false,
-   "bots": {
-    "GPTBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/auth/",
-      "/signup",
-      "*/works/*/carousel",
-      "/discover/",
-      "/mybubble/",
-      "/objections/",
-      "/settings/",
-      "/*.json$",
-      "/api/"
-     ]
-    },
-    "CCBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/auth/",
-      "/signup",
-      "*/works/*/carousel",
-      "/discover/",
-      "/mybubble/",
-      "/objections/",
-      "/settings/",
-      "/*.json$",
-      "/api/"
-     ]
-    },
-    "ClaudeBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/auth/",
-      "/signup",
-      "*/works/*/carousel",
-      "/discover/",
-      "/mybubble/",
-      "/objections/",
-      "/settings/",
-      "/*.json$",
-      "/api/"
-     ]
-    },
-    "anthropic-ai": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/auth/",
-      "/signup",
-      "*/works/*/carousel",
-      "/discover/",
-      "/mybubble/",
-      "/objections/",
-      "/settings/",
-      "/*.json$",
-      "/api/"
-     ]
-    },
-    "Google-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/auth/",
-      "/signup",
-      "*/works/*/carousel",
-      "/discover/",
-      "/mybubble/",
-      "/objections/",
-      "/settings/",
-      "/*.json$",
-      "/api/"
-     ]
-    },
-    "Applebot-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/auth/",
-      "/signup",
-      "*/works/*/carousel",
-      "/discover/",
-      "/mybubble/",
-      "/objections/",
-      "/settings/",
-      "/*.json$",
-      "/api/"
-     ]
-    },
-    "Meta-ExternalAgent": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/auth/",
-      "/signup",
-      "*/works/*/carousel",
-      "/discover/",
-      "/mybubble/",
-      "/objections/",
-      "/settings/",
-      "/*.json$",
-      "/api/"
-     ]
-    },
-    "Bytespider": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/auth/",
-      "/signup",
-      "*/works/*/carousel",
-      "/discover/",
-      "/mybubble/",
-      "/objections/",
-      "/settings/",
-      "/*.json$",
-      "/api/"
-     ]
-    },
-    "OAI-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/auth/",
-      "/signup",
-      "*/works/*/carousel",
-      "/discover/",
-      "/mybubble/",
-      "/objections/",
-      "/settings/",
-      "/*.json$",
-      "/api/"
-     ]
-    },
-    "Claude-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/auth/",
-      "/signup",
-      "*/works/*/carousel",
-      "/discover/",
-      "/mybubble/",
-      "/objections/",
-      "/settings/",
-      "/*.json$",
-      "/api/"
-     ]
-    },
-    "PerplexityBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/auth/",
-      "/signup",
-      "*/works/*/carousel",
-      "/discover/",
-      "/mybubble/",
-      "/objections/",
-      "/settings/",
-      "/*.json$",
-      "/api/"
-     ]
-    },
-    "ChatGPT-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/auth/",
-      "/signup",
-      "*/works/*/carousel",
-      "/discover/",
-      "/mybubble/",
-      "/objections/",
-      "/settings/",
-      "/*.json$",
-      "/api/"
-     ]
-    },
-    "Claude-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/auth/",
-      "/signup",
-      "*/works/*/carousel",
-      "/discover/",
-      "/mybubble/",
-      "/objections/",
-      "/settings/",
-      "/*.json$",
-      "/api/"
-     ]
-    },
-    "Perplexity-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/auth/",
-      "/signup",
-      "*/works/*/carousel",
-      "/discover/",
-      "/mybubble/",
-      "/objections/",
-      "/settings/",
-      "/*.json$",
-      "/api/"
-     ]
-    }
-   },
+   "bots": {},
    "region": "US",
    "name": "Redbubble",
    "dr": 91.0
@@ -42815,7 +42593,7 @@
    "bots": {},
    "region": "US",
    "name": "Zara",
-   "dr": 85.0
+   "dr": 86.0
   },
   {
    "domain": "uniqlo.com",
@@ -43087,7 +42865,7 @@
    "bots": {},
    "region": "US",
    "name": "Macy's",
-   "dr": 85.0
+   "dr": 86.0
   },
   {
    "domain": "samsclub.com",
@@ -43337,7 +43115,7 @@
    },
    "region": "US",
    "name": "Sam's Club",
-   "dr": 82.0
+   "dr": 83.0
   },
   {
    "domain": "abebooks.com",
@@ -43837,7 +43615,7 @@
    },
    "region": "US",
    "name": "SimpliSafe",
-   "dr": 73.0
+   "dr": 74.0
   },
   {
    "domain": "arlo.com",
@@ -44051,7 +43829,7 @@
    },
    "region": "US",
    "name": "Arlo",
-   "dr": 75.0
+   "dr": 76.0
   },
   {
    "domain": "dji.com",
@@ -44801,7 +44579,7 @@
    },
    "region": "US",
    "name": "Gap",
-   "dr": 83.0
+   "dr": 84.0
   },
   {
    "domain": "tcgplayer.com",
@@ -46148,7 +45926,7 @@
    },
    "region": "US",
    "name": "Chewy",
-   "dr": 87.0
+   "dr": 88.0
   },
   {
    "domain": "fitbit.com",
@@ -46468,7 +46246,7 @@
    },
    "region": "US",
    "name": "Belkin",
-   "dr": 79.0
+   "dr": 80.0
   },
   {
    "domain": "victoriassecret.com",
@@ -46722,250 +46500,11 @@
   },
   {
    "domain": "michaels.com",
-   "fetched": "https://www.michaels.com/robots.txt",
-   "error": null,
-   "edge": "istio-envoy",
+   "fetched": null,
+   "error": "HTTP 403",
+   "edge": "unknown",
    "cloudflare_managed": false,
-   "bots": {
-    "GPTBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/_next/*",
-      "/*/_next/*",
-      "/api/*",
-      "/static*",
-      "/verified*",
-      "/*/verified*",
-      "/unlock-account*",
-      "/*/unlock-account*",
-      "/supplier-sign-up-accomplish*",
-      "/buyertools*"
-     ]
-    },
-    "CCBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/_next/*",
-      "/*/_next/*",
-      "/api/*",
-      "/static*",
-      "/verified*",
-      "/*/verified*",
-      "/unlock-account*",
-      "/*/unlock-account*",
-      "/supplier-sign-up-accomplish*",
-      "/buyertools*"
-     ]
-    },
-    "ClaudeBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/_next/*",
-      "/*/_next/*",
-      "/api/*",
-      "/static*",
-      "/verified*",
-      "/*/verified*",
-      "/unlock-account*",
-      "/*/unlock-account*",
-      "/supplier-sign-up-accomplish*",
-      "/buyertools*"
-     ]
-    },
-    "anthropic-ai": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/_next/*",
-      "/*/_next/*",
-      "/api/*",
-      "/static*",
-      "/verified*",
-      "/*/verified*",
-      "/unlock-account*",
-      "/*/unlock-account*",
-      "/supplier-sign-up-accomplish*",
-      "/buyertools*"
-     ]
-    },
-    "Google-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/_next/*",
-      "/*/_next/*",
-      "/api/*",
-      "/static*",
-      "/verified*",
-      "/*/verified*",
-      "/unlock-account*",
-      "/*/unlock-account*",
-      "/supplier-sign-up-accomplish*",
-      "/buyertools*"
-     ]
-    },
-    "Applebot-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/_next/*",
-      "/*/_next/*",
-      "/api/*",
-      "/static*",
-      "/verified*",
-      "/*/verified*",
-      "/unlock-account*",
-      "/*/unlock-account*",
-      "/supplier-sign-up-accomplish*",
-      "/buyertools*"
-     ]
-    },
-    "Meta-ExternalAgent": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/_next/*",
-      "/*/_next/*",
-      "/api/*",
-      "/static*",
-      "/verified*",
-      "/*/verified*",
-      "/unlock-account*",
-      "/*/unlock-account*",
-      "/supplier-sign-up-accomplish*",
-      "/buyertools*"
-     ]
-    },
-    "Bytespider": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/_next/*",
-      "/*/_next/*",
-      "/api/*",
-      "/static*",
-      "/verified*",
-      "/*/verified*",
-      "/unlock-account*",
-      "/*/unlock-account*",
-      "/supplier-sign-up-accomplish*",
-      "/buyertools*"
-     ]
-    },
-    "OAI-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/_next/*",
-      "/*/_next/*",
-      "/api/*",
-      "/static*",
-      "/verified*",
-      "/*/verified*",
-      "/unlock-account*",
-      "/*/unlock-account*",
-      "/supplier-sign-up-accomplish*",
-      "/buyertools*"
-     ]
-    },
-    "Claude-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/_next/*",
-      "/*/_next/*",
-      "/api/*",
-      "/static*",
-      "/verified*",
-      "/*/verified*",
-      "/unlock-account*",
-      "/*/unlock-account*",
-      "/supplier-sign-up-accomplish*",
-      "/buyertools*"
-     ]
-    },
-    "PerplexityBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/_next/*",
-      "/*/_next/*",
-      "/api/*",
-      "/static*",
-      "/verified*",
-      "/*/verified*",
-      "/unlock-account*",
-      "/*/unlock-account*",
-      "/supplier-sign-up-accomplish*",
-      "/buyertools*"
-     ]
-    },
-    "ChatGPT-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/_next/*",
-      "/*/_next/*",
-      "/api/*",
-      "/static*",
-      "/verified*",
-      "/*/verified*",
-      "/unlock-account*",
-      "/*/unlock-account*",
-      "/supplier-sign-up-accomplish*",
-      "/buyertools*"
-     ]
-    },
-    "Claude-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/_next/*",
-      "/*/_next/*",
-      "/api/*",
-      "/static*",
-      "/verified*",
-      "/*/verified*",
-      "/unlock-account*",
-      "/*/unlock-account*",
-      "/supplier-sign-up-accomplish*",
-      "/buyertools*"
-     ]
-    },
-    "Perplexity-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/_next/*",
-      "/*/_next/*",
-      "/api/*",
-      "/static*",
-      "/verified*",
-      "/*/verified*",
-      "/unlock-account*",
-      "/*/unlock-account*",
-      "/supplier-sign-up-accomplish*",
-      "/buyertools*"
-     ]
-    }
-   },
+   "bots": {},
    "region": "US",
    "name": "Michaels",
    "dr": 84.0
@@ -47979,7 +47518,7 @@
    "bots": {},
    "region": "US",
    "name": "Kroger",
-   "dr": 86.0
+   "dr": 87.0
   },
   {
    "domain": "mango.com",
@@ -49339,7 +48878,7 @@
    "bots": {},
    "region": "US",
    "name": "REI",
-   "dr": 87.0
+   "dr": 88.0
   },
   {
    "domain": "zappos.com",
@@ -49994,82 +49533,11 @@
   },
   {
    "domain": "puma.com",
-   "fetched": "https://us.puma.com/us/en",
-   "error": null,
-   "edge": "fastly",
+   "fetched": null,
+   "error": "HTTP 403",
+   "edge": "unknown",
    "cloudflare_managed": false,
-   "bots": {
-    "GPTBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "CCBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "ClaudeBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "anthropic-ai": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "Google-Extended": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "Applebot-Extended": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "Meta-ExternalAgent": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "Bytespider": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "OAI-SearchBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "Claude-SearchBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "PerplexityBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "ChatGPT-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "Claude-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    },
-    "Perplexity-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
-    }
-   },
+   "bots": {},
    "region": "US",
    "name": "Puma",
    "dr": 84.0
@@ -50488,7 +49956,7 @@
    },
    "region": "US",
    "name": "Harbor Freight Tools",
-   "dr": 78.0
+   "dr": 79.0
   },
   {
    "domain": "lululemon.com",
@@ -50887,7 +50355,7 @@
    "bots": {},
    "region": "US",
    "name": "O'Reilly Auto Parts",
-   "dr": 76.0
+   "dr": 77.0
   },
   {
    "domain": "birkenstock.com",
@@ -51362,7 +50830,7 @@
    },
    "region": "US",
    "name": "iFixit",
-   "dr": 84.0
+   "dr": 85.0
   },
   {
    "domain": "academy.com",
@@ -51618,232 +51086,78 @@
    "domain": "bedbathandbeyond.com",
    "fetched": "https://www.bedbathandbeyond.com/robots.txt",
    "error": null,
-   "edge": "ats/9.2.12",
+   "edge": "akamai",
    "cloudflare_managed": false,
    "bots": {
     "GPTBot": {
-     "verdict": "partial",
-     "via": "gptbot",
-     "explicit": true,
-     "paths": [
-      "/*~*/results.html",
-      "/c/*?*brand=*~*",
-      "/oos/*",
-      "/*,*,*,/*,*,*,/results.html",
-      "/c/*?*fastshipping=*",
-      "/c/*?*epik=*",
-      "/c/*?*a*=*-*-*",
-      "/c/*?*oos=*",
-      "/c/*?*price=*",
-      "/c/*?*rating=*"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "CCBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/sm-*",
-      "/cart",
-      "/checkout",
-      "/productxml",
-      "/productxml/",
-      "/fs-bin/",
-      "/se/",
-      "/review-form.html",
-      "/addBundle",
-      "/US/es/*"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "ClaudeBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/sm-*",
-      "/cart",
-      "/checkout",
-      "/productxml",
-      "/productxml/",
-      "/fs-bin/",
-      "/se/",
-      "/review-form.html",
-      "/addBundle",
-      "/US/es/*"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "anthropic-ai": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/sm-*",
-      "/cart",
-      "/checkout",
-      "/productxml",
-      "/productxml/",
-      "/fs-bin/",
-      "/se/",
-      "/review-form.html",
-      "/addBundle",
-      "/US/es/*"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "Google-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/sm-*",
-      "/cart",
-      "/checkout",
-      "/productxml",
-      "/productxml/",
-      "/fs-bin/",
-      "/se/",
-      "/review-form.html",
-      "/addBundle",
-      "/US/es/*"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "Applebot-Extended": {
-     "verdict": "partial",
-     "via": "applebot",
-     "explicit": true,
-     "paths": [
-      "/*~*/*/results.html",
-      "/*,*,*,/*,*,*,/results.html",
-      "/*osp=*"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "Meta-ExternalAgent": {
-     "verdict": "partial",
-     "via": "meta-externalagent",
-     "explicit": true,
-     "paths": [
-      "/*~*/results.html",
-      "/c/*?*brand=*~*",
-      "/*osp=*"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "Bytespider": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/sm-*",
-      "/cart",
-      "/checkout",
-      "/productxml",
-      "/productxml/",
-      "/fs-bin/",
-      "/se/",
-      "/review-form.html",
-      "/addBundle",
-      "/US/es/*"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "OAI-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/sm-*",
-      "/cart",
-      "/checkout",
-      "/productxml",
-      "/productxml/",
-      "/fs-bin/",
-      "/se/",
-      "/review-form.html",
-      "/addBundle",
-      "/US/es/*"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "Claude-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/sm-*",
-      "/cart",
-      "/checkout",
-      "/productxml",
-      "/productxml/",
-      "/fs-bin/",
-      "/se/",
-      "/review-form.html",
-      "/addBundle",
-      "/US/es/*"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "PerplexityBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/sm-*",
-      "/cart",
-      "/checkout",
-      "/productxml",
-      "/productxml/",
-      "/fs-bin/",
-      "/se/",
-      "/review-form.html",
-      "/addBundle",
-      "/US/es/*"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "ChatGPT-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/sm-*",
-      "/cart",
-      "/checkout",
-      "/productxml",
-      "/productxml/",
-      "/fs-bin/",
-      "/se/",
-      "/review-form.html",
-      "/addBundle",
-      "/US/es/*"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "Claude-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/sm-*",
-      "/cart",
-      "/checkout",
-      "/productxml",
-      "/productxml/",
-      "/fs-bin/",
-      "/se/",
-      "/review-form.html",
-      "/addBundle",
-      "/US/es/*"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     },
     "Perplexity-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/sm-*",
-      "/cart",
-      "/checkout",
-      "/productxml",
-      "/productxml/",
-      "/fs-bin/",
-      "/se/",
-      "/review-form.html",
-      "/addBundle",
-      "/US/es/*"
-     ]
+     "verdict": "no-rule",
+     "via": "none",
+     "explicit": false
     }
    },
    "region": "US",
@@ -52012,7 +51326,7 @@
    },
    "region": "US",
    "name": "Wyze",
-   "dr": 75.0
+   "dr": 76.0
   },
   {
    "domain": "torrid.com",
@@ -52277,253 +51591,14 @@
   },
   {
    "domain": "carvana.com",
-   "fetched": "https://www.carvana.com/robots.txt",
-   "error": null,
-   "edge": "cloudflare",
+   "fetched": null,
+   "error": "HTTP 403",
+   "edge": "unknown",
    "cloudflare_managed": false,
-   "bots": {
-    "GPTBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/admin/",
-      "/guide/",
-      "/purchase/",
-      "/search/getspinnerdatalarge",
-      "/search/vehiclehistoryreport",
-      "/firefly",
-      "/promotion-rules/",
-      "/sitemap_old.xml",
-      "/post-sale-dashboard"
-     ]
-    },
-    "CCBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/admin/",
-      "/guide/",
-      "/purchase/",
-      "/search/getspinnerdatalarge",
-      "/search/vehiclehistoryreport",
-      "/firefly",
-      "/promotion-rules/",
-      "/sitemap_old.xml",
-      "/post-sale-dashboard"
-     ]
-    },
-    "ClaudeBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/admin/",
-      "/guide/",
-      "/purchase/",
-      "/search/getspinnerdatalarge",
-      "/search/vehiclehistoryreport",
-      "/firefly",
-      "/promotion-rules/",
-      "/sitemap_old.xml",
-      "/post-sale-dashboard"
-     ]
-    },
-    "anthropic-ai": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/admin/",
-      "/guide/",
-      "/purchase/",
-      "/search/getspinnerdatalarge",
-      "/search/vehiclehistoryreport",
-      "/firefly",
-      "/promotion-rules/",
-      "/sitemap_old.xml",
-      "/post-sale-dashboard"
-     ]
-    },
-    "Google-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/admin/",
-      "/guide/",
-      "/purchase/",
-      "/search/getspinnerdatalarge",
-      "/search/vehiclehistoryreport",
-      "/firefly",
-      "/promotion-rules/",
-      "/sitemap_old.xml",
-      "/post-sale-dashboard"
-     ]
-    },
-    "Applebot-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/admin/",
-      "/guide/",
-      "/purchase/",
-      "/search/getspinnerdatalarge",
-      "/search/vehiclehistoryreport",
-      "/firefly",
-      "/promotion-rules/",
-      "/sitemap_old.xml",
-      "/post-sale-dashboard"
-     ]
-    },
-    "Meta-ExternalAgent": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/admin/",
-      "/guide/",
-      "/purchase/",
-      "/search/getspinnerdatalarge",
-      "/search/vehiclehistoryreport",
-      "/firefly",
-      "/promotion-rules/",
-      "/sitemap_old.xml",
-      "/post-sale-dashboard"
-     ]
-    },
-    "Bytespider": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/admin/",
-      "/guide/",
-      "/purchase/",
-      "/search/getspinnerdatalarge",
-      "/search/vehiclehistoryreport",
-      "/firefly",
-      "/promotion-rules/",
-      "/sitemap_old.xml",
-      "/post-sale-dashboard"
-     ]
-    },
-    "OAI-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/admin/",
-      "/guide/",
-      "/purchase/",
-      "/search/getspinnerdatalarge",
-      "/search/vehiclehistoryreport",
-      "/firefly",
-      "/promotion-rules/",
-      "/sitemap_old.xml",
-      "/post-sale-dashboard"
-     ]
-    },
-    "Claude-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/admin/",
-      "/guide/",
-      "/purchase/",
-      "/search/getspinnerdatalarge",
-      "/search/vehiclehistoryreport",
-      "/firefly",
-      "/promotion-rules/",
-      "/sitemap_old.xml",
-      "/post-sale-dashboard"
-     ]
-    },
-    "PerplexityBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/admin/",
-      "/guide/",
-      "/purchase/",
-      "/search/getspinnerdatalarge",
-      "/search/vehiclehistoryreport",
-      "/firefly",
-      "/promotion-rules/",
-      "/sitemap_old.xml",
-      "/post-sale-dashboard"
-     ]
-    },
-    "ChatGPT-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/admin/",
-      "/guide/",
-      "/purchase/",
-      "/search/getspinnerdatalarge",
-      "/search/vehiclehistoryreport",
-      "/firefly",
-      "/promotion-rules/",
-      "/sitemap_old.xml",
-      "/post-sale-dashboard"
-     ]
-    },
-    "Claude-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/admin/",
-      "/guide/",
-      "/purchase/",
-      "/search/getspinnerdatalarge",
-      "/search/vehiclehistoryreport",
-      "/firefly",
-      "/promotion-rules/",
-      "/sitemap_old.xml",
-      "/post-sale-dashboard"
-     ]
-    },
-    "Perplexity-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/account/",
-      "/admin/",
-      "/guide/",
-      "/purchase/",
-      "/search/getspinnerdatalarge",
-      "/search/vehiclehistoryreport",
-      "/firefly",
-      "/promotion-rules/",
-      "/sitemap_old.xml",
-      "/post-sale-dashboard"
-     ]
-    }
-   },
+   "bots": {},
    "region": "US",
    "name": "Carvana",
-   "dr": 75.0
+   "dr": 76.0
   },
   {
    "domain": "whoop.com",
@@ -52744,257 +51819,18 @@
    "bots": {},
    "region": "US",
    "name": "GunBroker",
-   "dr": 80.0
+   "dr": 79.0
   },
   {
    "domain": "dior.com",
-   "fetched": "https://www.dior.com/robots.txt",
-   "error": null,
-   "edge": "akamai",
+   "fetched": null,
+   "error": "HTTP 403",
+   "edge": "unknown",
    "cloudflare_managed": false,
-   "bots": {
-    "GPTBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/beauty/*/search.html",
-      "/*.json",
-      "/beauty/master/",
-      "/email/",
-      "/invoices/",
-      "/file/lvmh*",
-      "/file/link*",
-      "/beauty/*/tinyWebSite/sendToFriend.ep",
-      "/google/",
-      "/couture/*/layout/set/print/*"
-     ]
-    },
-    "CCBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/beauty/*/search.html",
-      "/*.json",
-      "/beauty/master/",
-      "/email/",
-      "/invoices/",
-      "/file/lvmh*",
-      "/file/link*",
-      "/beauty/*/tinyWebSite/sendToFriend.ep",
-      "/google/",
-      "/couture/*/layout/set/print/*"
-     ]
-    },
-    "ClaudeBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/beauty/*/search.html",
-      "/*.json",
-      "/beauty/master/",
-      "/email/",
-      "/invoices/",
-      "/file/lvmh*",
-      "/file/link*",
-      "/beauty/*/tinyWebSite/sendToFriend.ep",
-      "/google/",
-      "/couture/*/layout/set/print/*"
-     ]
-    },
-    "anthropic-ai": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/beauty/*/search.html",
-      "/*.json",
-      "/beauty/master/",
-      "/email/",
-      "/invoices/",
-      "/file/lvmh*",
-      "/file/link*",
-      "/beauty/*/tinyWebSite/sendToFriend.ep",
-      "/google/",
-      "/couture/*/layout/set/print/*"
-     ]
-    },
-    "Google-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/beauty/*/search.html",
-      "/*.json",
-      "/beauty/master/",
-      "/email/",
-      "/invoices/",
-      "/file/lvmh*",
-      "/file/link*",
-      "/beauty/*/tinyWebSite/sendToFriend.ep",
-      "/google/",
-      "/couture/*/layout/set/print/*"
-     ]
-    },
-    "Applebot-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/beauty/*/search.html",
-      "/*.json",
-      "/beauty/master/",
-      "/email/",
-      "/invoices/",
-      "/file/lvmh*",
-      "/file/link*",
-      "/beauty/*/tinyWebSite/sendToFriend.ep",
-      "/google/",
-      "/couture/*/layout/set/print/*"
-     ]
-    },
-    "Meta-ExternalAgent": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/beauty/*/search.html",
-      "/*.json",
-      "/beauty/master/",
-      "/email/",
-      "/invoices/",
-      "/file/lvmh*",
-      "/file/link*",
-      "/beauty/*/tinyWebSite/sendToFriend.ep",
-      "/google/",
-      "/couture/*/layout/set/print/*"
-     ]
-    },
-    "Bytespider": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/beauty/*/search.html",
-      "/*.json",
-      "/beauty/master/",
-      "/email/",
-      "/invoices/",
-      "/file/lvmh*",
-      "/file/link*",
-      "/beauty/*/tinyWebSite/sendToFriend.ep",
-      "/google/",
-      "/couture/*/layout/set/print/*"
-     ]
-    },
-    "OAI-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/beauty/*/search.html",
-      "/*.json",
-      "/beauty/master/",
-      "/email/",
-      "/invoices/",
-      "/file/lvmh*",
-      "/file/link*",
-      "/beauty/*/tinyWebSite/sendToFriend.ep",
-      "/google/",
-      "/couture/*/layout/set/print/*"
-     ]
-    },
-    "Claude-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/beauty/*/search.html",
-      "/*.json",
-      "/beauty/master/",
-      "/email/",
-      "/invoices/",
-      "/file/lvmh*",
-      "/file/link*",
-      "/beauty/*/tinyWebSite/sendToFriend.ep",
-      "/google/",
-      "/couture/*/layout/set/print/*"
-     ]
-    },
-    "PerplexityBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/beauty/*/search.html",
-      "/*.json",
-      "/beauty/master/",
-      "/email/",
-      "/invoices/",
-      "/file/lvmh*",
-      "/file/link*",
-      "/beauty/*/tinyWebSite/sendToFriend.ep",
-      "/google/",
-      "/couture/*/layout/set/print/*"
-     ]
-    },
-    "ChatGPT-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/beauty/*/search.html",
-      "/*.json",
-      "/beauty/master/",
-      "/email/",
-      "/invoices/",
-      "/file/lvmh*",
-      "/file/link*",
-      "/beauty/*/tinyWebSite/sendToFriend.ep",
-      "/google/",
-      "/couture/*/layout/set/print/*"
-     ]
-    },
-    "Claude-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/beauty/*/search.html",
-      "/*.json",
-      "/beauty/master/",
-      "/email/",
-      "/invoices/",
-      "/file/lvmh*",
-      "/file/link*",
-      "/beauty/*/tinyWebSite/sendToFriend.ep",
-      "/google/",
-      "/couture/*/layout/set/print/*"
-     ]
-    },
-    "Perplexity-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/beauty/*/search.html",
-      "/*.json",
-      "/beauty/master/",
-      "/email/",
-      "/invoices/",
-      "/file/lvmh*",
-      "/file/link*",
-      "/beauty/*/tinyWebSite/sendToFriend.ep",
-      "/google/",
-      "/couture/*/layout/set/print/*"
-     ]
-    }
-   },
+   "bots": {},
    "region": "US",
    "name": "Dior",
-   "dr": 83.0
+   "dr": 84.0
   },
   {
    "domain": "palmettostatearmory.com",
@@ -54494,7 +53330,7 @@
    },
    "region": "US",
    "name": "Bambu Lab",
-   "dr": 81.0
+   "dr": 82.0
   },
   {
    "domain": "stockx.com",
@@ -54744,7 +53580,7 @@
    },
    "region": "US",
    "name": "StockX",
-   "dr": 80.0
+   "dr": 81.0
   },
   {
    "domain": "overstock.com",
@@ -55226,7 +54062,7 @@
    },
    "region": "US",
    "name": "ecobee",
-   "dr": 76.0
+   "dr": 77.0
   },
   {
    "domain": "mattel.com",
@@ -55577,7 +54413,7 @@
    "bots": {},
    "region": "US",
    "name": "Petco",
-   "dr": 81.0
+   "dr": 82.0
   },
   {
    "domain": "govee.com",
@@ -55813,7 +54649,7 @@
    },
    "region": "US",
    "name": "Govee",
-   "dr": 73.0
+   "dr": 74.0
   },
   {
    "domain": "maurices.com",
@@ -56288,7 +55124,7 @@
    "bots": {},
    "region": "US",
    "name": "Saks Fifth Avenue",
-   "dr": 79.0
+   "dr": 80.0
   },
   {
    "domain": "anker.com",
@@ -58357,15 +57193,245 @@
    },
    "region": "US",
    "name": "Fashion Nova",
-   "dr": 77.0
+   "dr": 78.0
   },
   {
    "domain": "faire.com",
-   "fetched": null,
-   "error": "HTTP 403",
-   "edge": "unknown",
+   "fetched": "https://www.faire.com/robots.txt",
+   "error": null,
+   "edge": "cloudflare",
    "cloudflare_managed": false,
-   "bots": {},
+   "bots": {
+    "GPTBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "*/.local",
+      "*/.production",
+      "*/.remote",
+      "*/.well-known/assetlinks.json$",
+      "*/admin/",
+      "*/admin2*",
+      "*/ads.txt$",
+      "*/api/client-event",
+      "*/api/dwell-time",
+      "*/api/event"
+     ]
+    },
+    "CCBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "*/.local",
+      "*/.production",
+      "*/.remote",
+      "*/.well-known/assetlinks.json$",
+      "*/admin/",
+      "*/admin2*",
+      "*/ads.txt$",
+      "*/api/client-event",
+      "*/api/dwell-time",
+      "*/api/event"
+     ]
+    },
+    "ClaudeBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "*/.local",
+      "*/.production",
+      "*/.remote",
+      "*/.well-known/assetlinks.json$",
+      "*/admin/",
+      "*/admin2*",
+      "*/ads.txt$",
+      "*/api/client-event",
+      "*/api/dwell-time",
+      "*/api/event"
+     ]
+    },
+    "anthropic-ai": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "*/.local",
+      "*/.production",
+      "*/.remote",
+      "*/.well-known/assetlinks.json$",
+      "*/admin/",
+      "*/admin2*",
+      "*/ads.txt$",
+      "*/api/client-event",
+      "*/api/dwell-time",
+      "*/api/event"
+     ]
+    },
+    "Google-Extended": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "*/.local",
+      "*/.production",
+      "*/.remote",
+      "*/.well-known/assetlinks.json$",
+      "*/admin/",
+      "*/admin2*",
+      "*/ads.txt$",
+      "*/api/client-event",
+      "*/api/dwell-time",
+      "*/api/event"
+     ]
+    },
+    "Applebot-Extended": {
+     "verdict": "partial",
+     "via": "applebot",
+     "explicit": true,
+     "paths": [
+      "/*/product/*"
+     ]
+    },
+    "Meta-ExternalAgent": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "*/.local",
+      "*/.production",
+      "*/.remote",
+      "*/.well-known/assetlinks.json$",
+      "*/admin/",
+      "*/admin2*",
+      "*/ads.txt$",
+      "*/api/client-event",
+      "*/api/dwell-time",
+      "*/api/event"
+     ]
+    },
+    "Bytespider": {
+     "verdict": "partial",
+     "via": "bytespider",
+     "explicit": true,
+     "paths": [
+      "*/.local",
+      "*/.production",
+      "*/.remote",
+      "*/.well-known/assetlinks.json$",
+      "*/admin/",
+      "*/admin2*",
+      "*/ads.txt$",
+      "*/api/client-event",
+      "*/api/dwell-time",
+      "*/api/event"
+     ]
+    },
+    "OAI-SearchBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "*/.local",
+      "*/.production",
+      "*/.remote",
+      "*/.well-known/assetlinks.json$",
+      "*/admin/",
+      "*/admin2*",
+      "*/ads.txt$",
+      "*/api/client-event",
+      "*/api/dwell-time",
+      "*/api/event"
+     ]
+    },
+    "Claude-SearchBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "*/.local",
+      "*/.production",
+      "*/.remote",
+      "*/.well-known/assetlinks.json$",
+      "*/admin/",
+      "*/admin2*",
+      "*/ads.txt$",
+      "*/api/client-event",
+      "*/api/dwell-time",
+      "*/api/event"
+     ]
+    },
+    "PerplexityBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "*/.local",
+      "*/.production",
+      "*/.remote",
+      "*/.well-known/assetlinks.json$",
+      "*/admin/",
+      "*/admin2*",
+      "*/ads.txt$",
+      "*/api/client-event",
+      "*/api/dwell-time",
+      "*/api/event"
+     ]
+    },
+    "ChatGPT-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "*/.local",
+      "*/.production",
+      "*/.remote",
+      "*/.well-known/assetlinks.json$",
+      "*/admin/",
+      "*/admin2*",
+      "*/ads.txt$",
+      "*/api/client-event",
+      "*/api/dwell-time",
+      "*/api/event"
+     ]
+    },
+    "Claude-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "*/.local",
+      "*/.production",
+      "*/.remote",
+      "*/.well-known/assetlinks.json$",
+      "*/admin/",
+      "*/admin2*",
+      "*/ads.txt$",
+      "*/api/client-event",
+      "*/api/dwell-time",
+      "*/api/event"
+     ]
+    },
+    "Perplexity-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "*/.local",
+      "*/.production",
+      "*/.remote",
+      "*/.well-known/assetlinks.json$",
+      "*/admin/",
+      "*/admin2*",
+      "*/ads.txt$",
+      "*/api/client-event",
+      "*/api/dwell-time",
+      "*/api/event"
+     ]
+    }
+   },
    "region": "US",
    "name": "Faire",
    "dr": 91.0
@@ -58379,7 +57445,7 @@
    "bots": {},
    "region": "US",
    "name": "HSN",
-   "dr": 75.0
+   "dr": 74.0
   },
   {
    "domain": "asics.com",
@@ -59073,7 +58139,7 @@
    },
    "region": "US",
    "name": "Coach",
-   "dr": 78.0
+   "dr": 79.0
   },
   {
    "domain": "ecoflow.com",
@@ -59323,7 +58389,7 @@
    },
    "region": "US",
    "name": "EcoFlow",
-   "dr": 81.0
+   "dr": 82.0
   },
   {
    "domain": "zola.com",
@@ -59655,7 +58721,7 @@
    },
    "region": "US",
    "name": "Abercrombie & Fitch",
-   "dr": 77.0
+   "dr": 78.0
   },
   {
    "domain": "oakley.com",
@@ -60876,7 +59942,7 @@
    },
    "region": "US",
    "name": "Levi's",
-   "dr": 81.0
+   "dr": 82.0
   },
   {
    "domain": "summitracing.com",
@@ -61741,7 +60807,7 @@
    "bots": {},
    "region": "US",
    "name": "Anthropologie",
-   "dr": 83.0
+   "dr": 84.0
   },
   {
    "domain": "bathandbodyworks.com",
@@ -64026,7 +63092,7 @@
    },
    "region": "US",
    "name": "SparkFun",
-   "dr": 83.0
+   "dr": 84.0
   },
   {
    "domain": "cricut.com",
@@ -64276,7 +63342,7 @@
    },
    "region": "US",
    "name": "Cricut",
-   "dr": 78.0
+   "dr": 79.0
   },
   {
    "domain": "bloomingdales.com",
@@ -64501,7 +63567,7 @@
    },
    "region": "US",
    "name": "Ashley Furniture",
-   "dr": 75.0
+   "dr": 76.0
   },
   {
    "domain": "pandora.net",
@@ -64751,7 +63817,7 @@
    },
    "region": "US",
    "name": "Pandora",
-   "dr": 79.0
+   "dr": 80.0
   },
   {
    "domain": "insta360.com",
@@ -64946,11 +64012,250 @@
   },
   {
    "domain": "sleepnumber.com",
-   "fetched": null,
-   "error": "HTTP 403",
-   "edge": "unknown",
+   "fetched": "https://www.sleepnumber.com/robots.txt",
+   "error": null,
+   "edge": "cloudfront",
    "cloudflare_managed": false,
-   "bots": {},
+   "bots": {
+    "GPTBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/*sitemap?page",
+      "/cart",
+      "/checkout",
+      "/orders",
+      "/search",
+      "/login",
+      "/logout",
+      "/forgot_password",
+      "/users",
+      "/products/*/details"
+     ]
+    },
+    "CCBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/*sitemap?page",
+      "/cart",
+      "/checkout",
+      "/orders",
+      "/search",
+      "/login",
+      "/logout",
+      "/forgot_password",
+      "/users",
+      "/products/*/details"
+     ]
+    },
+    "ClaudeBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/*sitemap?page",
+      "/cart",
+      "/checkout",
+      "/orders",
+      "/search",
+      "/login",
+      "/logout",
+      "/forgot_password",
+      "/users",
+      "/products/*/details"
+     ]
+    },
+    "anthropic-ai": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/*sitemap?page",
+      "/cart",
+      "/checkout",
+      "/orders",
+      "/search",
+      "/login",
+      "/logout",
+      "/forgot_password",
+      "/users",
+      "/products/*/details"
+     ]
+    },
+    "Google-Extended": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/*sitemap?page",
+      "/cart",
+      "/checkout",
+      "/orders",
+      "/search",
+      "/login",
+      "/logout",
+      "/forgot_password",
+      "/users",
+      "/products/*/details"
+     ]
+    },
+    "Applebot-Extended": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/*sitemap?page",
+      "/cart",
+      "/checkout",
+      "/orders",
+      "/search",
+      "/login",
+      "/logout",
+      "/forgot_password",
+      "/users",
+      "/products/*/details"
+     ]
+    },
+    "Meta-ExternalAgent": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/*sitemap?page",
+      "/cart",
+      "/checkout",
+      "/orders",
+      "/search",
+      "/login",
+      "/logout",
+      "/forgot_password",
+      "/users",
+      "/products/*/details"
+     ]
+    },
+    "Bytespider": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/*sitemap?page",
+      "/cart",
+      "/checkout",
+      "/orders",
+      "/search",
+      "/login",
+      "/logout",
+      "/forgot_password",
+      "/users",
+      "/products/*/details"
+     ]
+    },
+    "OAI-SearchBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/*sitemap?page",
+      "/cart",
+      "/checkout",
+      "/orders",
+      "/search",
+      "/login",
+      "/logout",
+      "/forgot_password",
+      "/users",
+      "/products/*/details"
+     ]
+    },
+    "Claude-SearchBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/*sitemap?page",
+      "/cart",
+      "/checkout",
+      "/orders",
+      "/search",
+      "/login",
+      "/logout",
+      "/forgot_password",
+      "/users",
+      "/products/*/details"
+     ]
+    },
+    "PerplexityBot": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/*sitemap?page",
+      "/cart",
+      "/checkout",
+      "/orders",
+      "/search",
+      "/login",
+      "/logout",
+      "/forgot_password",
+      "/users",
+      "/products/*/details"
+     ]
+    },
+    "ChatGPT-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/*sitemap?page",
+      "/cart",
+      "/checkout",
+      "/orders",
+      "/search",
+      "/login",
+      "/logout",
+      "/forgot_password",
+      "/users",
+      "/products/*/details"
+     ]
+    },
+    "Claude-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/*sitemap?page",
+      "/cart",
+      "/checkout",
+      "/orders",
+      "/search",
+      "/login",
+      "/logout",
+      "/forgot_password",
+      "/users",
+      "/products/*/details"
+     ]
+    },
+    "Perplexity-User": {
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/*sitemap?page",
+      "/cart",
+      "/checkout",
+      "/orders",
+      "/search",
+      "/login",
+      "/logout",
+      "/forgot_password",
+      "/users",
+      "/products/*/details"
+     ]
+    }
+   },
    "region": "US",
    "name": "Sleep Number",
    "dr": 72.0
@@ -65468,250 +64773,11 @@
   },
   {
    "domain": "gopuff.com",
-   "fetched": "https://www.gopuff.com/robots.txt",
-   "error": null,
-   "edge": "cloudflare",
+   "fetched": null,
+   "error": "HTTP 403",
+   "edge": "unknown",
    "cloudflare_managed": false,
-   "bots": {
-    "GPTBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/backoffice*",
-      "/apps",
-      "/account",
-      "/fam",
-      "/checkout",
-      "/congratulation",
-      "/tag*",
-      "/search*",
-      "/data-api-proxy"
-     ]
-    },
-    "CCBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/backoffice*",
-      "/apps",
-      "/account",
-      "/fam",
-      "/checkout",
-      "/congratulation",
-      "/tag*",
-      "/search*",
-      "/data-api-proxy"
-     ]
-    },
-    "ClaudeBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/backoffice*",
-      "/apps",
-      "/account",
-      "/fam",
-      "/checkout",
-      "/congratulation",
-      "/tag*",
-      "/search*",
-      "/data-api-proxy"
-     ]
-    },
-    "anthropic-ai": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/backoffice*",
-      "/apps",
-      "/account",
-      "/fam",
-      "/checkout",
-      "/congratulation",
-      "/tag*",
-      "/search*",
-      "/data-api-proxy"
-     ]
-    },
-    "Google-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/backoffice*",
-      "/apps",
-      "/account",
-      "/fam",
-      "/checkout",
-      "/congratulation",
-      "/tag*",
-      "/search*",
-      "/data-api-proxy"
-     ]
-    },
-    "Applebot-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/backoffice*",
-      "/apps",
-      "/account",
-      "/fam",
-      "/checkout",
-      "/congratulation",
-      "/tag*",
-      "/search*",
-      "/data-api-proxy"
-     ]
-    },
-    "Meta-ExternalAgent": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/backoffice*",
-      "/apps",
-      "/account",
-      "/fam",
-      "/checkout",
-      "/congratulation",
-      "/tag*",
-      "/search*",
-      "/data-api-proxy"
-     ]
-    },
-    "Bytespider": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/backoffice*",
-      "/apps",
-      "/account",
-      "/fam",
-      "/checkout",
-      "/congratulation",
-      "/tag*",
-      "/search*",
-      "/data-api-proxy"
-     ]
-    },
-    "OAI-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/backoffice*",
-      "/apps",
-      "/account",
-      "/fam",
-      "/checkout",
-      "/congratulation",
-      "/tag*",
-      "/search*",
-      "/data-api-proxy"
-     ]
-    },
-    "Claude-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/backoffice*",
-      "/apps",
-      "/account",
-      "/fam",
-      "/checkout",
-      "/congratulation",
-      "/tag*",
-      "/search*",
-      "/data-api-proxy"
-     ]
-    },
-    "PerplexityBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/backoffice*",
-      "/apps",
-      "/account",
-      "/fam",
-      "/checkout",
-      "/congratulation",
-      "/tag*",
-      "/search*",
-      "/data-api-proxy"
-     ]
-    },
-    "ChatGPT-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/backoffice*",
-      "/apps",
-      "/account",
-      "/fam",
-      "/checkout",
-      "/congratulation",
-      "/tag*",
-      "/search*",
-      "/data-api-proxy"
-     ]
-    },
-    "Claude-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/backoffice*",
-      "/apps",
-      "/account",
-      "/fam",
-      "/checkout",
-      "/congratulation",
-      "/tag*",
-      "/search*",
-      "/data-api-proxy"
-     ]
-    },
-    "Perplexity-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "/admin",
-      "/backoffice*",
-      "/apps",
-      "/account",
-      "/fam",
-      "/checkout",
-      "/congratulation",
-      "/tag*",
-      "/search*",
-      "/data-api-proxy"
-     ]
-    }
-   },
+   "bots": {},
    "region": "US",
    "name": "Gopuff",
    "dr": 76.0
@@ -67863,7 +66929,7 @@
    "bots": {},
    "region": "US",
    "name": "Vans",
-   "dr": 81.0
+   "dr": 80.0
   },
   {
    "domain": "hottopic.com",
@@ -69310,7 +68376,7 @@
    "bots": {},
    "region": "US",
    "name": "H-E-B",
-   "dr": 80.0
+   "dr": 81.0
   },
   {
    "domain": "mcmaster.com",
@@ -69464,7 +68530,7 @@
    },
    "region": "US",
    "name": "McMaster-Carr",
-   "dr": 79.0
+   "dr": 80.0
   },
   {
    "domain": "prada.com",
@@ -70693,74 +69759,242 @@
    "cloudflare_managed": false,
    "bots": {
     "GPTBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/?s=",
+      "/aggregate/",
+      "/amp/",
+      "/blog/tag/",
+      "/feed/",
+      "/gift-code/",
+      "/id-me/verify*",
+      "/influencer*",
+      "/invite/",
+      "/jserrors/"
+     ]
     },
     "CCBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/?s=",
+      "/aggregate/",
+      "/amp/",
+      "/blog/tag/",
+      "/feed/",
+      "/gift-code/",
+      "/id-me/verify*",
+      "/influencer*",
+      "/invite/",
+      "/jserrors/"
+     ]
     },
     "ClaudeBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/?s=",
+      "/aggregate/",
+      "/amp/",
+      "/blog/tag/",
+      "/feed/",
+      "/gift-code/",
+      "/id-me/verify*",
+      "/influencer*",
+      "/invite/",
+      "/jserrors/"
+     ]
     },
     "anthropic-ai": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/?s=",
+      "/aggregate/",
+      "/amp/",
+      "/blog/tag/",
+      "/feed/",
+      "/gift-code/",
+      "/id-me/verify*",
+      "/influencer*",
+      "/invite/",
+      "/jserrors/"
+     ]
     },
     "Google-Extended": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/?s=",
+      "/aggregate/",
+      "/amp/",
+      "/blog/tag/",
+      "/feed/",
+      "/gift-code/",
+      "/id-me/verify*",
+      "/influencer*",
+      "/invite/",
+      "/jserrors/"
+     ]
     },
     "Applebot-Extended": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/?s=",
+      "/aggregate/",
+      "/amp/",
+      "/blog/tag/",
+      "/feed/",
+      "/gift-code/",
+      "/id-me/verify*",
+      "/influencer*",
+      "/invite/",
+      "/jserrors/"
+     ]
     },
     "Meta-ExternalAgent": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/?s=",
+      "/aggregate/",
+      "/amp/",
+      "/blog/tag/",
+      "/feed/",
+      "/gift-code/",
+      "/id-me/verify*",
+      "/influencer*",
+      "/invite/",
+      "/jserrors/"
+     ]
     },
     "Bytespider": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/?s=",
+      "/aggregate/",
+      "/amp/",
+      "/blog/tag/",
+      "/feed/",
+      "/gift-code/",
+      "/id-me/verify*",
+      "/influencer*",
+      "/invite/",
+      "/jserrors/"
+     ]
     },
     "OAI-SearchBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/?s=",
+      "/aggregate/",
+      "/amp/",
+      "/blog/tag/",
+      "/feed/",
+      "/gift-code/",
+      "/id-me/verify*",
+      "/influencer*",
+      "/invite/",
+      "/jserrors/"
+     ]
     },
     "Claude-SearchBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/?s=",
+      "/aggregate/",
+      "/amp/",
+      "/blog/tag/",
+      "/feed/",
+      "/gift-code/",
+      "/id-me/verify*",
+      "/influencer*",
+      "/invite/",
+      "/jserrors/"
+     ]
     },
     "PerplexityBot": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/?s=",
+      "/aggregate/",
+      "/amp/",
+      "/blog/tag/",
+      "/feed/",
+      "/gift-code/",
+      "/id-me/verify*",
+      "/influencer*",
+      "/invite/",
+      "/jserrors/"
+     ]
     },
     "ChatGPT-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/?s=",
+      "/aggregate/",
+      "/amp/",
+      "/blog/tag/",
+      "/feed/",
+      "/gift-code/",
+      "/id-me/verify*",
+      "/influencer*",
+      "/invite/",
+      "/jserrors/"
+     ]
     },
     "Claude-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/?s=",
+      "/aggregate/",
+      "/amp/",
+      "/blog/tag/",
+      "/feed/",
+      "/gift-code/",
+      "/id-me/verify*",
+      "/influencer*",
+      "/invite/",
+      "/jserrors/"
+     ]
     },
     "Perplexity-User": {
-     "verdict": "no-rule",
-     "via": "none",
-     "explicit": false
+     "verdict": "partial",
+     "via": "*",
+     "explicit": false,
+     "paths": [
+      "/?s=",
+      "/aggregate/",
+      "/amp/",
+      "/blog/tag/",
+      "/feed/",
+      "/gift-code/",
+      "/id-me/verify*",
+      "/influencer*",
+      "/invite/",
+      "/jserrors/"
+     ]
     }
    },
    "region": "US",
@@ -72526,7 +71760,7 @@
    },
    "region": "US",
    "name": "Scheels",
-   "dr": 76.0
+   "dr": 77.0
   },
   {
    "domain": "lanebryant.com",
@@ -72776,7 +72010,7 @@
    },
    "region": "US",
    "name": "Lane Bryant",
-   "dr": 69.0
+   "dr": 68.0
   },
   {
    "domain": "sportsmans.com",
@@ -73266,250 +72500,11 @@
   },
   {
    "domain": "guitarcenter.com",
-   "fetched": "https://www.guitarcenter.com/robots.txt",
-   "error": null,
+   "fetched": null,
+   "error": "HTTP 403",
    "edge": "unknown",
    "cloudflare_managed": false,
-   "bots": {
-    "GPTBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/ajax/*",
-      "*/includes/*",
-      "/account/",
-      "/beacons/",
-      "/browse/",
-      "/cartridges/",
-      "/cko/",
-      "/common/",
-      "/crt/",
-      "/emailtemplate/"
-     ]
-    },
-    "CCBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/ajax/*",
-      "*/includes/*",
-      "/account/",
-      "/beacons/",
-      "/browse/",
-      "/cartridges/",
-      "/cko/",
-      "/common/",
-      "/crt/",
-      "/emailtemplate/"
-     ]
-    },
-    "ClaudeBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/ajax/*",
-      "*/includes/*",
-      "/account/",
-      "/beacons/",
-      "/browse/",
-      "/cartridges/",
-      "/cko/",
-      "/common/",
-      "/crt/",
-      "/emailtemplate/"
-     ]
-    },
-    "anthropic-ai": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/ajax/*",
-      "*/includes/*",
-      "/account/",
-      "/beacons/",
-      "/browse/",
-      "/cartridges/",
-      "/cko/",
-      "/common/",
-      "/crt/",
-      "/emailtemplate/"
-     ]
-    },
-    "Google-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/ajax/*",
-      "*/includes/*",
-      "/account/",
-      "/beacons/",
-      "/browse/",
-      "/cartridges/",
-      "/cko/",
-      "/common/",
-      "/crt/",
-      "/emailtemplate/"
-     ]
-    },
-    "Applebot-Extended": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/ajax/*",
-      "*/includes/*",
-      "/account/",
-      "/beacons/",
-      "/browse/",
-      "/cartridges/",
-      "/cko/",
-      "/common/",
-      "/crt/",
-      "/emailtemplate/"
-     ]
-    },
-    "Meta-ExternalAgent": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/ajax/*",
-      "*/includes/*",
-      "/account/",
-      "/beacons/",
-      "/browse/",
-      "/cartridges/",
-      "/cko/",
-      "/common/",
-      "/crt/",
-      "/emailtemplate/"
-     ]
-    },
-    "Bytespider": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/ajax/*",
-      "*/includes/*",
-      "/account/",
-      "/beacons/",
-      "/browse/",
-      "/cartridges/",
-      "/cko/",
-      "/common/",
-      "/crt/",
-      "/emailtemplate/"
-     ]
-    },
-    "OAI-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/ajax/*",
-      "*/includes/*",
-      "/account/",
-      "/beacons/",
-      "/browse/",
-      "/cartridges/",
-      "/cko/",
-      "/common/",
-      "/crt/",
-      "/emailtemplate/"
-     ]
-    },
-    "Claude-SearchBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/ajax/*",
-      "*/includes/*",
-      "/account/",
-      "/beacons/",
-      "/browse/",
-      "/cartridges/",
-      "/cko/",
-      "/common/",
-      "/crt/",
-      "/emailtemplate/"
-     ]
-    },
-    "PerplexityBot": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/ajax/*",
-      "*/includes/*",
-      "/account/",
-      "/beacons/",
-      "/browse/",
-      "/cartridges/",
-      "/cko/",
-      "/common/",
-      "/crt/",
-      "/emailtemplate/"
-     ]
-    },
-    "ChatGPT-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/ajax/*",
-      "*/includes/*",
-      "/account/",
-      "/beacons/",
-      "/browse/",
-      "/cartridges/",
-      "/cko/",
-      "/common/",
-      "/crt/",
-      "/emailtemplate/"
-     ]
-    },
-    "Claude-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/ajax/*",
-      "*/includes/*",
-      "/account/",
-      "/beacons/",
-      "/browse/",
-      "/cartridges/",
-      "/cko/",
-      "/common/",
-      "/crt/",
-      "/emailtemplate/"
-     ]
-    },
-    "Perplexity-User": {
-     "verdict": "partial",
-     "via": "*",
-     "explicit": false,
-     "paths": [
-      "*/ajax/*",
-      "*/includes/*",
-      "/account/",
-      "/beacons/",
-      "/browse/",
-      "/cartridges/",
-      "/cko/",
-      "/common/",
-      "/crt/",
-      "/emailtemplate/"
-     ]
-    }
-   },
+   "bots": {},
    "region": "US",
    "name": "Guitar Center",
    "dr": 78.0
@@ -73894,7 +72889,7 @@
    "bots": {},
    "region": "US",
    "name": "Tiffany & Co.",
-   "dr": 80.0
+   "dr": 81.0
   },
   {
    "domain": "freepeople.com",
@@ -74113,7 +73108,7 @@
    },
    "region": "US",
    "name": "Bonanza",
-   "dr": 83.0
+   "dr": 84.0
   },
   {
    "domain": "adorama.com",
@@ -74863,7 +73858,7 @@
    },
    "region": "US",
    "name": "Babylist",
-   "dr": 79.0
+   "dr": 80.0
   },
   {
    "domain": "cabelas.com",
@@ -74874,7 +73869,7 @@
    "bots": {},
    "region": "US",
    "name": "Cabela's",
-   "dr": 78.0
+   "dr": 79.0
   },
   {
    "domain": "armani.com",
@@ -75123,7 +74118,7 @@
    "bots": {},
    "region": "US",
    "name": "Zoro",
-   "dr": 75.0
+   "dr": 76.0
   },
   {
    "domain": "backcountry.com",
@@ -75620,7 +74615,7 @@
    },
    "region": "US",
    "name": "Quince",
-   "dr": 75.0
+   "dr": 76.0
   },
   {
    "domain": "hallmark.com",
@@ -75870,7 +74865,7 @@
    },
    "region": "US",
    "name": "Hallmark",
-   "dr": 79.0
+   "dr": 80.0
   },
   {
    "domain": "offerup.com",
